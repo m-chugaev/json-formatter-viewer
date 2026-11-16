@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Μορφοποιητής JSON και προβολή"
+  },
+  "description": {
+    "message": "Μορφοποιητής JSON για στοίχιση, έλεγχο και συμπίεση, με δενδρική προβολή."
+  },
+  "lede": {
+    "message": "Επικολλήστε JSON για στοίχιση, έλεγχο, συμπίεση ή άνοιγμα ως δέντρο."
+  },
+  "inputLabel": {
+    "message": "Είσοδος JSON"
+  },
+  "inputHint": {
+    "message": "Επικολλήστε μία τιμή JSON. Τα σχόλια και τα τελικά κόμματα δεν είναι έγκυρο JSON."
+  },
+  "outputHeading": {
+    "message": "Αποτέλεσμα"
+  },
+  "beautify": {
+    "message": "Στοίχιση"
+  },
+  "minify": {
+    "message": "Συμπίεση"
+  },
+  "validate": {
+    "message": "Έλεγχος"
+  },
+  "tree": {
+    "message": "Δέντρο"
+  },
+  "raw": {
+    "message": "Ακατέργαστο"
+  },
+  "copy": {
+    "message": "Αντιγραφή"
+  },
+  "copied": {
+    "message": "Αντιγράφηκε"
+  },
+  "clear": {
+    "message": "Καθαρισμός"
+  },
+  "expandAll": {
+    "message": "Ανάπτυξη όλων"
+  },
+  "collapseAll": {
+    "message": "Σύμπτυξη όλων"
+  },
+  "switchToDark": {
+    "message": "Σκούρο θέμα"
+  },
+  "switchToLight": {
+    "message": "Ανοιχτό θέμα"
+  },
+  "openTab": {
+    "message": "Άνοιγμα πλήρους καρτέλας"
+  },
+  "empty": {
+    "message": "Επικολλήστε JSON για να ξεκινήσετε."
+  },
+  "valid": {
+    "message": "Έγκυρο JSON."
+  },
+  "invalid": {
+    "message": "Μη έγκυρο JSON στη γραμμή $LINE$, στήλη $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Εμφάνιση $COUNT$ ακόμη",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 στοιχείο"
+  },
+  "manyItems": {
+    "message": "$COUNT$ στοιχεία",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Αντικείμενο"
+  },
+  "rootArray": {
+    "message": "Πίνακας"
+  },
+  "beautified": {
+    "message": "Στοιχίστηκε με εσοχή δύο κενών."
+  },
+  "minified": {
+    "message": "Συμπιέστηκε σε μία γραμμή."
+  },
+  "treeReady": {
+    "message": "Το δέντρο είναι έτοιμο."
+  },
+  "cleared": {
+    "message": "Καθαρίστηκε."
+  },
+  "copyFailed": {
+    "message": "Η αντιγραφή απέτυχε. Επιλέξτε το αποτέλεσμα και αντιγράψτε το με το χέρι."
+  },
+  "rawHeading": {
+    "message": "Ακατέργαστο JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ χαρακτήρες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Μετάβαση στην είσοδο JSON"
+  },
+  "skipToTree": {
+    "message": "Μετάβαση στο δέντρο"
+  },
+  "pageLabel": {
+    "message": "Ακατέργαστη σελίδα JSON"
+  },
+  "renderTree": {
+    "message": "Σχεδίαση δέντρου"
+  },
+  "largeFile": {
+    "message": "Το έγγραφο είναι μεγάλο. Το ακατέργαστο κείμενο μένει ώσπου να σχεδιάσετε το δέντρο."
+  },
+  "newTab": {
+    "message": "ανοίγει σε νέα καρτέλα"
+  },
+  "appTitle": {
+    "message": "Μορφοποιητής JSON και προβολή"
+  }
+}

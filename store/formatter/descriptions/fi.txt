@@ -1,0 +1,41 @@
+JSON-muotoilija ja katselin muotoilee liittämäsi JSONin selkeäksi ja avaa raa'an JSON-sivun kokoontaitettavana puuna. Kaunista lisää kahden välilyönnin sisennyksen, Tiivistä palauttaa yhden rivin ja Tarkista nimeää rivin ja sarakkeen, kun syntaksi on väärin. Puu on JSONin katselin. Liittämiskenttä on JSONin muotoilija. Kaunista-toiminto on JSONin kaunistaja. Kaikki kolme ovat tässä yhdessä laajennuksessa.
+
+Jos luet API-vastauksia, vietyjä asetuksia ja testitiedostoja, aika kuluu sulkeiden parittamiseen. Laajennus tekee sen lukemisen välilehdessä, joka on jo auki. Liittämäsi teksti ja avaamasi JSON pysyvät laitteella. Niitä ei lähetetä, ei kirjata eikä sidota tiliin.
+
+Raaka JSON-sivu tunnistetaan itse asiakirjasta. Tavallinen tapaus on osoite, joka palauttaa JSON-mediatyypin ja jonka selain näyttää pelkkänä tekstinä. Laajennus jäsentää tekstin ja korvaa sen korostetulla puulla. Tavallinen sivusto jää ennalleen, myös kun sivu vain mainitsee JSONin tai näyttää esimerkin artikkelissa. Jos vastaus väittää olevansa JSON eikä jäsenny, alkuperäinen teksti jää saataville ja virhe ilmoittaa rivin ja sarakkeen.
+
+✦ Merkkijonot, luvut, true, false ja null pysyvät luettavina sanoina. Väri on toinen vihje, ei ainoa.
+
+Objektit ja taulukot näyttävät, kuinka monta lapsisolmua niissä on. Jokaisella haaralla on avausnuoli, joten suuren objektin voi sulkea. Laajenna kaikki avaa jokaisen haaran, joka on jo rakennettu. Supista kaikki jättää ylimmän aaltosulkeen. Merkkijonon sisäinen http- tai https-osoite muuttuu linkiksi ja avautuu uuteen välilehteen. Raaka näyttää palvelimen lähettämän tarkan tekstin, alkuperäiset välit mukaan lukien. Kopioi vie kahden välilyönnin siistin muodon leikepöydälle. Kunnes valitset toisin, teema seuraa järjestelmää, ja kiinnitetty vaalea tai tumma valinta jää vain tälle laitteelle.
+
+Käytä työkalurivin kuvaketta, kun JSON on jo tiketissä, viestissä tai editorissa.
+
+1. Napsauta JSON-muotoilija ja katselin -kuvaketta.
+2. Liitä kenttään yksi JSON-arvo.
+3. Valitse Kaunista, Tiivistä, Tarkista tai Puunäkymä.
+4. Lue painikkeiden alla oleva tilarivi.
+5. Kopioi tulos, tai tyhjennä kenttä ja liitä toinen hyötykuorma.
+6. Avaa koko välilehti, kun ponnahdusikkuna on liian kapea syötteen ja tuloksen vertaamiseen.
+
+Kaunista kirjoittaa arvon uudelleen niin, että jokainen avain saa oman rivinsä ja jokainen taso kaksi välilyöntiä. Avainten järjestys seuraa tekstin järjestystä. Tiivistä poistaa merkityksettömät välilyönnit, jotta hyötykuorma mahtuu kyselymerkkijonoon tai yhteen kenttään. Tarkista-toiminto ei kirjoita mitään uusiksi. Se jäsentää tekstin, ja virheen sattuessa näyttää jäsentimen viestin sekä rivin ja sarakkeen ja lyhyen otteen, jossa tuo rivi on merkitty. Puunäkymä käyttää samaa kokoontaitettavaa asettelua kuin raaka JSON-sivu, suoraan tulosruudussa.
+
+- Siisti tuloste kahden välilyönnin sisennyksellä
+- Yhden rivin tiivistys kentille ja kyselymerkkijonoille
+- Tarkistus, joka nimeää rivin ja sarakkeen
+- Kokoontaitettavat objektit ja taulukot lapsisolmujen määrällä
+- Näkyvä sana merkkijonoille, luvuille, totuusarvoille ja nullille
+- Napsautettavat http- ja https-osoitteet
+- Raakateksti jäsennetyn puun vieressä
+- Kopio kaunistetusta JSONista
+- Vaalea ja tumma teema, aluksi järjestelmän mukaan
+- Koko välilehden asettelu, kun tilaa tarvitaan lisää
+
+Muotoilija hyväksyy yhden JSON-arvon, samalla säännöllä kuin vastauksen runko. Pilkku arvon perässä, yksinkertainen lainausmerkki tai kommentti on virheellinen. Tilarivi kertoo sen suoraan eikä arvaa, mitä tarkoitit. Tyhjä syöte ilmoitetaan tyhjäksi, ei kaatumiseksi. Kolmannen tason alapuoliset haarat alkavat suljettuina. Hyvin pitkät taulukot ja objektit näyttävät ensimmäisen merkintäjoukon ja ohjaimen lopulle, jotta suuri hyötykuorma ei jumita välilehteä.
+
+Laajennus ei tee omaa verkkopyyntöä. Siinä ei ole analytiikkamoduulia, etäkomentosarjaa eikä tiliä. Ainoa levylle kirjoitettava arvo on kiinnittämäsi teema, joka tallennetaan paikallisesti sanana vaalea tai tumma. Jos et koskaan kiinnitä teemaa, mitään ei kirjoiteta. Laajennuksen poistaminen vie tallennetun sanan muun paikallisen tiedon mukana.
+
+Sivustojen käyttöoikeus on yhtä tehtävää varten: huomata välilehti, jonka asiakirja on raakaa JSONia, ja piirtää puu. Muilla sivuilla komentosarja palaa heti. Se ei lue artikkelia, lomaketta eikä kirjoittamaasi osoitetta eikä muuta sivua. Tallennuksessa on vain teema. Laajennus ei pyydä historiaa, evästeitä, kirjanmerkkejä eikä salasanoja.
+
+Muutama tapa tekee raportista luotettavamman. Jos tarkistus osoittaa saraketta, katso merkkiä heti sen edestä. Puuttuva pilkku on yleensä siinä. Sulje pitkä taulukko ennen yhden objektin tarkastelua. Kaunista ensin ja tiivistä vasta, kun muoto näyttää oikealta. Avaa koko välilehti hyötykuormalle, jota luet yli minuutin. Käytä Kopioi-toimintoa, kun toinen työkalu haluaa sisennetyn muodon, ja Raaka-toimintoa, kun tarvitset palvelimen tarkan tekstin.
+
+JSON-muotoilija ja katselin on yhden asian työkalu. Se muotoilee liittämäsi JSONin ja näyttää avaamasi JSON-asiakirjat. Työkalurivillä ei ole toista tuotetta, ei työtilaa, johon kirjaudutaan, eikä asennuksen jälkeen ladata koodia verkosta. Näkemäsi on koko laajennus: liittämiskenttä, joka kaunistaa, tarkistaa ja tiivistää, sekä puu raaoille JSON-sivuille.

@@ -1,0 +1,41 @@
+Formater JSON i przeglądarka porządkuje JSON, który wklejasz, i otwiera surową stronę JSON jako zwijane drzewo. Upiększ wstawia wcięcie z dwóch spacji, Zwiń składa wartość do jednej linii, a Sprawdź podaje wiersz i kolumnę, gdy składnia jest zła. Drzewo jest przeglądarką JSON. Pole wklejania jest formaterem JSON. Upiększ jest upiększaczem JSON. Wszystkie trzy mieszczą się w tym jednym rozszerzeniu.
+
+Kto czyta odpowiedzi API, wyeksportowane ustawienia i dane testowe, traci czas na parowanie nawiasów. To rozszerzenie robi to czytanie w karcie, która już jest otwarta. Tekst, który wklejasz, i JSON, który otwierasz, zostają na urządzeniu. Nic nie jest wysyłane, zapisywane w dzienniku ani wiązane z kontem.
+
+Surowa strona JSON jest rozpoznawana po samym dokumencie. Zwykły przypadek to adres, który zwraca typ JSON, a przeglądarka pokazuje go jako zwykły tekst. Rozszerzenie analizuje ten tekst i zastępuje go wyróżnionym drzewem. Zwykła witryna zostaje taka, jaką napisał serwis, także gdy strona tylko wspomina JSON albo pokazuje przykład w artykule. Jeśli odpowiedź podaje się za JSON i nie daje się odczytać, oryginalny tekst zostaje, a błąd podaje wiersz i kolumnę.
+
+✦ Napisy, liczby, true, false i null pozostają czytelne jako słowa. Kolor jest drugą wskazówką, nie jedyną.
+
+Obiekty i tablice pokazują, ile mają dzieci. Każda gałąź ma sterowanie zwijaniem, więc duży obiekt można zamknąć. Rozwiń wszystko otwiera każdą gałąź, która już powstała. Zwiń wszystko zostawia górny nawias. Adres http lub https wewnątrz napisu staje się łączem i otwiera się w nowej karcie. Surowy pokazuje dokładny tekst wysłany przez serwer, łącznie z pierwotnymi odstępami. Kopiuj wkłada do schowka ładny zapis z wcięciem dwóch spacji. Dopóki nie wybierzesz inaczej, motyw podąża za ustawieniem systemu, a przypięty jasny lub ciemny wybór jest tylko na tym urządzeniu.
+
+Użyj ikony na pasku, gdy JSON jest już w zgłoszeniu, wiadomości albo edytorze.
+
+1. Kliknij ikonę Formater JSON i przeglądarka.
+2. Wklej jedną wartość JSON do pola.
+3. Wybierz Upiększ, Zwiń, Sprawdź albo Widok drzewa.
+4. Przeczytaj wiersz stanu pod przyciskami.
+5. Skopiuj wynik albo wyczyść pole i wklej inny ładunek.
+6. Otwórz pełną kartę, gdy okno podręczne jest za wąskie, by porównać wejście i wynik.
+
+Upiększ przepisuje wartość: nowy wiersz na każdy klucz i dwie spacje na każdy poziom. Kolejność kluczy jest taka jak w tekście. Zwiń usuwa nieistotne odstępy, żeby ładunek zmieścił się w zapytaniu albo w jednym polu. Sprawdź niczego nie przepisuje. Analizuje tekst i przy błędzie pokazuje komunikat analizatora wraz z wierszem i kolumną oraz krótki fragment z zaznaczonym wierszem. Widok drzewa używa tego samego zwijanego układu co surowa strona JSON, w panelu wyniku.
+
+- Ładny wydruk z wcięciem dwóch spacji
+- Zwijanie do jednej linii dla pól i zapytań
+- Sprawdzenie, które nazywa wiersz i kolumnę
+- Zwijane obiekty i tablice z liczbą dzieci
+- Widoczne słowo dla napisów, liczb, wartości logicznych i null
+- Klikalne adresy http i https
+- Surowy tekst obok odczytanego drzewa
+- Kopia upiększonego JSON
+- Jasny i ciemny motyw, na początku według systemu
+- Pełna karta, gdy potrzeba więcej miejsca
+
+Formater przyjmuje jedną wartość JSON, tę samą zasadę co treść odpowiedzi. Końcowy przecinek, pojedynczy cudzysłów albo komentarz jest nieważny. Wiersz stanu mówi o tym wprost, zamiast zgadywać intencję. Puste wejście jest zgłaszane jako puste, a nie jako awaria. Gałęzie poniżej trzeciego poziomu startują zwinięte. Bardzo długie tablice i obiekty pokazują pierwszą grupę wpisów i sterowanie resztą, żeby duży ładunek nie zawieszał karty.
+
+Rozszerzenie nie wysyła własnego żądania sieciowego. Nie ma modułu analityki, zdalnego skryptu ani konta. Jedyną wartością na dysku jest motyw, który przypniesz, zapisany lokalnie jako słowo jasny albo ciemny. Jeśli nigdy nie przypniesz motywu, nic nie jest zapisywane. Usunięcie rozszerzenia zabiera to słowo razem z resztą jego danych lokalnych.
+
+Dostęp do witryn ma jedno zadanie: zauważyć kartę, której dokument jest surowym JSON, i narysować drzewo. Na każdej innej stronie skrypt wraca od razu. Nie czyta artykułu, formularza ani wpisanego adresu i nie zmienia strony. W pamięci jest tylko motyw. Rozszerzenie nie prosi o historię, ciasteczka, zakładki ani hasła.
+
+Kilka nawyków czyni raport pewniejszym. Jeśli sprawdzenie wskazuje kolumnę, spójrz na znak tuż przed nią. Brakujący przecinek zwykle tam jest. Zwiń długą tablicę, zanim obejrzysz jeden obiekt. Najpierw upiększ i zwijaj dopiero, gdy kształt jest dobry. Otwórz pełną kartę dla ładunku, który będziesz czytać dłużej niż minutę. Kopiuj, gdy inne narzędzie chce wcięcia, a Surowy, gdy potrzebujesz dokładnego tekstu serwera.
+
+Formater JSON i przeglądarka to narzędzie o jednym celu. Formatuje JSON, który wklejasz, i pokazuje dokumenty JSON, które otwierasz. Na pasku nie ma drugiego produktu, nie ma miejsca do logowania i po instalacji nie jest ładowany kod z sieci. To, co widzisz, jest całym rozszerzeniem: polem wklejania, które upiększa, sprawdza i zwija, oraz drzewem dla surowych stron JSON.

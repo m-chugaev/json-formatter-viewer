@@ -1,0 +1,359 @@
+html[data-jfv="on"] {
+  color-scheme: light dark;
+  --canvas: light-dark(#f3f6f8, #101820);
+  --panel: light-dark(#ffffff, #172230);
+  --ink: light-dark(#14202b, #e8eef5);
+  --muted: light-dark(#3e5163, #b7c4d1);
+  --line: light-dark(#d5dee7, #2c3b4d);
+  --key: light-dark(#0c6b4d, #8ee0b8);
+  --string: light-dark(#8a3d12, #f3c48b);
+  --number: light-dark(#1849a9, #9ec1ff);
+  --bool: light-dark(#5b21b6, #d7c9ff);
+  --null: light-dark(#3f4d5c, #c5d0db);
+  --accent: light-dark(#0f6b4c, #3ddc97);
+  --accent-ink: light-dark(#ffffff, #06281c);
+  --danger: light-dark(#9f1239, #ffb4c0);
+  --danger-bg: light-dark(#fff1f2, #3a1720);
+  --focus: light-dark(#0b57d0, #9ec1ff);
+  --mark: light-dark(#12324f, #1c3e5c);
+  --mark-ink: #d8ffe9;
+  --shadow: light-dark(0 1px 2px rgb(20 32 43 / 8%), 0 1px 2px rgb(0 0 0 / 35%));
+  accent-color: var(--accent);
+  scrollbar-color: light-dark(#5c6b7a, #8b97a6) light-dark(#e6ebf1, #1a2430);
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+html[data-jfv="on"][data-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-jfv="on"][data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-jfv="on"],
+html[data-jfv="on"] body {
+  margin: 0;
+  min-block-size: 100%;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: system-ui, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+html[data-jfv="on"] #jfv-app {
+  min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+html[data-jfv="on"] .jfv-bar {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--panel);
+  border-block-end: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+html[data-jfv="on"] .jfv-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-inline-size: 0;
+}
+
+html[data-jfv="on"] .jfv-mark {
+  display: grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 0.7rem;
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+  font-weight: 700;
+  flex: none;
+}
+
+html[data-jfv="on"] h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+html[data-jfv="on"] #jfv-meta {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+html[data-jfv="on"] .jfv-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+html[data-jfv="on"] .jfv-btn {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 650;
+  min-block-size: 2.5rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--line);
+  background: var(--canvas);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+html[data-jfv="on"] .jfv-btn[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+html[data-jfv="on"] #jfv-main {
+  flex: 1;
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+html[data-jfv="on"] .jfv-tree,
+html[data-jfv="on"] .jfv-raw,
+html[data-jfv="on"] .jfv-error-detail {
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+}
+
+html[data-jfv="on"] .jfv-page .jfv-tree {
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+html[data-jfv="on"] .jfv-node {
+  margin: 0;
+}
+
+html[data-jfv="on"] .jfv-node > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-block-size: 1.8rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+html[data-jfv="on"] .jfv-node > summary::-webkit-details-marker {
+  display: none;
+}
+
+html[data-jfv="on"] .jfv-node > summary::before {
+  content: "";
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  margin-inline-end: 0.15rem;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  transform: translateY(-0.1rem) rotate(-45deg);
+  flex: none;
+}
+
+html[data-jfv="on"] .jfv-node[open] > summary::before {
+  transform: translateY(-0.05rem) rotate(45deg);
+}
+
+html[data-jfv="on"] .jfv-kids {
+  margin-inline-start: 0.35rem;
+  padding-inline-start: 0.85rem;
+  border-inline-start: 2px solid var(--line);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 2rem;
+}
+
+html[data-jfv="on"] .jfv-leaf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-block-size: 1.8rem;
+}
+
+html[data-jfv="on"] .jfv-keyline {
+  display: inline-flex;
+  gap: 0.2rem;
+}
+
+html[data-jfv="on"] .jfv-key {
+  color: var(--key);
+  font-weight: 700;
+}
+
+html[data-jfv="on"] .jfv-index,
+html[data-jfv="on"] .jfv-punct,
+html[data-jfv="on"] .jfv-meta {
+  color: var(--muted);
+}
+
+html[data-jfv="on"] .jfv-string {
+  color: var(--string);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+html[data-jfv="on"] .jfv-number {
+  color: var(--number);
+}
+
+html[data-jfv="on"] .jfv-bool {
+  color: var(--bool);
+  font-weight: 700;
+}
+
+html[data-jfv="on"] .jfv-null {
+  color: var(--null);
+  font-style: italic;
+}
+
+html[data-jfv="on"] .jfv-string a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+html[data-jfv="on"] .jfv-more {
+  font: inherit;
+  margin: 0.25rem 0 0.5rem;
+  min-block-size: 2.25rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 0.55rem;
+  border: 1px dashed var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+html[data-jfv="on"] .jfv-raw {
+  margin: 0;
+  padding: 1rem;
+  overflow: auto;
+  max-block-size: calc(100vh - 8rem);
+  white-space: pre;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+html[data-jfv="on"] .jfv-excerpt code {
+  display: grid;
+  gap: 0.15rem;
+}
+
+html[data-jfv="on"] .jfv-line,
+html[data-jfv="on"] .jfv-badline {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-inline: 0.35rem;
+}
+
+html[data-jfv="on"] .jfv-badline {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border-radius: 0.35rem;
+}
+
+html[data-jfv="on"] .jfv-lineno {
+  color: var(--muted);
+  text-align: end;
+}
+
+html[data-jfv="on"] .jfv-error-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 750;
+  color: var(--danger);
+}
+
+html[data-jfv="on"] .jfv-error-detail {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+}
+
+html[data-jfv="on"] .jfv-note {
+  display: grid;
+  gap: 0.8rem;
+  max-inline-size: 40rem;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+}
+
+html[data-jfv="on"] .jfv-note p {
+  margin: 0;
+}
+
+html[data-jfv="on"] .jfv-sr {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+
+html[data-jfv="on"] .jfv-skip {
+  position: absolute;
+  inset-inline-start: 0.75rem;
+  inset-block-start: 0.75rem;
+  transform: translateY(-200%);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.5rem;
+  z-index: 3;
+}
+
+html[data-jfv="on"] .jfv-skip:focus {
+  transform: none;
+}
+
+html[data-jfv="on"] :where(a, button, summary, textarea):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  html[data-jfv="on"] .jfv-btn,
+  html[data-jfv="on"] .jfv-more {
+    min-block-size: 3rem;
+  }
+}
+
+@media (forced-colors: active) {
+  html[data-jfv="on"] .jfv-key {
+    color: Highlight;
+  }
+  html[data-jfv="on"] .jfv-string a {
+    color: LinkText;
+  }
+  html[data-jfv="on"] .jfv-badline {
+    outline: 2px solid CanvasText;
+  }
+  html[data-jfv="on"] .jfv-btn[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+  }
+}

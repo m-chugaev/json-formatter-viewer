@@ -1,0 +1,41 @@
+Formátovač JSON a prohlížeč hezky zformátuje JSON, který vložíte, a otevře surovou stránku JSON jako strom, který jde sbalit. Zkrášlit vloží odsazení dvěma mezerami, Minifikovat vrátí jeden řádek a Ověřit uvede řádek a sloupec, když je skladba chybná. Strom je prohlížeč JSON. Pole pro vložení je formátovač JSON. Akce Zkrášlit je zkrášlovač JSON. Všechny tři jsou v tomto jednom rozšíření.
+
+Kdo čte odpovědi API, exportovaná nastavení a testovací soubory, tráví čas párováním závorek. Tohle rozšíření to čtení udělá na kartě, kterou už máte otevřenou. Text, který vložíte, i JSON, který otevřete, zůstane v zařízení. Neodesílá se, nezapisuje se do protokolu a neváže se k účtu.
+
+Surová stránka JSON se pozná podle dokumentu samotného. Obvykle jde o adresu, která vrací typ média JSON a webový prohlížeč ji ukáže jako prostý text. Rozšíření text rozebere a nahradí ho zvýrazněným stromem. Běžný web zůstane přesně tak, jak ho stránka napsala, i když JSON jen zmiňuje nebo ukazuje ukázku v článku. Když odpověď tvrdí, že je JSON, a rozbor selže, původní text zůstane k dispozici a chyba uvede řádek a sloupec.
+
+✦ Řetězce, čísla, true, false a null zůstávají čitelné jako slova. Barva je druhá nápověda, ne jediná.
+
+Objekty a pole ukazují, kolik mají potomků. Každá větev má ovládání sbalení, takže velký objekt lze zavřít. Rozbalit vše otevře každou větev, která už je sestavená. Sbalit vše nechá horní závorku. Adresa http nebo https uvnitř řetězce se stane odkazem a otevře se na nové kartě. Surový ukáže přesný text, který poslal server, včetně původních mezer. Kopírovat vloží do schránky hezký zápis se dvěma mezerami. Dokud nezvolíte jinak, motiv sleduje nastavení systému a připnutá světlá nebo tmavá volba zůstane jen na tomto zařízení.
+
+Ikonu na liště použijte, když JSON už leží v tiketu, ve zprávě nebo v editoru.
+
+1. Klikněte na ikonu Formátovač JSON a prohlížeč.
+2. Vložte do pole jednu hodnotu JSON.
+3. Zvolte Zkrášlit, Minifikovat, Ověřit nebo Stromové zobrazení.
+4. Přečtěte stavový řádek pod tlačítky.
+5. Zkopírujte výsledek, nebo pole vymažte a vložte jiný obsah.
+6. Otevřete celou kartu, když je vyskakovací okno příliš úzké na srovnání vstupu a výsledku.
+
+Zkrášlit přepíše hodnotu tak, že každý klíč dostane nový řádek a každá úroveň dvě mezery. Pořadí klíčů zůstane jako v textu. Minifikovat odstraní nevýznamné mezery, aby se obsah vešel do řetězce dotazu nebo do jednoho vstupního pole. Ověřit nic nepřepisuje. Text jen rozebere a při chybě ukáže hlášení rozboru spolu s řádkem a sloupcem a krátký úryvek, ve kterém je ten řádek označený. Stromové zobrazení použije stejné sbalitelné rozvržení jako surová stránka JSON, přímo v panelu výsledku.
+
+- Hezký tisk s odsazením dvěma mezerami
+- Jednořádková minifikace pro vstupní pole a řetězce dotazu
+- Ověření, které uvede řádek a sloupec
+- Sbalitelné objekty a pole s počtem potomků
+- Viditelné slovo pro řetězce, čísla, logické hodnoty a null
+- Klikatelné adresy http a https
+- Surový text vedle rozebraného stromu
+- Kopie zkrášleného JSON
+- Světlý a tmavý motiv, zpočátku podle systému
+- Rozvržení na celou kartu, když potřebujete víc místa
+
+Formátovač přijme jednu hodnotu JSON, stejné pravidlo jako tělo odpovědi. Koncová čárka, jednoduchá uvozovka nebo komentář je neplatný. Stavový řádek to řekne přímo a nehádá, co jste měli na mysli. Prázdný vstup se hlásí jako prázdný, ne jako pád. Větve pod třetí úrovní začínají sbalené. Velmi dlouhá pole a objekty ukážou první skupinu položek a ovládání zbytku, takže velký obsah kartu nezasekne.
+
+Rozšíření nepřidává vlastní síťový požadavek. Není tu modul analytiky, vzdálený skript ani účet. Jediná hodnota zapsaná na disk je motiv, který připnete, uložený místně jako slovo světlý nebo tmavý. Když motiv nikdy nepřipnete, nezapíše se nic. Odebráním rozšíření zmizí i to uložené slovo spolu s ostatními místními daty.
+
+Přístup k webům slouží jediné práci: všimnout si karty, jejíž dokument je surové JSON, a vykreslit strom. Na každé jiné stránce se skript hned vrátí. Nečte článek, formulář ani adresu, kterou jste napsali, a stránku nemění. Úložiště drží jen motiv. Rozšíření nežádá historii, soubory cookie, záložky ani hesla.
+
+Pár zvyků udělá hlášení věrohodnějším. Když ověření ukáže na sloupec, podívejte se na znak těsně před ním. Chybějící čárka bývá právě tam. Dlouhé pole nejdřív sbalte a teprve pak prohlížejte jeden objekt. Nejdřív zkrášlete a minifikujte až ve chvíli, kdy tvar sedí. Celou kartu otevřete u obsahu, který budete číst déle než minutu. Kopírovat použijte, když jiný nástroj chce odsazenou podobu, a Surový, když potřebujete přesný text serveru.
+
+Formátovač JSON a prohlížeč je nástroj s jedním účelem. Zformátuje JSON, který vložíte, a zobrazí dokumenty JSON, které otevřete. Na liště není druhý produkt, není kam se přihlašovat a po instalaci se ze sítě nenačítá žádný kód. To, co vidíte, je celé rozšíření: pole pro vložení, které zkrášluje, ověřuje a minifikuje, a strom pro surové stránky JSON.

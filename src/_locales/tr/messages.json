@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON Biçimlendirici ve Görüntüleyici"
+  },
+  "description": {
+    "message": "JSON Biçimlendirici: JSON güzelleştirir, doğrular ve sıkıştırır; ağaç görünümü sunar."
+  },
+  "lede": {
+    "message": "JSON yapıştırın: güzelleştirin, doğrulayın, sıkıştırın veya ağaç olarak açın."
+  },
+  "inputLabel": {
+    "message": "JSON girişi"
+  },
+  "inputHint": {
+    "message": "Bir JSON değeri yapıştırın. Yorumlar ve sondaki virgül geçerli JSON değildir."
+  },
+  "outputHeading": {
+    "message": "Sonuç"
+  },
+  "beautify": {
+    "message": "Güzelleştir"
+  },
+  "minify": {
+    "message": "Küçült"
+  },
+  "validate": {
+    "message": "Doğrula"
+  },
+  "tree": {
+    "message": "Ağaç"
+  },
+  "raw": {
+    "message": "Ham"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "clear": {
+    "message": "Temizle"
+  },
+  "expandAll": {
+    "message": "Tümünü aç"
+  },
+  "collapseAll": {
+    "message": "Tümünü kapat"
+  },
+  "switchToDark": {
+    "message": "Koyu temaya geç"
+  },
+  "switchToLight": {
+    "message": "Açık temaya geç"
+  },
+  "openTab": {
+    "message": "Tam sekmeyi aç"
+  },
+  "empty": {
+    "message": "Başlamak için JSON yapıştırın."
+  },
+  "valid": {
+    "message": "Geçerli JSON."
+  },
+  "invalid": {
+    "message": "Geçersiz JSON, satır $LINE$, sütun $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "$COUNT$ tane daha göster",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 öğe"
+  },
+  "manyItems": {
+    "message": "$COUNT$ öğe",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Nesne"
+  },
+  "rootArray": {
+    "message": "Dizi"
+  },
+  "beautified": {
+    "message": "İki boşluk girintisiyle güzelleştirildi."
+  },
+  "minified": {
+    "message": "Tek satıra indirildi."
+  },
+  "treeReady": {
+    "message": "Ağaç hazır."
+  },
+  "cleared": {
+    "message": "Temizlendi."
+  },
+  "copyFailed": {
+    "message": "Kopyalama başarısız. Sonucu seçip elle kopyalayın."
+  },
+  "rawHeading": {
+    "message": "Ham JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ karakter",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "JSON girişine git"
+  },
+  "skipToTree": {
+    "message": "Ağaca git"
+  },
+  "pageLabel": {
+    "message": "Ham JSON sayfası"
+  },
+  "renderTree": {
+    "message": "Ağacı çiz"
+  },
+  "largeFile": {
+    "message": "Belge büyük. Ağacı çizene kadar ham metin görünür kalır."
+  },
+  "newTab": {
+    "message": "yeni sekmede açılır"
+  },
+  "appTitle": {
+    "message": "JSON Biçimlendirici ve Görüntüleyici"
+  }
+}

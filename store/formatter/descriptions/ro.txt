@@ -1,0 +1,41 @@
+Formator JSON și vizualizator face lizibil JSON-ul lipit și deschide pagina JSON brută ca arbore care se restrânge. Înfrumusețează pune o indentare de două spații, Minifică aduce o singură linie, iar Validează dă linia și coloana când sintaxa e greșită. Arborele este vizualizatorul JSON. Căsuța de lipire este formatorul JSON. Acțiunea Înfrumusețează este înfrumusețătorul JSON. Toate trei sunt în această extensie.
+
+Cine citește răspunsuri API, setări exportate și fișiere de test își petrece timpul potrivind parantezele. Extensia face citirea în fila deja deschisă. Textul lipit și JSON-ul deschis rămân pe dispozitiv. Nu se încarcă, nu se jurnalizează și nu se leagă de un cont.
+
+O pagină JSON brută se recunoaște după documentul însuși. De obicei, o adresă întoarce un tip media JSON, iar navigatorul o arată ca text simplu. Extensia analizează textul și îl înlocuiește cu un arbore evidențiat. Un site obișnuit rămâne așa cum l-a scris pagina, chiar dacă doar menționează JSON sau arată un exemplu într-un articol. Dacă un răspuns se pretinde JSON și nu se poate analiza, textul original rămâne, iar eroarea dă linia și coloana.
+
+✦ Șirurile, numerele, true, false și null rămân lizibile ca cuvinte. Culoarea este un al doilea indiciu, nu singurul.
+
+Obiectele și tablourile arată câți descendenți au. Fiecare ramură are un control de deschidere, deci un obiect mare se poate închide. Extinde tot deschide fiecare ramură deja construită. Restrânge tot lasă acolada de sus. O adresă http sau https dintr-un șir devine legătură și se deschide într-o filă nouă. Brut arată textul exact trimis de server, cu spațiile originale. Copiază pune în clipboard forma îngrijită cu două spații. Până alegi altfel, tema urmează sistemul, iar alegerea luminoasă sau întunecată fixată stă doar pe acest dispozitiv.
+
+Folosește pictograma din bara de unelte când JSON-ul este deja într-un tichet, un mesaj sau un editor.
+
+1. Apasă pictograma Formator JSON și vizualizator.
+2. Lipește o singură valoare JSON în căsuță.
+3. Alege Înfrumusețează, Minifică, Validează sau Vizualizare arbore.
+4. Citește linia de stare de sub butoane.
+5. Copiază rezultatul, sau golește căsuța și lipește alt conținut.
+6. Deschide fila întreagă când fereastra plutitoare este prea îngustă ca să compari intrarea și rezultatul.
+
+Înfrumusețează rescrie valoarea cu un rând nou la fiecare cheie și două spații la fiecare nivel. Ordinea cheilor urmează textul. Minifică elimină spațiile fără sens, ca încărcătura să încapă într-un șir de interogare sau într-un câmp. Validează nu rescrie nimic. Analizează, iar la eșec arată mesajul analizorului, linia, coloana și un extras scurt cu linia marcată. Vizualizare arbore folosește aceeași așezare pliabilă ca pagina JSON brută, în panoul de rezultat.
+
+- Tipărire îngrijită cu indentare de două spații
+- Minificare pe o linie pentru câmpuri și șiruri de interogare
+- Validare care numește linia și coloana
+- Obiecte și tablouri care se restrâng, cu numărul de descendenți
+- Un cuvânt vizibil pentru șiruri, numere, valori booleene și null
+- Adrese http și https clicabile
+- Text brut lângă arborele analizat
+- Copie a JSON-ului înfrumusețat
+- Temă luminoasă și întunecată, la început după sistem
+- Așezare pe toată fila când îți trebuie mai mult loc
+
+Formatorul acceptă o singură valoare JSON, aceeași regulă ca un corp de răspuns. O virgulă la final, un apostrof sau un comentariu este invalid. Linia de stare o spune, fără să ghicească ce ai vrut. Intrarea goală este raportată ca goală, nu ca o cădere. Ramurile de sub nivelul trei pornesc restrânse. Tablourile și obiectele foarte lungi arată primul grup de intrări și un control pentru rest, ca o încărcătură mare să nu blocheze fila.
+
+Extensia nu adaugă o cerere de rețea proprie. Nu există modul de analitice, script de la distanță sau cont. Singura valoare scrisă pe disc este tema pe care o fixezi, păstrată local ca cuvântul luminos sau întunecat. Dacă nu fixezi o temă, nu se scrie nimic. Eliminarea extensiei ia cuvântul salvat odată cu restul datelor locale.
+
+Accesul la site-uri are o singură treabă: să remarce o filă al cărei document este JSON brut și să deseneze arborele. Pe orice altă pagină scriptul revine imediat. Nu citește articolul, formularul sau adresa scrisă și nu schimbă pagina. Stocarea ține doar tema. Extensia nu cere istoric, cookie-uri, semne de carte sau parole.
+
+Câteva obiceiuri fac raportul mai credibil. Dacă validarea indică o coloană, uită-te la caracterul dinaintea ei. O virgulă lipsă stă de obicei acolo. Restrânge tabloul lung înainte să vezi un obiect. Înfrumusețează întâi și minifică doar după ce forma arată bine. Deschide fila întreagă pentru o încărcătură citită mai mult de un minut. Folosește Copiază când o unealtă vrea forma indentată și Brut când vrei textul exact al serverului.
+
+Formator JSON și vizualizator este o unealtă cu un singur scop. Formatează JSON-ul lipit și afișează documentele JSON deschise. În bara de unelte nu este un al doilea produs, nu este un spațiu unde să te conectezi și nu se încarcă cod din rețea după instalare. Ceea ce vezi este toată extensia: o căsuță de lipire care înfrumusețează, validează și minifică, și un arbore pentru paginile JSON brute.

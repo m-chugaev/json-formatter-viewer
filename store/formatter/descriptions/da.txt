@@ -1,0 +1,41 @@
+JSON-formater og fremviser gør JSON, du indsætter, læsevenligt og åbner en rå JSON-side som et sammenklappeligt træ. Forskøn sætter et indryk på to mellemrum, Minificer giver én linje, og Validér angiver linje og kolonne, når syntaksen er forkert. Træet er JSON-fremviseren. Indsætningsfeltet er JSON-formateren. Handlingen Forskøn er JSON-forskønneren. Alle tre ligger i denne ene udvidelse.
+
+Folk, der læser API-svar, eksporterede indstillinger og testfiler, bruger tiden på at parre parenteser. Udvidelsen klarer den læsning i den fane, du allerede har åben. Tekst, du indsætter, og JSON, du åbner, bliver på enheden. Det bliver ikke uploadet, ikke logget og ikke knyttet til en konto.
+
+En rå JSON-side genkendes ud fra dokumentet selv. Det sædvanlige er en adresse, der returnerer en JSON-mediatype, som browseren viser som almindelig tekst. Udvidelsen fortolker teksten og erstatter den med et fremhævet træ. Et almindeligt websted bliver stående, som siden skrev det, også når siden kun nævner JSON eller viser et eksempel i en artikel. Hvis et svar påstår at være JSON og ikke kan fortolkes, bliver den oprindelige tekst stående, og fejlen angiver linje og kolonne.
+
+✦ Strenge, tal, true, false og null forbliver læsbare som ord. Farve er et andet spor, ikke det eneste.
+
+Objekter og arrays viser, hvor mange underordnede de har. Hver gren har en kontrol til at folde sammen, så et stort objekt kan lukkes. Fold alle ud åbner hver gren, der allerede er bygget. Fold alle sammen lader den øverste klamme stå. En http- eller https-adresse inde i en streng bliver et link og åbner i en ny fane. Rå viser den nøjagtige tekst, serveren sendte, med de oprindelige mellemrum. Kopiér lægger et pænt aftryk med to mellemrum i udklipsholderen. Indtil du vælger andet, følger temaet systemindstillingen, og et fastgjort lyst eller mørkt valg gemmes kun på denne enhed.
+
+Brug ikonet på værktøjslinjen, når JSON allerede ligger i en sag, en besked eller en editor.
+
+1. Klik på ikonet JSON-formater og fremviser.
+2. Indsæt én JSON-værdi i feltet.
+3. Vælg Forskøn, Minificer, Validér eller Trævisning.
+4. Læs statuslinjen under knapperne.
+5. Kopiér resultatet, eller ryd feltet og indsæt en anden nyttelast.
+6. Åbn hele fanen, når popup-vinduet er for smalt til at sammenligne input og resultat.
+
+Forskøn skriver værdien om med et linjeskift for hver nøgle og to mellemrum for hvert niveau. Nøglernes rækkefølge følger rækkefølgen i teksten. Minificer fjerner uvæsentlige mellemrum, så nyttelasten passer i en forespørgselsstreng eller ét enkelt felt. Validér skriver ikke noget om. Det fortolker, og ved fejl vises fortolkerens besked sammen med linje og kolonne plus et kort uddrag, hvor den linje er markeret. Trævisning bruger samme sammenklappelige layout som en rå JSON-side, inde i resultatruden.
+
+- Pænt aftryk med indryk på to mellemrum
+- Minificering på én linje til felter og forespørgselsstrenge
+- Validering, der angiver linje og kolonne
+- Sammenklappelige objekter og arrays med antal underordnede
+- Et synligt ord for strenge, tal, boolske værdier og null
+- Klikbare http- og https-adresser
+- Rå tekst ved siden af det fortolkede træ
+- Kopi af det forskønnede JSON
+- Lyst og mørkt tema, fra start efter systemet
+- Et layout i hele fanen, når du har brug for mere plads
+
+Formateren tager imod én JSON-værdi, samme regel som en svarkrop. Et efterstillet komma, et enkelt anførselstegn eller en kommentar er ugyldigt. Statuslinjen siger det i stedet for at gætte, hvad du mente. Tomt input meldes som tomt, ikke som et nedbrud. Grene under tredje niveau starter sammenklappede. Meget lange arrays og objekter viser den første gruppe poster og en kontrol til resten, så en stor nyttelast ikke fryser fanen.
+
+Udvidelsen tilføjer ikke en netværksanmodning for sig selv. Der er intet analysemodul, intet fjernscript og ingen konto. Den eneste værdi, der skrives til disk, er det tema, du fastgør, gemt lokalt som ordet lyst eller mørkt. Hvis du aldrig fastgør et tema, skrives der ingenting. Fjerner du udvidelsen, fjernes det gemte ord sammen med resten af dens lokale data.
+
+Adgang til websteder findes til ét job: at bemærke en fane, hvis dokument er rå JSON, og tegne træet. På enhver anden side vender scriptet straks tilbage. Det læser ikke artiklen, formularen eller adressen, du skrev, og det ændrer ikke siden. Lageret holder kun temaet. Udvidelsen beder ikke om historik, cookies, bogmærker eller adgangskoder.
+
+Et par vaner gør en rapport lettere at stole på. Hvis valideringen peger på en kolonne, så se på tegnet lige før den. Et manglende komma sidder som regel dér. Fold et langt array sammen, før du gennemgår ét objekt. Forskøn først, og minificer kun, når formen ser rigtig ud. Åbn hele fanen til en nyttelast, du skal læse i mere end et minut. Brug Kopiér, når et andet værktøj vil have den indrykkede form, og Rå, når du skal bruge den nøjagtige servertekst.
+
+JSON-formater og fremviser er et værktøj med ét formål. Det formaterer JSON, du indsætter, og viser JSON-dokumenter, du åbner. Der er ikke et andet produkt på værktøjslinjen, ikke et arbejdsområde at logge ind på, og der hentes ingen kode fra netværket efter installationen. Det, du ser, er hele udvidelsen: et indsætningsfelt, der forskønner, validerer og minificerer, og et træ til rå JSON-sider.

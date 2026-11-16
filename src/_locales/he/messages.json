@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "מעצב JSON ומציג"
+  },
+  "description": {
+    "message": "מעצב JSON לייפוי, לאימות ולדחיסת JSON, עם תצוגת עץ לדפים גולמיים."
+  },
+  "lede": {
+    "message": "הדביקו JSON כדי לייפות, לאמת, לדחוס או לפתוח כעץ."
+  },
+  "inputLabel": {
+    "message": "קלט JSON"
+  },
+  "inputHint": {
+    "message": "הדביקו ערך JSON אחד. הערות ופסיקים בסוף אינם JSON תקין."
+  },
+  "outputHeading": {
+    "message": "תוצאה"
+  },
+  "beautify": {
+    "message": "ייפוי"
+  },
+  "minify": {
+    "message": "דחיסה"
+  },
+  "validate": {
+    "message": "אימות"
+  },
+  "tree": {
+    "message": "עץ"
+  },
+  "raw": {
+    "message": "גולמי"
+  },
+  "copy": {
+    "message": "העתקה"
+  },
+  "copied": {
+    "message": "הועתק"
+  },
+  "clear": {
+    "message": "ניקוי"
+  },
+  "expandAll": {
+    "message": "פתיחת הכול"
+  },
+  "collapseAll": {
+    "message": "סגירת הכול"
+  },
+  "switchToDark": {
+    "message": "מעבר לערכת נושא כהה"
+  },
+  "switchToLight": {
+    "message": "מעבר לערכת נושא בהירה"
+  },
+  "openTab": {
+    "message": "פתיחת לשונית מלאה"
+  },
+  "empty": {
+    "message": "הדביקו JSON כדי להתחיל."
+  },
+  "valid": {
+    "message": "JSON תקין."
+  },
+  "invalid": {
+    "message": "JSON לא תקין בשורה $LINE$, עמודה $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "הצגת $COUNT$ נוספים",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "פריט אחד"
+  },
+  "manyItems": {
+    "message": "$COUNT$ פריטים",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "אובייקט"
+  },
+  "rootArray": {
+    "message": "מערך"
+  },
+  "beautified": {
+    "message": "יופה עם הזחה של שני רווחים."
+  },
+  "minified": {
+    "message": "נדחס לשורה אחת."
+  },
+  "treeReady": {
+    "message": "העץ מוכן."
+  },
+  "cleared": {
+    "message": "נוקה."
+  },
+  "copyFailed": {
+    "message": "ההעתקה נכשלה. בחרו את התוצאה והעתיקו ידנית."
+  },
+  "rawHeading": {
+    "message": "JSON גולמי"
+  },
+  "charCount": {
+    "message": "$COUNT$ תווים",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "דילוג לקלט JSON"
+  },
+  "skipToTree": {
+    "message": "דילוג לעץ"
+  },
+  "pageLabel": {
+    "message": "דף JSON גולמי"
+  },
+  "renderTree": {
+    "message": "ציור העץ"
+  },
+  "largeFile": {
+    "message": "המסמך גדול. הטקסט הגולמי נשאר עד שתציירו את העץ."
+  },
+  "newTab": {
+    "message": "נפתח בלשונית חדשה"
+  },
+  "appTitle": {
+    "message": "מעצב JSON ומציג"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formator JSON și vizualizator"
+  },
+  "description": {
+    "message": "Formator JSON pentru înfrumusețare, validare și minificare, cu vizualizare în arbore."
+  },
+  "lede": {
+    "message": "Lipiți JSON ca să îl înfrumusețați, validați, minificați sau să îl deschideți ca arbore."
+  },
+  "inputLabel": {
+    "message": "Intrare JSON"
+  },
+  "inputHint": {
+    "message": "Lipiți o valoare JSON. Comentariile și virgulele finale nu sunt JSON valid."
+  },
+  "outputHeading": {
+    "message": "Rezultat"
+  },
+  "beautify": {
+    "message": "Înfrumusețează"
+  },
+  "minify": {
+    "message": "Minifică"
+  },
+  "validate": {
+    "message": "Validează"
+  },
+  "tree": {
+    "message": "Arbore"
+  },
+  "raw": {
+    "message": "Brut"
+  },
+  "copy": {
+    "message": "Copiază"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "clear": {
+    "message": "Golește"
+  },
+  "expandAll": {
+    "message": "Extinde tot"
+  },
+  "collapseAll": {
+    "message": "Restrânge tot"
+  },
+  "switchToDark": {
+    "message": "Treci la tema închisă"
+  },
+  "switchToLight": {
+    "message": "Treci la tema deschisă"
+  },
+  "openTab": {
+    "message": "Deschide fila completă"
+  },
+  "empty": {
+    "message": "Lipiți JSON ca să începeți."
+  },
+  "valid": {
+    "message": "JSON valid."
+  },
+  "invalid": {
+    "message": "JSON nevalid la linia $LINE$, coloana $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Arată încă $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 element"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elemente",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Obiect"
+  },
+  "rootArray": {
+    "message": "Tablou"
+  },
+  "beautified": {
+    "message": "Înfrumusețat cu indentare de două spații."
+  },
+  "minified": {
+    "message": "Minificat pe o linie."
+  },
+  "treeReady": {
+    "message": "Arborele este gata."
+  },
+  "cleared": {
+    "message": "Golit."
+  },
+  "copyFailed": {
+    "message": "Copierea a eșuat. Selectați rezultatul și copiați-l manual."
+  },
+  "rawHeading": {
+    "message": "JSON brut"
+  },
+  "charCount": {
+    "message": "$COUNT$ caractere",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Sari la intrarea JSON"
+  },
+  "skipToTree": {
+    "message": "Sari la arbore"
+  },
+  "pageLabel": {
+    "message": "Pagină JSON brută"
+  },
+  "renderTree": {
+    "message": "Desenează arborele"
+  },
+  "largeFile": {
+    "message": "Documentul este mare. Textul brut rămâne până desenați arborele."
+  },
+  "newTab": {
+    "message": "se deschide într-o filă nouă"
+  },
+  "appTitle": {
+    "message": "Formator JSON și vizualizator"
+  }
+}

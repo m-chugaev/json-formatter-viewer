@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON 포매터 및 뷰어"
+  },
+  "description": {
+    "message": "JSON 포매터. JSON을 정리하고 검사하고 압축하며, 원문 페이지를 트리로 봅니다."
+  },
+  "lede": {
+    "message": "JSON을 붙여 넣어 정리, 검사, 압축하거나 트리로 엽니다."
+  },
+  "inputLabel": {
+    "message": "JSON 입력"
+  },
+  "inputHint": {
+    "message": "JSON 값 하나를 붙여 넣으세요. 주석과 끝의 쉼표는 올바른 JSON이 아닙니다."
+  },
+  "outputHeading": {
+    "message": "결과"
+  },
+  "beautify": {
+    "message": "정리"
+  },
+  "minify": {
+    "message": "압축"
+  },
+  "validate": {
+    "message": "검사"
+  },
+  "tree": {
+    "message": "트리"
+  },
+  "raw": {
+    "message": "원문"
+  },
+  "copy": {
+    "message": "복사"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "clear": {
+    "message": "지우기"
+  },
+  "expandAll": {
+    "message": "모두 펼치기"
+  },
+  "collapseAll": {
+    "message": "모두 접기"
+  },
+  "switchToDark": {
+    "message": "어두운 테마로"
+  },
+  "switchToLight": {
+    "message": "밝은 테마로"
+  },
+  "openTab": {
+    "message": "전체 탭 열기"
+  },
+  "empty": {
+    "message": "시작하려면 JSON을 붙여 넣으세요."
+  },
+  "valid": {
+    "message": "올바른 JSON입니다."
+  },
+  "invalid": {
+    "message": "잘못된 JSON, $LINE$줄 $COL$칸.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "$COUNT$개 더 보기",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1개"
+  },
+  "manyItems": {
+    "message": "$COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "객체"
+  },
+  "rootArray": {
+    "message": "배열"
+  },
+  "beautified": {
+    "message": "공백 두 칸으로 들여 써서 정리했습니다."
+  },
+  "minified": {
+    "message": "한 줄로 압축했습니다."
+  },
+  "treeReady": {
+    "message": "트리가 준비되었습니다."
+  },
+  "cleared": {
+    "message": "지웠습니다."
+  },
+  "copyFailed": {
+    "message": "복사에 실패했습니다. 결과를 선택해 직접 복사하세요."
+  },
+  "rawHeading": {
+    "message": "원문 JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$자",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "JSON 입력으로"
+  },
+  "skipToTree": {
+    "message": "트리로"
+  },
+  "pageLabel": {
+    "message": "원문 JSON 페이지"
+  },
+  "renderTree": {
+    "message": "트리 그리기"
+  },
+  "largeFile": {
+    "message": "문서가 큽니다. 트리를 그리기 전까지 원문이 보입니다."
+  },
+  "newTab": {
+    "message": "새 탭에서 열립니다"
+  },
+  "appTitle": {
+    "message": "JSON 포매터 및 뷰어"
+  }
+}

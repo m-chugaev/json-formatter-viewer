@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formátovač JSON a prehliadač"
+  },
+  "description": {
+    "message": "Formátovač JSON na skrášlenie, kontrolu a minifikáciu JSON a stromové zobrazenie."
+  },
+  "lede": {
+    "message": "Vložte JSON, ak ho chcete skrášliť, skontrolovať, minifikovať alebo otvoriť ako strom."
+  },
+  "inputLabel": {
+    "message": "Vstup JSON"
+  },
+  "inputHint": {
+    "message": "Vložte jednu hodnotu JSON. Komentáre a koncové čiarky nie sú platné JSON."
+  },
+  "outputHeading": {
+    "message": "Výsledok"
+  },
+  "beautify": {
+    "message": "Skrášliť"
+  },
+  "minify": {
+    "message": "Minifikovať"
+  },
+  "validate": {
+    "message": "Skontrolovať"
+  },
+  "tree": {
+    "message": "Strom"
+  },
+  "raw": {
+    "message": "Surové"
+  },
+  "copy": {
+    "message": "Kopírovať"
+  },
+  "copied": {
+    "message": "Skopírované"
+  },
+  "clear": {
+    "message": "Vymazať"
+  },
+  "expandAll": {
+    "message": "Rozbaliť všetko"
+  },
+  "collapseAll": {
+    "message": "Zbaliť všetko"
+  },
+  "switchToDark": {
+    "message": "Prepnúť na tmavý motív"
+  },
+  "switchToLight": {
+    "message": "Prepnúť na svetlý motív"
+  },
+  "openTab": {
+    "message": "Otvoriť celú kartu"
+  },
+  "empty": {
+    "message": "Vložte JSON a začnite."
+  },
+  "valid": {
+    "message": "Platné JSON."
+  },
+  "invalid": {
+    "message": "Neplatné JSON na riadku $LINE$, stĺpec $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Zobraziť ďalších $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 položka"
+  },
+  "manyItems": {
+    "message": "$COUNT$ položiek",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekt"
+  },
+  "rootArray": {
+    "message": "Pole"
+  },
+  "beautified": {
+    "message": "Skrášlené s odsadením dvoch medzier."
+  },
+  "minified": {
+    "message": "Minifikované na jeden riadok."
+  },
+  "treeReady": {
+    "message": "Strom je pripravený."
+  },
+  "cleared": {
+    "message": "Vymazané."
+  },
+  "copyFailed": {
+    "message": "Kopírovanie zlyhalo. Vyberte výsledok a skopírujte ho ručne."
+  },
+  "rawHeading": {
+    "message": "Surové JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ znakov",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Prejsť na vstup JSON"
+  },
+  "skipToTree": {
+    "message": "Prejsť na strom"
+  },
+  "pageLabel": {
+    "message": "Surová stránka JSON"
+  },
+  "renderTree": {
+    "message": "Vykresliť strom"
+  },
+  "largeFile": {
+    "message": "Dokument je veľký. Surový text zostane, kým nevykreslíte strom."
+  },
+  "newTab": {
+    "message": "otvorí sa na novej karte"
+  },
+  "appTitle": {
+    "message": "Formátovač JSON a prehliadač"
+  }
+}

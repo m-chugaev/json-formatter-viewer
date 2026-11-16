@@ -1,0 +1,41 @@
+JSON-formaterare och visare gör JSON som du klistrar in lättläst och öppnar en rå JSON-sida som ett hopfällbart träd. Försköna sätter ett indrag på två mellanslag, Minifiera ger en enda rad och Validera anger rad och kolumn när syntaxen är fel. Trädet är JSON-visaren. Inklistringsrutan är JSON-formateraren. Åtgärden Försköna är JSON-förskönaren. Alla tre finns i det här enda tillägget.
+
+Den som läser API-svar, exporterade inställningar och testfiler lägger tid på att para parenteser. Tillägget gör den läsningen i fliken du redan har öppen. Text du klistrar in, och JSON du öppnar, stannar på enheten. Ingenting laddas upp, loggas eller knyts till ett konto.
+
+En rå JSON-sida känns igen på dokumentet självt. Det vanliga fallet är en adress som svarar med en JSON-mediatyp, som webbläsaren sedan visar som vanlig text. Tillägget tolkar texten och byter ut den mot ett markerat träd. En vanlig webbplats lämnas exakt som sidan skrev den, även när den bara nämner JSON eller visar ett exempel i en artikel. Om ett svar utger sig för att vara JSON och inte går att tolka, finns originaltexten kvar och felet anger rad och kolumn.
+
+✦ Strängar, tal, true, false och null förblir läsbara som ord. Färg är en andra signal, inte den enda.
+
+Objekt och arrayer visar hur många underordnade de har. Varje gren har en utfällningskontroll, så ett stort objekt kan fällas ihop. Fäll ut alla öppnar varje gren som redan är byggd. Fäll ihop alla lämnar den översta klammern. En http- eller https-adress inuti en sträng blir en länk och öppnas i en ny flik. Rå visar den exakta texten som servern skickade, inklusive de ursprungliga mellanrummen. Kopiera lägger en snygg utskrift med två mellanslag på urklipp. Tills du väljer annat följer temat systeminställningen, och ett fäst ljust eller mörkt val lagras bara på den här enheten.
+
+Använd ikonen i verktygsfältet när JSON redan ligger i ett ärende, ett meddelande eller en redigerare.
+
+1. Klicka på ikonen JSON-formaterare och visare.
+2. Klistra in ett JSON-värde i rutan.
+3. Välj Försköna, Minifiera, Validera eller Trädvy.
+4. Läs statusraden under knapparna.
+5. Kopiera resultatet, eller töm rutan och klistra in en annan nyttolast.
+6. Öppna hela fliken när popuppen är för smal för att jämföra indata och resultat.
+
+Försköna skriver om värdet med en ny rad för varje nyckel och två mellanslag för varje nivå. Nyckelordningen följer ordningen i texten. Minifiera tar bort betydelselösa blanktecken så att nyttolasten ryms i en frågesträng eller ett enda fält. Validera skriver inte om någonting. Det tolkar, och vid fel visas tolkarens meddelande tillsammans med rad och kolumn, plus ett kort utdrag där den raden är markerad. Trädvy använder samma hopfällbara layout som en rå JSON-sida, inne i resultatrutan.
+
+- Snygg utskrift med indrag på två mellanslag
+- Minifiering till en rad för fält och frågesträngar
+- Validering som anger rad och kolumn
+- Hopfällbara objekt och arrayer med antal underordnade
+- Ett synligt ord för strängar, tal, booleska värden och null
+- Klickbara http- och https-adresser
+- Råtext bredvid det tolkade trädet
+- Kopia av det förskönade JSON
+- Ljust och mörkt tema, från början enligt systemet
+- En hel flik när du behöver mer plats
+
+Formateraren tar emot ett JSON-värde, samma regel som en svarskropp. Ett avslutande komma, ett enkelt citattecken eller en kommentar är ogiltigt. Statusraden säger det i stället för att gissa vad du menade. Tom indata rapporteras som tom, inte som en krasch. Grenar under den tredje nivån börjar hopfällda. Mycket långa arrayer och objekt visar den första gruppen poster och en kontroll för resten, så att en stor nyttolast inte låser fliken.
+
+Tillägget lägger inte till en egen nätverksförfrågan. Det finns ingen analysmodul, inget fjärrskript och inget konto. Det enda värdet som skrivs till disk är temat du fäster, lagrat lokalt som ordet ljust eller mörkt. Om du aldrig fäster ett tema skrivs ingenting. Tar du bort tillägget försvinner det sparade ordet tillsammans med resten av dess lokala data.
+
+Åtkomst till webbplatser finns för ett enda jobb: att märka en flik vars dokument är rå JSON och rita trädet. På varje annan sida återvänder skriptet genast. Det läser inte artikeln, formuläret eller adressen du skrev, och det ändrar inte sidan. Lagringen håller bara temat. Tillägget begär inte historik, kakor, bokmärken eller lösenord.
+
+Några vanor gör en felrapport lättare att lita på. Om valideringen pekar på en kolumn, titta på tecknet precis före den. Ett saknat komma brukar sitta där. Fäll ihop en lång array innan du granskar ett objekt. Försköna först och minifiera bara när formen ser rätt ut. Öppna hela fliken för en nyttolast du ska läsa i mer än en minut. Använd Kopiera när ett annat verktyg vill ha den indragna formen, och Rå när du behöver den exakta servertexten.
+
+JSON-formaterare och visare är ett verktyg med ett enda syfte. Det formaterar JSON du klistrar in och visar JSON-dokument du öppnar. Det finns ingen andra produkt i verktygsfältet, ingen arbetsyta att logga in på och ingen kod som hämtas från nätverket efter installationen. Det du ser är hela tillägget: en inklistringsruta som förskönar, validerar och minifierar, och ett träd för råa JSON-sidor.

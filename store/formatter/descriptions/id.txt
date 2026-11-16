@@ -1,0 +1,41 @@
+Pemformat JSON dan penampil merapikan JSON yang Anda tempel dan membuka halaman JSON mentah sebagai pohon lipat. Percantik menyisipkan indentasi dua spasi, Ringkas mengembalikan satu baris, dan Validasi menyebut baris serta kolom saat sintaks salah. Pohon adalah penampil JSON. Kotak tempel adalah pemformat JSON. Tindakan Percantik adalah pemercantik JSON. Ketiganya ada dalam ekstensi ini.
+
+Orang yang membaca muatan API, pengaturan ekspor, dan berkas uji menghabiskan waktu mencocokkan tanda kurung. Ekstensi ini membaca itu di tab yang sudah terbuka. Teks yang Anda tempel, dan JSON yang Anda buka, tetap di perangkat. Teks itu tidak diunggah, tidak dicatat, dan tidak diikat ke akun.
+
+Halaman JSON mentah dikenali dari dokumen itu sendiri. Kasus yang biasa adalah alamat yang mengembalikan jenis media JSON, lalu peramban menampilkannya sebagai teks polos. Ekstensi mengurai teks itu dan menggantinya dengan pohon yang disorot. Situs biasa dibiarkan persis seperti yang ditulis situs, termasuk halaman yang hanya menyebut JSON atau contoh di dalam artikel. Jika respons mengaku JSON dan tidak terurai, teks asli tetap ada dan kesalahan melaporkan baris serta kolom.
+
+✦ String, angka, true, false, dan null tetap terbaca sebagai kata. Warna adalah isyarat kedua, bukan satu-satunya isyarat.
+
+Objek dan array menunjukkan berapa banyak anak yang mereka pegang. Setiap cabang punya kontrol, jadi objek besar dapat dilipat. Bentangkan semua membuka setiap cabang yang sudah dibangun. Ciutkan semua menyisakan kurung kurawal atas. Alamat http atau https dalam string menjadi tautan dan terbuka di tab baru. Mentah menampilkan teks persis server, termasuk spasi aslinya. Salin menaruh cetak rapi dua spasi di papan klip. Sampai Anda memilih lain, tema mengikuti pengaturan sistem, dan pilihan terang atau gelap yang disematkan, tersimpan hanya di perangkat ini.
+
+Gunakan ikon bilah saat JSON sudah berada di tiket, pesan, atau editor.
+
+1. Klik ikon Pemformat JSON dan penampil.
+2. Tempel satu nilai JSON ke dalam kotak.
+3. Pilih Percantik, Ringkas, Validasi, atau Tampilan pohon.
+4. Baca baris status di bawah tombol.
+5. Salin hasilnya, atau kosongkan kotak dan tempel muatan lain.
+6. Buka tab penuh bila jendela sembul terlalu sempit untuk perbandingan masukan dan hasil.
+
+Percantik menulis ulang nilai dengan baris baru untuk setiap kunci dan dua spasi untuk setiap tingkat. Urutan kunci mengikuti urutan dalam teks. Ringkas menghapus spasi tak bermakna agar muatan muat di string kueri atau satu bidang. Validasi tidak menulis ulang apa pun. Ia mengurai, dan saat gagal menampilkan pesan pengurai bersama baris dan kolom, plus kutipan pendek dengan baris itu ditandai. Tampilan pohon memakai tata letak lipat yang sama dengan halaman JSON mentah, di panel hasil.
+
+- Cetak rapi dengan indentasi dua spasi
+- Ringkas satu baris untuk bidang dan string kueri
+- Validasi yang menyebut baris dan kolom
+- Objek dan array yang dapat dilipat dengan jumlah anak
+- Kata terlihat untuk string, angka, boolean, dan null
+- Alamat http dan https yang dapat diklik
+- Teks mentah di samping pohon yang diurai
+- Salinan JSON yang dipercantik
+- Tema terang dan gelap, awalnya dari pengaturan sistem
+- Tata letak tab penuh saat perlu lebih banyak ruang
+
+Pemformat menerima satu nilai JSON, aturan yang sama dengan isi respons. Koma di akhir, tanda kutip tunggal, atau komentar tidak valid. Baris status mengatakannya, tanpa menebak maksud Anda. Masukan kosong dilaporkan sebagai kosong, bukan sebagai kerusakan. Cabang di bawah tingkat ketiga mulai terlipat. Array dan objek panjang menampilkan kelompok pertama dan kontrol untuk sisanya, supaya muatan besar tidak membekukan tab.
+
+Ekstensi tidak menambahkan permintaan jaringan sendiri. Tidak ada modul analitik, tidak ada skrip jarak jauh, dan tidak ada akun. Nilai satu-satunya di disk adalah tema yang Anda sematkan, tersimpan lokal sebagai kata terang atau gelap. Jika Anda tidak pernah menyematkan tema, tidak ada yang ditulis. Menghapus ekstensi menghapus kata itu bersama data lokal lainnya.
+
+Akses ke situs punya satu tugas: melihat tab yang dokumennya JSON mentah dan menggambar pohon. Di halaman lain skrip segera kembali. Skrip tidak membaca artikel, formulir, atau alamat yang Anda ketik, dan tidak mengubah halaman. Penyimpanan hanya menyimpan tema. Ekstensi tidak meminta riwayat, kuki, markah, atau kata sandi.
+
+Beberapa kebiasaan membuat laporan lebih tepercaya. Jika validasi menunjuk suatu kolom, lihat karakter tepat sebelumnya. Koma yang hilang biasanya berada di situ. Lipat array yang panjang sebelum meninjau satu objek. Percantik dahulu dan ringkas hanya setelah bentuknya benar. Buka tab penuh untuk muatan yang Anda baca lebih dari satu menit. Gunakan Salin bila alat lain ingin bentuk berindentasi, dan Mentah bila perlu teks server yang persis.
+
+Pemformat JSON dan penampil adalah alat dengan satu tujuan. Ia memformat JSON yang Anda tempel, dan menampilkan dokumen JSON yang Anda buka. Tidak ada produk kedua di bilah, tidak ada ruang kerja untuk masuk, dan tidak ada kode dari jaringan setelah pemasangan. Yang Anda lihat adalah seluruh ekstensi: kotak tempel yang mempercantik, memvalidasi, dan meringkas, serta pohon untuk halaman JSON mentah.

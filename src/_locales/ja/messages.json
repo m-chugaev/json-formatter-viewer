@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSONフォーマッター＆ビューア"
+  },
+  "description": {
+    "message": "JSONフォーマッター。整形、検証、圧縮と、生のJSONページのツリー表示。"
+  },
+  "lede": {
+    "message": "JSONを貼り付けて、整形、検証、圧縮、またはツリー表示します。"
+  },
+  "inputLabel": {
+    "message": "JSON入力"
+  },
+  "inputHint": {
+    "message": "JSON値を一つ貼り付けます。コメントと末尾のコンマは有効なJSONではありません。"
+  },
+  "outputHeading": {
+    "message": "結果"
+  },
+  "beautify": {
+    "message": "整形"
+  },
+  "minify": {
+    "message": "圧縮"
+  },
+  "validate": {
+    "message": "検証"
+  },
+  "tree": {
+    "message": "ツリー"
+  },
+  "raw": {
+    "message": "生"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "clear": {
+    "message": "消去"
+  },
+  "expandAll": {
+    "message": "すべて展開"
+  },
+  "collapseAll": {
+    "message": "すべて折りたたむ"
+  },
+  "switchToDark": {
+    "message": "ダークテーマにする"
+  },
+  "switchToLight": {
+    "message": "ライトテーマにする"
+  },
+  "openTab": {
+    "message": "全画面タブを開く"
+  },
+  "empty": {
+    "message": "始めるにはJSONを貼り付けます。"
+  },
+  "valid": {
+    "message": "有効なJSONです。"
+  },
+  "invalid": {
+    "message": "無効なJSONです。$LINE$行、$COL$列。",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "あと$COUNT$件を表示",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1件"
+  },
+  "manyItems": {
+    "message": "$COUNT$件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "オブジェクト"
+  },
+  "rootArray": {
+    "message": "配列"
+  },
+  "beautified": {
+    "message": "空白二つで字下げして整形しました。"
+  },
+  "minified": {
+    "message": "一行に圧縮しました。"
+  },
+  "treeReady": {
+    "message": "ツリーの準備ができました。"
+  },
+  "cleared": {
+    "message": "消去しました。"
+  },
+  "copyFailed": {
+    "message": "コピーに失敗しました。結果を選んで手動でコピーしてください。"
+  },
+  "rawHeading": {
+    "message": "生のJSON"
+  },
+  "charCount": {
+    "message": "$COUNT$文字",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "JSON入力へ"
+  },
+  "skipToTree": {
+    "message": "ツリーへ"
+  },
+  "pageLabel": {
+    "message": "生のJSONページ"
+  },
+  "renderTree": {
+    "message": "ツリーを描く"
+  },
+  "largeFile": {
+    "message": "文書が大きいです。ツリーを描くまで生のテキストを表示します。"
+  },
+  "newTab": {
+    "message": "新しいタブで開きます"
+  },
+  "appTitle": {
+    "message": "JSONフォーマッター＆ビューア"
+  }
+}

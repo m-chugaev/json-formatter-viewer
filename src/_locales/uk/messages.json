@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Форматер JSON і перегляд"
+  },
+  "description": {
+    "message": "Форматер JSON: оформити, перевірити й стиснути JSON, плюс дерево для сирих сторінок."
+  },
+  "lede": {
+    "message": "Вставте JSON, щоб прикрасити, перевірити, стиснути або відкрити деревом."
+  },
+  "inputLabel": {
+    "message": "Введення JSON"
+  },
+  "inputHint": {
+    "message": "Вставте одне значення JSON. Коментарі та зайві коми неприпустимі."
+  },
+  "outputHeading": {
+    "message": "Результат"
+  },
+  "beautify": {
+    "message": "Прикрасити"
+  },
+  "minify": {
+    "message": "Стиснути"
+  },
+  "validate": {
+    "message": "Перевірити"
+  },
+  "tree": {
+    "message": "Дерево"
+  },
+  "raw": {
+    "message": "Як є"
+  },
+  "copy": {
+    "message": "Копіювати"
+  },
+  "copied": {
+    "message": "Скопійовано"
+  },
+  "clear": {
+    "message": "Очистити"
+  },
+  "expandAll": {
+    "message": "Розгорнути все"
+  },
+  "collapseAll": {
+    "message": "Згорнути все"
+  },
+  "switchToDark": {
+    "message": "Темна тема"
+  },
+  "switchToLight": {
+    "message": "Світла тема"
+  },
+  "openTab": {
+    "message": "Відкрити вкладку"
+  },
+  "empty": {
+    "message": "Вставте JSON, щоб почати."
+  },
+  "valid": {
+    "message": "JSON правильний."
+  },
+  "invalid": {
+    "message": "Неправильний JSON, рядок $LINE$, стовпець $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Показати ще $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 елемент"
+  },
+  "manyItems": {
+    "message": "$COUNT$ елементів",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Об’єкт"
+  },
+  "rootArray": {
+    "message": "Масив"
+  },
+  "beautified": {
+    "message": "Прикрашено з відступом у два пробіли."
+  },
+  "minified": {
+    "message": "Стиснуто в один рядок."
+  },
+  "treeReady": {
+    "message": "Дерево готове."
+  },
+  "cleared": {
+    "message": "Очищено."
+  },
+  "copyFailed": {
+    "message": "Не вдалося скопіювати. Виділіть результат і скопіюйте вручну."
+  },
+  "rawHeading": {
+    "message": "Початковий JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ символів",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "До введення JSON"
+  },
+  "skipToTree": {
+    "message": "До дерева"
+  },
+  "pageLabel": {
+    "message": "Сира JSON-сторінка"
+  },
+  "renderTree": {
+    "message": "Побудувати дерево"
+  },
+  "largeFile": {
+    "message": "Документ великий. Початковий текст видно, доки ви не побудуєте дерево."
+  },
+  "newTab": {
+    "message": "відкривається в новій вкладці"
+  },
+  "appTitle": {
+    "message": "Форматер JSON і перегляд"
+  }
+}

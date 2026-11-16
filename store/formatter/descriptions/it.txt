@@ -1,0 +1,41 @@
+Formattatore JSON e visualizzatore rende leggibile il JSON che incolli e apre una pagina JSON grezza come un albero richiudibile. Abbellisci inserisce un rientro di due spazi, Riduci mette il valore su una riga e Convalida indica riga e colonna quando la sintassi è sbagliata. L’albero è il visualizzatore JSON. La casella di incolla è il formattatore JSON. L’azione Abbellisci è l’abbellitore JSON. Tutte e tre stanno in questa sola estensione.
+
+Chi legge risposte di API, impostazioni esportate e file di prova passa il tempo ad accoppiare le parentesi. Questa estensione fa quella lettura nella scheda già aperta. Il testo che incolli e il JSON che apri restano sul dispositivo. Non vengono caricati, registrati o legati a un account.
+
+Una pagina JSON grezza si riconosce dal documento stesso. Il caso solito è un indirizzo che restituisce un tipo di contenuto JSON e che il browser mostra come testo semplice. L’estensione analizza quel testo e lo sostituisce con un albero evidenziato. Un sito normale resta come lo ha scritto il sito, anche se parla solo di JSON o mostra un esempio in un articolo. Se una risposta dice di essere JSON e non si legge, il testo originale resta visibile e l’errore indica riga e colonna.
+
+✦ Stringhe, numeri, true, false e null restano leggibili come parole. Il colore è un secondo indizio, non l’unico.
+
+Oggetti e array mostrano quanti figli contengono. Ogni ramo ha un controllo di apertura, così un oggetto grande può chiudersi. Espandi tutto apre ogni ramo già costruito. Comprimi tutto lascia la parentesi in cima. Un indirizzo http o https dentro una stringa diventa un link e si apre in una nuova scheda. Grezzo mostra il testo esatto inviato dal server, spazi originali compresi. Copia mette negli appunti una versione con rientro di due spazi. Finché non scegli altro, il tema segue l’impostazione di sistema, e una scelta chiara o scura fissata resta solo su questo dispositivo.
+
+Usa l’icona della barra quando il JSON è già in un ticket, in un messaggio o in un editor.
+
+1. Fai clic sull’icona Formattatore JSON e visualizzatore.
+2. Incolla un valore JSON nella casella.
+3. Scegli Abbellisci, Riduci, Convalida o Vista ad albero.
+4. Leggi la riga di stato sotto i pulsanti.
+5. Copia il risultato, oppure svuota la casella e incolla un altro carico.
+6. Apri la scheda intera quando il riquadro è troppo stretto per confrontare ingresso e risultato.
+
+Abbellisci riscrive il valore con un a capo per ogni chiave e due spazi per ogni livello. L’ordine delle chiavi segue quello del testo. Riduci toglie gli spazi non significativi perché il carico stia in una query o in un solo campo. Convalida non riscrive nulla. Analizza il testo e, se fallisce, mostra il messaggio dell’analizzatore insieme a riga e colonna, più un breve estratto con quella riga segnata. La vista ad albero usa lo stesso layout richiudibile di una pagina JSON grezza, nel riquadro del risultato.
+
+- Stampa ordinata con rientro di due spazi
+- Riduzione su una riga per campi e query
+- Convalida che nomina riga e colonna
+- Oggetti e array richiudibili con il numero dei figli
+- Una parola visibile per stringhe, numeri, booleani e null
+- Indirizzi http e https selezionabili
+- Testo grezzo accanto all’albero analizzato
+- Copia del JSON abbellito
+- Tema chiaro e scuro, all’inizio secondo il sistema
+- Una scheda intera quando serve più spazio
+
+Il formattatore accetta un solo valore JSON, la stessa regola del corpo di una risposta. Una virgola finale, un apice singolo o un commento non è valido. La riga di stato lo dice invece di indovinare ciò che intendevi. Un ingresso vuoto è segnalato come vuoto, non come un arresto. I rami sotto il terzo livello partono chiusi. Array e oggetti molto lunghi mostrano il primo gruppo di voci e un controllo per il resto, così un carico grande non blocca la scheda.
+
+L’estensione non aggiunge una richiesta di rete propria. Non c’è un modulo di analisi, né uno script remoto, né un account. L’unico valore scritto sul disco è il tema che fissi, salvato in locale come la parola chiaro o scuro. Se non fissi mai un tema, non si scrive nulla. Rimuovere l’estensione toglie quella parola insieme al resto dei suoi dati locali.
+
+L’accesso ai siti serve a un solo lavoro: notare una scheda il cui documento è JSON grezzo e disegnare l’albero. Su ogni altra pagina lo script torna subito. Non legge l’articolo, il modulo né l’indirizzo che hai digitato, e non cambia la pagina. La memoria tiene solo il tema. L’estensione non chiede cronologia, cookie, segnalibri o password.
+
+Alcune abitudini rendono un rapporto più affidabile. Se la convalida indica una colonna, guarda il carattere subito prima. Una virgola mancante di solito è lì. Chiudi un array lungo prima di guardare un solo oggetto. Abbellisci prima e riduci solo quando la forma è giusta. Apri la scheda intera per un carico che leggerai per più di un minuto. Usa Copia quando un altro strumento vuole la forma rientrata, e Grezzo quando ti serve il testo esatto del server.
+
+Formattatore JSON e visualizzatore è uno strumento con un solo scopo. Formatta il JSON che incolli e mostra i documenti JSON che apri. Non c’è un secondo prodotto nella barra, né uno spazio in cui accedere, né codice caricato dalla rete dopo l’installazione. Ciò che vedi è l’intera estensione: una casella che abbellisce, convalida e riduce, e un albero per le pagine JSON grezze.

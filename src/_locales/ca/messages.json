@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formatador JSON i visor"
+  },
+  "description": {
+    "message": "Formatador JSON per embellir, validar i minificar JSON, amb una vista en arbre."
+  },
+  "lede": {
+    "message": "Enganxeu JSON per embellir-lo, validar-lo, minificar-lo o obrir-lo com a arbre."
+  },
+  "inputLabel": {
+    "message": "Entrada JSON"
+  },
+  "inputHint": {
+    "message": "Enganxeu un valor JSON. Els comentaris i les comes finals no són JSON vàlid."
+  },
+  "outputHeading": {
+    "message": "Resultat"
+  },
+  "beautify": {
+    "message": "Embelleix"
+  },
+  "minify": {
+    "message": "Minifica"
+  },
+  "validate": {
+    "message": "Valida"
+  },
+  "tree": {
+    "message": "Arbre"
+  },
+  "raw": {
+    "message": "Cru"
+  },
+  "copy": {
+    "message": "Copia"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "clear": {
+    "message": "Buida"
+  },
+  "expandAll": {
+    "message": "Expandeix-ho tot"
+  },
+  "collapseAll": {
+    "message": "Replega-ho tot"
+  },
+  "switchToDark": {
+    "message": "Canvia al tema fosc"
+  },
+  "switchToLight": {
+    "message": "Canvia al tema clar"
+  },
+  "openTab": {
+    "message": "Obre la pestanya completa"
+  },
+  "empty": {
+    "message": "Enganxeu JSON per començar."
+  },
+  "valid": {
+    "message": "JSON vàlid."
+  },
+  "invalid": {
+    "message": "JSON no vàlid a la línia $LINE$, columna $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Mostra’n $COUNT$ més",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 element"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elements",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objecte"
+  },
+  "rootArray": {
+    "message": "Matriu"
+  },
+  "beautified": {
+    "message": "Embellit amb un sagnat de dos espais."
+  },
+  "minified": {
+    "message": "Minificat en una línia."
+  },
+  "treeReady": {
+    "message": "L’arbre és a punt."
+  },
+  "cleared": {
+    "message": "Buidat."
+  },
+  "copyFailed": {
+    "message": "La còpia ha fallat. Seleccioneu el resultat i copieu-lo a mà."
+  },
+  "rawHeading": {
+    "message": "JSON cru"
+  },
+  "charCount": {
+    "message": "$COUNT$ caràcters",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Ves a l’entrada JSON"
+  },
+  "skipToTree": {
+    "message": "Ves a l’arbre"
+  },
+  "pageLabel": {
+    "message": "Pàgina JSON crua"
+  },
+  "renderTree": {
+    "message": "Dibuixa l’arbre"
+  },
+  "largeFile": {
+    "message": "Aquest document és gran. El text cru es veu fins que dibuixeu l’arbre."
+  },
+  "newTab": {
+    "message": "s’obre en una pestanya nova"
+  },
+  "appTitle": {
+    "message": "Formatador JSON i visor"
+  }
+}

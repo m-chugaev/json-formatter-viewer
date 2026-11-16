@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formatador JSON e visualizador"
+  },
+  "description": {
+    "message": "Formatador JSON para embelezar, validar e minificar JSON, com visualizador em árvore."
+  },
+  "lede": {
+    "message": "Cole JSON para embelezar, validar, minificar ou abrir como árvore."
+  },
+  "inputLabel": {
+    "message": "Entrada JSON"
+  },
+  "inputHint": {
+    "message": "Cole um valor JSON. Comentários e vírgulas finais não são JSON válido."
+  },
+  "outputHeading": {
+    "message": "Resultado"
+  },
+  "beautify": {
+    "message": "Embelezar"
+  },
+  "minify": {
+    "message": "Minificar"
+  },
+  "validate": {
+    "message": "Validar"
+  },
+  "tree": {
+    "message": "Vista em árvore"
+  },
+  "raw": {
+    "message": "Cru"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "Copiado"
+  },
+  "clear": {
+    "message": "Limpar"
+  },
+  "expandAll": {
+    "message": "Expandir tudo"
+  },
+  "collapseAll": {
+    "message": "Recolher tudo"
+  },
+  "switchToDark": {
+    "message": "Mudar para o tema escuro"
+  },
+  "switchToLight": {
+    "message": "Mudar para o tema claro"
+  },
+  "openTab": {
+    "message": "Abrir separador completo"
+  },
+  "empty": {
+    "message": "Cole JSON para começar."
+  },
+  "valid": {
+    "message": "JSON válido."
+  },
+  "invalid": {
+    "message": "JSON inválido na linha $LINE$, coluna $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Mostrar mais $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 item"
+  },
+  "manyItems": {
+    "message": "$COUNT$ itens",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objeto"
+  },
+  "rootArray": {
+    "message": "Lista"
+  },
+  "beautified": {
+    "message": "Embelezado com indentação de dois espaços."
+  },
+  "minified": {
+    "message": "Minificado numa linha."
+  },
+  "treeReady": {
+    "message": "Árvore pronta."
+  },
+  "cleared": {
+    "message": "Limpo."
+  },
+  "copyFailed": {
+    "message": "A cópia falhou. Selecione o resultado e copie à mão."
+  },
+  "rawHeading": {
+    "message": "JSON cru"
+  },
+  "charCount": {
+    "message": "$COUNT$ caracteres",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Ir para a entrada JSON"
+  },
+  "skipToTree": {
+    "message": "Ir para a árvore"
+  },
+  "pageLabel": {
+    "message": "Página JSON crua"
+  },
+  "renderTree": {
+    "message": "Desenhar árvore"
+  },
+  "largeFile": {
+    "message": "Este documento é grande. O texto cru fica visível até desenhar a árvore."
+  },
+  "newTab": {
+    "message": "abre num novo separador"
+  },
+  "appTitle": {
+    "message": "Formatador JSON e visualizador"
+  }
+}

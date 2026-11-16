@@ -1,0 +1,41 @@
+Pemformat JSON dan pemapar merapikan JSON yang anda tampal dan membuka halaman JSON mentah sebagai pokok lipat. Cantikkan memasukkan inden dua ruang, Ringkaskan mengembalikan satu baris, dan Sahkan menamakan baris serta lajur apabila sintaks salah. Pokok ialah pemapar JSON. Kotak tampal ialah pemformat JSON. Tindakan Cantikkan ialah pencantik JSON. Ketiga-tiganya ada dalam sambungan ini.
+
+Pembaca muatan API, tetapan eksport dan fail ujian menghabiskan masa memadankan tanda kurung. Sambungan ini membaca itu dalam tab yang sudah terbuka. Teks yang anda tampal, dan JSON yang anda buka, kekal pada peranti. Teks itu tidak dimuat naik, tidak direkodkan, dan tidak diikat pada akaun.
+
+Halaman JSON mentah dikenali daripada dokumen itu sendiri. Kes yang biasa ialah alamat yang memulangkan jenis media JSON, lalu pelayar menunjukkannya sebagai teks biasa. Sambungan menghuraikan teks itu dan menggantikannya dengan pokok yang ditonjolkan. Tapak biasa dibiarkan tepat seperti yang ditulis tapak, termasuk halaman yang hanya menyebut JSON atau contoh di dalam artikel. Jika respons mendakwa JSON dan tidak terhurai, teks asal kekal ada dan ralat melaporkan baris serta lajur.
+
+✦ Rentetan, nombor, true, false, dan null kekal boleh dibaca sebagai perkataan. Warna ialah isyarat kedua, bukan satu-satunya isyarat.
+
+Objek dan array menunjukkan berapa banyak anak yang dipegang. Setiap cabang ada kawalan, jadi objek besar boleh dilipat. Kembangkan semua membuka setiap cabang yang sudah dibina. Runtuhkan semua meninggalkan kurungan kurawal atas. Alamat http atau https dalam rentetan menjadi pautan dan terbuka dalam tab baharu. Mentah menunjukkan teks tepat pelayan, dengan jarak asal. Salin meletakkan cetakan kemas dua ruang pada papan keratan. Sehingga anda memilih lain, tema mengikut tetapan sistem, dan pilihan cerah atau gelap yang disemat, tersimpan hanya pada peranti ini.
+
+Gunakan ikon bar apabila JSON sudah berada dalam tiket, mesej, atau penyunting.
+
+1. Klik ikon Pemformat JSON dan pemapar.
+2. Tampal satu nilai JSON ke dalam kotak.
+3. Pilih Cantikkan, Ringkaskan, Sahkan, atau Paparan pokok.
+4. Baca baris status di bawah butang.
+5. Salin hasilnya, atau kosongkan kotak dan tampal muatan lain.
+6. Buka tab penuh jika tetingkap timbul terlalu sempit untuk perbandingan input dan hasil.
+
+Cantikkan menulis semula nilai dengan baris baharu bagi setiap kunci dan dua ruang bagi setiap aras. Tertib kunci mengikut tertib dalam teks. Ringkaskan membuang jarak tak bermakna supaya muatan muat dalam rentetan pertanyaan atau satu medan. Sahkan tidak menulis semula apa-apa. Ia menghuraikan, dan apabila gagal menunjukkan mesej penghurai bersama baris dan lajur, serta petikan pendek dengan baris itu ditanda. Paparan pokok memakai reka letak lipat yang sama dengan halaman JSON mentah, di panel hasil.
+
+- Cetakan kemas dengan inden dua ruang
+- Ringkasan satu baris untuk medan dan rentetan pertanyaan
+- Pengesahan yang menamakan baris dan lajur
+- Objek dan array yang boleh dilipat dengan bilangan anak
+- Perkataan kelihatan untuk rentetan, nombor, boolean, dan null
+- Alamat http dan https yang boleh diklik
+- Teks mentah di sebelah pokok yang dihurai
+- Salinan JSON yang dicantikkan
+- Tema cerah dan gelap, pada mulanya mengikut sistem
+- Reka letak tab penuh apabila perlu lebih banyak ruang
+
+Pemformat menerima satu nilai JSON, peraturan sama dengan isi respons. Koma di hujung, tanda petik tunggal, atau komen tidak sah. Baris status mengatakannya, tanpa meneka maksud anda. Input kosong dilaporkan sebagai kosong, bukan ranap. Cabang di bawah aras ketiga bermula terlipat. Array dan objek panjang menunjukkan kumpulan pertama dan kawalan untuk selebihnya, supaya muatan besar tidak membekukan tab.
+
+Sambungan tidak menambah permintaan rangkaian sendiri. Tiada modul analitik, tiada skrip jauh, tiada akaun. Nilai satu-satunya pada cakera ialah tema yang anda semat, tersimpan tempatan sebagai perkataan cerah atau gelap. Jika anda tidak pernah menyemat tema, tiada apa yang ditulis. Mengalih keluar sambungan mengalih keluar perkataan itu bersama data tempatan yang lain.
+
+Akses ke tapak ada untuk satu tugas: melihat tab yang dokumennya JSON mentah dan melukis pokok. Pada halaman lain skrip kembali segera. Skrip tidak membaca rencana, borang, atau alamat yang anda taip, dan tidak mengubah halaman. Simpanan hanya memegang tema. Sambungan tidak meminta sejarah, kuki, penanda buku atau kata laluan.
+
+Beberapa tabiat menjadikan laporan lebih dipercayai. Jika pengesahan menunjuk lajur, lihat aksara tepat sebelumnya. Koma yang hilang biasanya berada di situ. Lipat array panjang sebelum meneliti satu objek. Cantikkan dahulu dan ringkaskan hanya bila bentuknya betul. Buka tab penuh untuk muatan yang anda baca lebih daripada seminit. Gunakan Salin jika alat lain mahu bentuk berinden, dan Mentah jika perlu teks pelayan yang tepat.
+
+Pemformat JSON dan pemapar ialah alat dengan satu tujuan. Ia memformat JSON yang anda tampal, dan memaparkan dokumen JSON yang anda buka. Tiada produk kedua pada bar, tiada ruang kerja untuk log masuk, dan tiada kod dari rangkaian selepas pemasangan. Apa yang anda lihat ialah keseluruhan sambungan: kotak tampal yang mencantikkan, mengesahkan dan meringkaskan, serta pokok untuk halaman JSON mentah.

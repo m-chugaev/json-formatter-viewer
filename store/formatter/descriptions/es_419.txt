@@ -1,0 +1,41 @@
+Formateador JSON y visor ordena el JSON que usted pega y abre una página JSON en bruto como un árbol plegable. Embellecer pone una sangría de dos espacios, Minificar devuelve una línea, y Validar indica la línea y la columna si la sintaxis falla. El árbol es el visor JSON. El cuadro para pegar es el formateador JSON. La acción Embellecer es el embellecedor JSON. Las tres están en esta extensión.
+
+Quien lee respuestas de API, ajustes exportados y archivos de prueba dedica tiempo a emparejar llaves. Esta extensión hace esa lectura en la pestaña que usted ya tiene abierta. El texto que usted pega y el JSON que abre se quedan en la computadora. No se envía, no se registra y no se liga a una cuenta.
+
+Una página JSON en bruto se reconoce por el documento. Lo habitual es una dirección que devuelve un tipo de medio JSON y el navegador la muestra como texto plano. La extensión analiza ese texto y lo sustituye por un árbol resaltado. Un sitio normal queda como lo escribió el sitio, aunque solo mencione JSON o muestre un ejemplo en un artículo. Si una respuesta dice ser JSON y no se analiza, el texto original sigue visible y el error indica la línea y la columna.
+
+✦ Las cadenas, los números, true, false y null se leen como palabras. El color es una segunda señal, no la única.
+
+Los objetos y los arreglos muestran cuántos hijos tienen. Cada rama tiene un control, así que un objeto grande puede cerrarse. Expandir todo abre cada rama ya hecha. Contraer todo deja la llave superior. Una dirección http o https en una cadena se vuelve un enlace y abre en una pestaña nueva. Crudo muestra el texto exacto del servidor, con su espaciado original. Copiar pone en el portapapeles un texto con sangría de dos espacios. Hasta que usted elija otra cosa, el tema sigue la configuración del sistema, y una elección clara u oscura fijada se guarda solo en esta computadora.
+
+Use el ícono de la barra cuando el JSON ya está en un ticket, un mensaje o un editor.
+
+1. Haga clic en el ícono Formateador JSON y visor.
+2. Pegue un valor JSON en el cuadro.
+3. Elija Embellecer, Minificar, Validar o Vista de árbol.
+4. Lea la línea de estado bajo los botones.
+5. Copie el resultado, o borre el cuadro y pegue otra carga.
+6. Abra la pestaña completa si la ventana emergente es muy angosta para comparar la entrada y el resultado.
+
+Embellecer reescribe el valor con un salto de línea por clave y dos espacios por nivel. El orden de las claves sigue el del texto. Minificar quita el espacio inútil para que la carga quepa en una cadena de consulta o en un campo. Validar no reescribe nada. Analiza y, si falla, muestra el mensaje del analizador con la línea y la columna, y un fragmento corto con esa línea marcada. La vista de árbol usa el mismo diseño plegable de una página JSON en bruto, en el panel de resultado.
+
+- Impresión con sangría de dos espacios
+- Minificado de una línea para campos y consultas
+- Validación que indica la línea y la columna
+- Objetos y arreglos plegables con la cuenta de hijos
+- Palabra visible para cadenas, números, booleanos y null
+- Direcciones http y https con clic
+- Texto crudo junto al árbol analizado
+- Copia del JSON embellecido
+- Tema claro y oscuro, al inicio según el sistema
+- Pestaña completa si usted necesita más espacio
+
+El formateador acepta un solo valor JSON, la misma regla del cuerpo de una respuesta. Una coma final, una comilla simple o un comentario no es válido. La línea de estado lo dice sin adivinar su intención. Una entrada vacía se informa como vacía, no como un fallo. Las ramas bajo el tercer nivel empiezan cerradas. Los arreglos y objetos muy largos muestran el primer grupo y un control del resto, para que una carga grande no congele la pestaña.
+
+La extensión no agrega una solicitud de red propia. No hay módulo de analítica, ni script remoto, ni cuenta. El único valor en el disco es el tema que usted fija, guardado en local como la palabra claro u oscuro. Si usted nunca fija un tema, no se escribe nada. Quitar la extensión quita esa palabra con el resto de sus datos locales.
+
+El acceso a los sitios tiene un solo trabajo: notar una pestaña cuyo documento es JSON en bruto y dibujar el árbol. En otra página el script regresa de inmediato. No lee el artículo, el formulario ni la dirección escrita, y no cambia la página. El almacenamiento guarda solo el tema. La extensión no pide historial, cookies, marcadores ni contraseñas.
+
+Algunos hábitos hacen más confiable un informe. Si validar señala una columna, mire el carácter justo anterior. Una coma que falta suele estar ahí. Cierre un arreglo largo antes de mirar un solo objeto. Embellezca primero y minifique solo cuando la forma se vea bien. Abra la pestaña completa si usted lee la carga más de un minuto. Use Copiar si otra herramienta quiere la forma con sangría, y Crudo si necesita el texto exacto del servidor.
+
+Formateador JSON y visor es una herramienta de un solo propósito. Formatea el JSON que usted pega y muestra los documentos JSON que usted abre. No hay otro producto en la barra, ni un espacio de trabajo para iniciar sesión, ni código cargado de la red tras instalar. Lo que usted ve es toda la extensión: un cuadro para pegar que embellece, valida y minifica, y un árbol para páginas JSON en bruto.

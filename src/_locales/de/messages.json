@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-Formatierer & Betrachter"
+  },
+  "description": {
+    "message": "JSON-Formatierer zum Verschönern, Prüfen und Minifizieren, mit Baumansicht für JSON-Seiten."
+  },
+  "lede": {
+    "message": "JSON einfügen, um es zu verschönern, zu prüfen, zu minifizieren oder als Baum zu öffnen."
+  },
+  "inputLabel": {
+    "message": "JSON-Eingabe"
+  },
+  "inputHint": {
+    "message": "Fügen Sie einen JSON-Wert ein. Kommentare und nachgestellte Kommas sind kein gültiges JSON."
+  },
+  "outputHeading": {
+    "message": "Ergebnis"
+  },
+  "beautify": {
+    "message": "Verschönern"
+  },
+  "minify": {
+    "message": "Minifizieren"
+  },
+  "validate": {
+    "message": "Prüfen"
+  },
+  "tree": {
+    "message": "Baumansicht"
+  },
+  "raw": {
+    "message": "Roh"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "clear": {
+    "message": "Leeren"
+  },
+  "expandAll": {
+    "message": "Alle aufklappen"
+  },
+  "collapseAll": {
+    "message": "Alle zuklappen"
+  },
+  "switchToDark": {
+    "message": "Zum dunklen Thema wechseln"
+  },
+  "switchToLight": {
+    "message": "Zum hellen Thema wechseln"
+  },
+  "openTab": {
+    "message": "Vollen Tab öffnen"
+  },
+  "empty": {
+    "message": "JSON einfügen, um zu beginnen."
+  },
+  "valid": {
+    "message": "Gültiges JSON."
+  },
+  "invalid": {
+    "message": "Ungültiges JSON in Zeile $LINE$, Spalte $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Noch $COUNT$ zeigen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 Eintrag"
+  },
+  "manyItems": {
+    "message": "$COUNT$ Einträge",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekt"
+  },
+  "rootArray": {
+    "message": "Array"
+  },
+  "beautified": {
+    "message": "Mit zwei Leerzeichen Einzug verschönert."
+  },
+  "minified": {
+    "message": "Auf eine Zeile minifiziert."
+  },
+  "treeReady": {
+    "message": "Baum bereit."
+  },
+  "cleared": {
+    "message": "Geleert."
+  },
+  "copyFailed": {
+    "message": "Kopieren fehlgeschlagen. Markieren Sie das Ergebnis und kopieren Sie es von Hand."
+  },
+  "rawHeading": {
+    "message": "Rohes JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ Zeichen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Zur JSON-Eingabe springen"
+  },
+  "skipToTree": {
+    "message": "Zum Baum springen"
+  },
+  "pageLabel": {
+    "message": "Reine JSON-Seite"
+  },
+  "renderTree": {
+    "message": "Baum zeichnen"
+  },
+  "largeFile": {
+    "message": "Dieses Dokument ist groß. Der Rohtext bleibt sichtbar, bis Sie den Baum zeichnen."
+  },
+  "newTab": {
+    "message": "öffnet sich in einem neuen Tab"
+  },
+  "appTitle": {
+    "message": "JSON-Formatierer & Betrachter"
+  }
+}

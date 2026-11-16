@@ -1,0 +1,41 @@
+Formatador JSON e visualizador deixa bonito o JSON que você cola e abre uma página JSON crua como uma árvore que se fecha. Embelezar coloca um recuo de dois espaços, Minificar deixa o valor em uma linha, e Validar diz a linha e a coluna quando a sintaxe está errada. A árvore é o visualizador JSON. A caixa de colar é o formatador JSON. A ação Embelezar é o embelezador JSON. As três ficam nesta única extensão.
+
+Quem lê respostas de API, configurações exportadas e arquivos de teste gasta tempo casando chaves. Esta extensão faz essa leitura na aba que já está aberta. O texto que você cola e o JSON que você abre ficam no aparelho. Nada é enviado, registrado ou ligado a uma conta.
+
+Uma página JSON crua é reconhecida pelo próprio documento. O caso comum é um endereço que devolve um tipo de mídia JSON e que o navegador mostra como texto simples. A extensão analisa esse texto e o troca por uma árvore destacada. Um site comum fica como o site o escreveu, inclusive uma página que só menciona JSON ou mostra um exemplo dentro de um artigo. Se uma resposta diz ser JSON e não é lida, o texto original continua visível e o erro informa a linha e a coluna.
+
+✦ Textos, números, true, false e null continuam legíveis como palavras. A cor é uma segunda pista, não a única.
+
+Objetos e listas mostram quantos filhos têm. Cada ramo tem um controle de abertura, então um objeto grande pode se fechar. Expandir tudo abre cada ramo que já foi construído. Recolher tudo deixa a chave do topo. Um endereço http ou https dentro de um texto vira um link e abre em uma nova aba. Cru mostra o texto exato que o servidor enviou, inclusive os espaços originais. Copiar põe na área de transferência uma versão com recuo de dois espaços. Até você escolher outra coisa, o tema segue a configuração do sistema, e uma escolha clara ou escura fixada fica só neste aparelho.
+
+Use o ícone da barra quando o JSON já está em um chamado, uma mensagem ou um editor.
+
+1. Clique no ícone Formatador JSON e visualizador.
+2. Cole um valor JSON na caixa.
+3. Escolha Embelezar, Minificar, Validar ou Visão em árvore.
+4. Leia a linha de status sob os botões.
+5. Copie o resultado, ou limpe a caixa e cole outra carga.
+6. Abra a aba inteira quando o pop-up for estreito demais para comparar a entrada e o resultado.
+
+Embelezar reescreve o valor com uma quebra de linha por chave e dois espaços por nível. A ordem das chaves segue a do texto. Minificar tira o espaço que não significa nada para a carga caber em uma consulta ou em um único campo. Validar não reescreve nada. Ele lê o texto e, se falhar, mostra a mensagem do analisador junto com a linha e a coluna, mais um trecho curto com essa linha marcada. A visão em árvore usa o mesmo layout dobrável de uma página JSON crua, dentro do painel de resultado.
+
+- Impressão bonita com recuo de dois espaços
+- Minificação em uma linha para campos e consultas
+- Validação que nomeia a linha e a coluna
+- Objetos e listas dobráveis com a contagem de filhos
+- Uma palavra visível para textos, números, booleanos e null
+- Endereços http e https que podem ser clicados
+- Texto cru ao lado da árvore analisada
+- Cópia do JSON embelezado
+- Tema claro e escuro, no início segundo o sistema
+- Uma aba inteira quando você precisa de mais espaço
+
+O formatador aceita um único valor JSON, a mesma regra do corpo de uma resposta. Uma vírgula no final, uma aspa simples ou um comentário é inválido. A linha de status diz isso em vez de adivinhar o que você queria. Uma entrada vazia é informada como vazia, não como uma falha. Ramos abaixo do terceiro nível começam fechados. Listas e objetos muito longos mostram o primeiro grupo de itens e um controle para o resto, para que uma carga grande não congele a aba.
+
+A extensão não faz um pedido de rede próprio. Não há módulo de análise, nem script remoto, nem conta. O único valor gravado no disco é o tema que você fixa, guardado localmente como a palavra claro ou escuro. Se você nunca fixar um tema, nada é gravado. Remover a extensão remove essa palavra com o resto dos dados locais dela.
+
+O acesso aos sites tem um só trabalho: notar uma aba cujo documento é JSON cru e desenhar a árvore. Em qualquer outra página o script volta na hora. Ele não lê o artigo, o formulário nem o endereço que você digitou, e não muda a página. O armazenamento guarda só o tema. A extensão não pede histórico, cookies, favoritos nem senhas.
+
+Alguns hábitos deixam um relatório mais confiável. Se validar apontar uma coluna, olhe o caractere logo antes. Uma vírgula que falta costuma estar ali. Feche uma lista longa antes de olhar um único objeto. Embeleze primeiro e minifique só quando a forma estiver certa. Abra a aba inteira para uma carga que você vai ler por mais de um minuto. Use Copiar quando outra ferramenta quer a forma recuada, e Cru quando precisa do texto exato do servidor.
+
+Formatador JSON e visualizador é uma ferramenta de um só propósito. Ele formata o JSON que você cola e mostra os documentos JSON que você abre. Não há um segundo produto na barra, nem um espaço para entrar em uma conta, nem código carregado da rede depois da instalação. O que você vê é a extensão inteira: uma caixa de colar que embeleza, valida e minifica, e uma árvore para páginas JSON cruas.

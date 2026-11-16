@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Pemformat JSON dan penampil"
+  },
+  "description": {
+    "message": "Pemformat JSON untuk memperindah, memvalidasi, dan meringkas JSON, dengan tampilan pohon."
+  },
+  "lede": {
+    "message": "Tempel JSON untuk memperindah, memvalidasi, meringkas, atau membuka sebagai pohon."
+  },
+  "inputLabel": {
+    "message": "Masukan JSON"
+  },
+  "inputHint": {
+    "message": "Tempel satu nilai JSON. Komentar dan koma di akhir bukan JSON yang valid."
+  },
+  "outputHeading": {
+    "message": "Hasil"
+  },
+  "beautify": {
+    "message": "Perindah"
+  },
+  "minify": {
+    "message": "Ringkas"
+  },
+  "validate": {
+    "message": "Validasi"
+  },
+  "tree": {
+    "message": "Pohon"
+  },
+  "raw": {
+    "message": "Mentah"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "copied": {
+    "message": "Disalin"
+  },
+  "clear": {
+    "message": "Kosongkan"
+  },
+  "expandAll": {
+    "message": "Bentangkan semua"
+  },
+  "collapseAll": {
+    "message": "Ciutkan semua"
+  },
+  "switchToDark": {
+    "message": "Beralih ke tema gelap"
+  },
+  "switchToLight": {
+    "message": "Beralih ke tema terang"
+  },
+  "openTab": {
+    "message": "Buka tab penuh"
+  },
+  "empty": {
+    "message": "Tempel JSON untuk mulai."
+  },
+  "valid": {
+    "message": "JSON valid."
+  },
+  "invalid": {
+    "message": "JSON tidak valid di baris $LINE$, kolom $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Tampilkan $COUNT$ lagi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 item"
+  },
+  "manyItems": {
+    "message": "$COUNT$ item",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objek"
+  },
+  "rootArray": {
+    "message": "Larik"
+  },
+  "beautified": {
+    "message": "Diperindah dengan indentasi dua spasi."
+  },
+  "minified": {
+    "message": "Diringkas menjadi satu baris."
+  },
+  "treeReady": {
+    "message": "Pohon siap."
+  },
+  "cleared": {
+    "message": "Dikosongkan."
+  },
+  "copyFailed": {
+    "message": "Salin gagal. Pilih hasilnya dan salin secara manual."
+  },
+  "rawHeading": {
+    "message": "JSON mentah"
+  },
+  "charCount": {
+    "message": "$COUNT$ karakter",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Ke masukan JSON"
+  },
+  "skipToTree": {
+    "message": "Ke pohon"
+  },
+  "pageLabel": {
+    "message": "Halaman JSON mentah"
+  },
+  "renderTree": {
+    "message": "Gambar pohon"
+  },
+  "largeFile": {
+    "message": "Dokumen ini besar. Teks mentah tetap terlihat sampai Anda menggambar pohon."
+  },
+  "newTab": {
+    "message": "terbuka di tab baru"
+  },
+  "appTitle": {
+    "message": "Pemformat JSON dan penampil"
+  }
+}

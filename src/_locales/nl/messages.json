@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-formatter en viewer"
+  },
+  "description": {
+    "message": "JSON-formatter om JSON te verfraaien, valideren en minificeren, met een boomweergave."
+  },
+  "lede": {
+    "message": "Plak JSON om het te verfraaien, te valideren, te minificeren of als boom te openen."
+  },
+  "inputLabel": {
+    "message": "JSON-invoer"
+  },
+  "inputHint": {
+    "message": "Plak één JSON-waarde. Commentaar en een komma aan het eind zijn geen geldige JSON."
+  },
+  "outputHeading": {
+    "message": "Resultaat"
+  },
+  "beautify": {
+    "message": "Verfraaien"
+  },
+  "minify": {
+    "message": "Minificeren"
+  },
+  "validate": {
+    "message": "Valideren"
+  },
+  "tree": {
+    "message": "Boomweergave"
+  },
+  "raw": {
+    "message": "Ruw"
+  },
+  "copy": {
+    "message": "Kopiëren"
+  },
+  "copied": {
+    "message": "Gekopieerd"
+  },
+  "clear": {
+    "message": "Wissen"
+  },
+  "expandAll": {
+    "message": "Alles uitklappen"
+  },
+  "collapseAll": {
+    "message": "Alles inklappen"
+  },
+  "switchToDark": {
+    "message": "Naar het donkere thema"
+  },
+  "switchToLight": {
+    "message": "Naar het lichte thema"
+  },
+  "openTab": {
+    "message": "Volledig tabblad openen"
+  },
+  "empty": {
+    "message": "Plak JSON om te beginnen."
+  },
+  "valid": {
+    "message": "Geldige JSON."
+  },
+  "invalid": {
+    "message": "Ongeldige JSON op regel $LINE$, kolom $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Nog $COUNT$ tonen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 item"
+  },
+  "manyItems": {
+    "message": "$COUNT$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Object"
+  },
+  "rootArray": {
+    "message": "Array"
+  },
+  "beautified": {
+    "message": "Verfraaid met een inspringing van twee spaties."
+  },
+  "minified": {
+    "message": "Op één regel gezet."
+  },
+  "treeReady": {
+    "message": "Boom klaar."
+  },
+  "cleared": {
+    "message": "Gewist."
+  },
+  "copyFailed": {
+    "message": "Kopiëren mislukt. Selecteer het resultaat en kopieer het met de hand."
+  },
+  "rawHeading": {
+    "message": "Ruwe JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ tekens",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Naar JSON-invoer"
+  },
+  "skipToTree": {
+    "message": "Naar de boom"
+  },
+  "pageLabel": {
+    "message": "Ruwe JSON-pagina"
+  },
+  "renderTree": {
+    "message": "Boom tekenen"
+  },
+  "largeFile": {
+    "message": "Dit document is groot. De ruwe tekst blijft zichtbaar tot u de boom tekent."
+  },
+  "newTab": {
+    "message": "opent in een nieuw tabblad"
+  },
+  "appTitle": {
+    "message": "JSON-formatter en viewer"
+  }
+}

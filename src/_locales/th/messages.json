@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "ตัวจัดรูปแบบ JSON และตัวดู"
+  },
+  "description": {
+    "message": "ตัวจัดรูปแบบ JSON สำหรับจัดให้อ่านง่าย ตรวจ และย่อ JSON พร้อมมุมมองต้นไม้"
+  },
+  "lede": {
+    "message": "วาง JSON เพื่อจัดให้อ่านง่าย ตรวจ ย่อ หรือเปิดเป็นต้นไม้"
+  },
+  "inputLabel": {
+    "message": "ข้อมูล JSON"
+  },
+  "inputHint": {
+    "message": "วางค่า JSON หนึ่งค่า ความคิดเห็นและจุลภาคท้ายไม่ใช่ JSON ที่ถูกต้อง"
+  },
+  "outputHeading": {
+    "message": "ผลลัพธ์"
+  },
+  "beautify": {
+    "message": "จัดให้อ่านง่าย"
+  },
+  "minify": {
+    "message": "ย่อ"
+  },
+  "validate": {
+    "message": "ตรวจ"
+  },
+  "tree": {
+    "message": "ต้นไม้"
+  },
+  "raw": {
+    "message": "ดิบ"
+  },
+  "copy": {
+    "message": "คัดลอก"
+  },
+  "copied": {
+    "message": "คัดลอกแล้ว"
+  },
+  "clear": {
+    "message": "ล้าง"
+  },
+  "expandAll": {
+    "message": "ขยายทั้งหมด"
+  },
+  "collapseAll": {
+    "message": "ยุบทั้งหมด"
+  },
+  "switchToDark": {
+    "message": "สลับเป็นธีมมืด"
+  },
+  "switchToLight": {
+    "message": "สลับเป็นธีมสว่าง"
+  },
+  "openTab": {
+    "message": "เปิดแท็บเต็ม"
+  },
+  "empty": {
+    "message": "วาง JSON เพื่อเริ่ม"
+  },
+  "valid": {
+    "message": "JSON ถูกต้อง"
+  },
+  "invalid": {
+    "message": "JSON ไม่ถูกต้อง บรรทัด $LINE$ คอลัมน์ $COL$",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "แสดงอีก $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 รายการ"
+  },
+  "manyItems": {
+    "message": "$COUNT$ รายการ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "อ็อบเจ็กต์"
+  },
+  "rootArray": {
+    "message": "อาร์เรย์"
+  },
+  "beautified": {
+    "message": "จัดให้อ่านง่ายด้วยการเยื้องสองช่องว่าง"
+  },
+  "minified": {
+    "message": "ย่อเป็นบรรทัดเดียว"
+  },
+  "treeReady": {
+    "message": "ต้นไม้พร้อมแล้ว"
+  },
+  "cleared": {
+    "message": "ล้างแล้ว"
+  },
+  "copyFailed": {
+    "message": "คัดลอกไม่สำเร็จ เลือกผลลัพธ์แล้วคัดลอกเอง"
+  },
+  "rawHeading": {
+    "message": "JSON ดิบ"
+  },
+  "charCount": {
+    "message": "$COUNT$ อักขระ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "ไปที่ช่อง JSON"
+  },
+  "skipToTree": {
+    "message": "ไปที่ต้นไม้"
+  },
+  "pageLabel": {
+    "message": "หน้า JSON ดิบ"
+  },
+  "renderTree": {
+    "message": "วาดต้นไม้"
+  },
+  "largeFile": {
+    "message": "เอกสารนี้ใหญ่ ข้อความดิบจะค้างอยู่จนกว่าจะวาดต้นไม้"
+  },
+  "newTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "appTitle": {
+    "message": "ตัวจัดรูปแบบ JSON และตัวดู"
+  }
+}

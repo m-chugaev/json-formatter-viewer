@@ -1,0 +1,41 @@
+JSON-formatter en viewer maakt geplakte JSON leesbaar en opent een ruwe JSON-pagina als een inklapbare boom. Verfraaien zet een inspringing van twee spaties, Minificeren zet de waarde op één regel, en Valideren noemt de regel en de kolom als de syntaxis fout is. De boom is de JSON-viewer. Het plakveld is de JSON-formatter. Verfraaien is de JSON-verfraaier. Alle drie zitten in deze ene extensie.
+
+Wie API-antwoorden, geëxporteerde instellingen en testbestanden leest, is tijd kwijt aan het paren van haakjes. Deze extensie doet dat lezen in het tabblad dat al openstaat. Tekst die u plakt en JSON die u opent, blijft op het apparaat. Er wordt niets geüpload, gelogd of aan een account gekoppeld.
+
+Een ruwe JSON-pagina wordt herkend aan het document zelf. Het gewone geval is een adres dat een JSON-mediatype teruggeeft en dat de browser als platte tekst toont. De extensie ontleedt die tekst en vervangt hem door een gemarkeerde boom. Een gewone website blijft zoals de site hem schreef, ook als de pagina JSON alleen noemt of een voorbeeld in een artikel toont. Als een antwoord beweert JSON te zijn en niet gelezen kan worden, blijft de oorspronkelijke tekst staan en meldt de fout de regel en de kolom.
+
+✦ Teksten, getallen, true, false en null blijven leesbaar als woorden. Kleur is een tweede aanwijzing, niet de enige.
+
+Objecten en arrays laten zien hoeveel kinderen ze hebben. Elke tak heeft een open-dichtknop, zodat een groot object dicht kan. Alles uitklappen opent elke tak die al is opgebouwd. Alles inklappen laat de bovenste accolade staan. Een http- of https-adres in een tekst wordt een koppeling en opent in een nieuw tabblad. Ruw toont de exacte tekst die de server stuurde, inclusief de oorspronkelijke spaties. Kopiëren zet een nette vorm met twee spaties op het klembord. Tot u iets anders kiest, volgt het thema de systeeminstelling, en een vastgezette lichte of donkere keuze staat alleen op dit apparaat.
+
+Gebruik het pictogram in de werkbalk als de JSON al in een ticket, een bericht of een editor staat.
+
+1. Klik op het pictogram JSON-formatter en viewer.
+2. Plak één JSON-waarde in het veld.
+3. Kies Verfraaien, Minificeren, Valideren of Boomweergave.
+4. Lees de statusregel onder de knoppen.
+5. Kopieer het resultaat, of maak het veld leeg en plak een andere lading.
+6. Open het volledige tabblad als het pop-upvenster te smal is om invoer en resultaat te vergelijken.
+
+Verfraaien herschrijft de waarde met een nieuwe regel per sleutel en twee spaties per niveau. De volgorde van de sleutels volgt de tekst. Minificeren haalt betekenisloze witruimte weg zodat de lading in een query of één veld past. Valideren herschrijft niets. Het leest de tekst en toont bij een fout het bericht van de parser samen met regel en kolom, plus een kort fragment waarin die regel is gemarkeerd. De boomweergave gebruikt dezelfde inklapbare indeling als een ruwe JSON-pagina, in het resultaatvlak.
+
+- Nette afdruk met een inspringing van twee spaties
+- Eén regel voor velden en query’s
+- Validatie die regel en kolom noemt
+- Inklapbare objecten en arrays met het aantal kinderen
+- Een zichtbaar woord voor teksten, getallen, booleans en null
+- Aanklikbare http- en https-adressen
+- Ruwe tekst naast de ontlede boom
+- Een kopie van de verfraaide JSON
+- Licht en donker thema, eerst volgens het systeem
+- Een volledig tabblad als u meer ruimte nodig hebt
+
+De formatter aanvaardt één JSON-waarde, dezelfde regel als een antwoordbody. Een komma aan het eind, een enkele aanhaling of een commentaar is ongeldig. De statusregel zegt dat, in plaats van te raden wat u bedoelde. Lege invoer wordt als leeg gemeld, niet als een crash. Takken onder het derde niveau beginnen dicht. Zeer lange arrays en objecten tonen de eerste groep items en een knop voor de rest, zodat een grote lading het tabblad niet bevriest.
+
+De extensie doet zelf geen netwerkverzoek. Er is geen analysemodule, geen script van elders en geen account. De enige waarde op schijf is het thema dat u vastzet, lokaal als het woord licht of donker. Als u nooit een thema vastzet, wordt er niets geschreven. De extensie verwijderen haalt dat woord weg met de rest van de lokale gegevens.
+
+Toegang tot sites dient één taak: een tabblad herkennen waarvan het document ruwe JSON is en de boom tekenen. Op elke andere pagina keert het script meteen terug. Het leest het artikel, het formulier of het adres dat u typte niet, en het wijzigt de pagina niet. De opslag bevat alleen het thema. De extensie vraagt geen geschiedenis, cookies, bladwijzers of wachtwoorden.
+
+Een paar gewoonten maken een rapport betrouwbaarder. Als valideren een kolom aanwijst, kijk dan naar het teken er vlak voor. Een ontbrekende komma staat meestal daar. Vouw een lange array dicht voordat u één object bekijkt. Verfraai eerst en minificeer pas als de vorm klopt. Open het volledige tabblad voor een lading die u langer dan een minuut leest. Gebruik Kopiëren als een ander gereedschap de ingesprongen vorm wil, en Ruw als u de exacte servertekst nodig hebt.
+
+JSON-formatter en viewer is een gereedschap met één doel. Het formatteert JSON die u plakt en het toont JSON-documenten die u opent. Er zit geen tweede product in de werkbalk, er is geen werkruimte om u aan te melden, en na installatie wordt er geen code uit het netwerk geladen. Wat u ziet is de hele extensie: een plakveld dat verfraait, valideert en minificeert, en een boom voor ruwe JSON-pagina’s.

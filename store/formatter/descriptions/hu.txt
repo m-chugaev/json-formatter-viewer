@@ -1,0 +1,41 @@
+A JSON-formázó és megjelenítő olvashatóvá teszi a beillesztett JSON-t, és a nyers JSON-oldalt összecsukható faként nyitja meg. A Szépít két szóközzel behúz, a Tömörít egy sort ad vissza, az Ellenőriz pedig sort és oszlopot mond, ha a szintaxis hibás. A fa a JSON-megjelenítő. A beillesztőmező a JSON-formázó. A Szépít a JSON-szépítő. Mindhárom ebben az egy bővítményben van.
+
+Aki API-válaszokat, exportált beállításokat és tesztfájlokat olvas, az idejét a zárójelek párosításával tölti. A bővítmény ezt az olvasást a már nyitott lapon végzi. A beillesztett szöveg és a megnyitott JSON az eszközön marad. Nem töltődik fel, nem kerül naplóba, és nem kötődik fiókhoz.
+
+A nyers JSON-oldal magáról a dokumentumról ismerhető fel. Általában a cím JSON-médiatípust ad vissza, és a böngésző egyszerű szövegként mutatja. A bővítmény értelmezi a szöveget, és kiemelt fával cseréli le. A szokásos webhely úgy marad, ahogy az oldal írta, akkor is, ha csak említi a JSON-t vagy példát mutat egy cikkben. Ha a válasz JSON-nak mondja magát, és nem értelmezhető, az eredeti szöveg megmarad, a hiba pedig sort és oszlopot ad.
+
+✦ A karakterláncok, a számok, a true, a false és a null szavakként olvashatók maradnak. A szín a második jel, nem az egyetlen.
+
+Az objektumok és a tömbök mutatják a gyermekelemek számát. Minden ágnak van nyitó vezérlője, így a nagy objektum becsukható. Az Összes kibontása minden kész ágat megnyit. Az Összes összecsukása a felső kapcsos zárójelet hagyja. A http- vagy https-cím a karakterláncban hivatkozás lesz, és új lapon nyílik. A Nyers a kiszolgáló elküldött szövegét mutatja, eredeti szóközökkel. A Másolás két szóközös szép szöveget tesz a vágólapra. Amíg mást nem választasz, a téma a rendszert követi, a kitűzött világos vagy sötét választás csak ezen az eszközön marad.
+
+Az eszköztár ikonját használd, ha a JSON már jegyben, üzenetben vagy szerkesztőben van.
+
+1. Kattints a JSON-formázó és megjelenítő ikonjára.
+2. Illessz egy JSON-értéket a mezőbe.
+3. Válaszd a Szépít, a Tömörít, az Ellenőriz vagy a Fanézet lehetőséget.
+4. Olvasd el az állapotsort a gombok alatt.
+5. Másold az eredményt, vagy ürítsd ki a mezőt, és illessz be egy másik adatcsomagot.
+6. Nyisd meg a teljes lapot, ha a felugró ablak túl keskeny a bemenet és az eredmény összevetéséhez.
+
+A Szépít új sort ad minden kulcsnak és két szóközt minden szintnek. A kulcsok sorrendje a szövegben marad. A Tömörít kiveszi a fölösleges szóközöket, hogy az adatcsomag beleférjen egy lekérdezésbe vagy egy mezőbe. Az Ellenőriz nem ír át semmit. Értelmez, és hiba esetén megmutatja az értelmező üzenetét, a sort, az oszlopot és egy rövid részletet a jelölt sorral. A Fanézet ugyanazt az összecsukható elrendezést használja, mint a nyers JSON-oldal, az eredmény paneljén.
+
+- Szép formátum két szóközös behúzással
+- Egysoros tömörítés mezőkhöz és lekérdezésekhez
+- Ellenőrzés, amely sort és oszlopot nevez meg
+- Összecsukható objektumok és tömbök a gyermekelemek számával
+- Látható szó karakterláncra, számra, logikai értékre és nullra
+- Kattintható http- és https-címek
+- Nyers szöveg az értelmezett fa mellett
+- A szépített JSON másolata
+- Világos és sötét téma, kezdetben a rendszer szerint
+- Teljes lapos elrendezés, ha több hely kell
+
+A formázó egy JSON-értéket fogad el, ugyanazzal a szabállyal, mint a válasz törzse. Az érték utáni vessző, az aposztróf vagy a megjegyzés érvénytelen. Az állapotsor kimondja, és nem találgatja, mire gondoltál. Az üres bemenet üresként jelenik meg, nem összeomlásként. A harmadik szint alatti ágak csukva indulnak. A nagyon hosszú tömbök és objektumok az első bejegyzéseket mutatják, és vezérlőt a többire, hogy a nagy adatcsomag ne fagyassza a lapot.
+
+A bővítmény nem indít saját hálózati kérést. Nincs benne analitikai modul, távoli parancsfájl és fiók sem. Az egyetlen lemezre írt érték a kitűzött téma, helyben a világos vagy a sötét szóként tárolva. Ha soha nem tűzöl ki témát, semmi sem íródik a lemezre. A bővítmény eltávolításával a mentett szó is eltűnik a többi helyi adattal együtt.
+
+A webhelyekhez a hozzáférés egy feladatra van: észrevenni a lapot, ha a dokumentum nyers JSON, és megrajzolni a fát. Más oldalon a parancsfájl azonnal visszatér. Nem olvassa a cikket, az űrlapot vagy a beírt címet, és nem módosítja az oldalt. A tárolóban csak a téma van. A bővítmény nem kér előzményeket, sütiket, könyvjelzőket vagy jelszavakat.
+
+Néhány szokás megbízhatóbbá teszi a jelentést. Ha az ellenőrzés oszlopot jelöl, nézd az előtte álló karaktert. A hiányzó vessző rendszerint ott van. A hosszú tömböt hajtsd össze, mielőtt egy objektumot nézel. Először szépíts, és csak utána tömöríts, ha a forma jó. A teljes lapot nyisd meg, ha egy percnél tovább olvasol. A Másolást használd, ha más eszköz a behúzott formát kéri, a Nyerset pedig a kiszolgáló pontos szövegéhez.
+
+A JSON-formázó és megjelenítő egyetlen célú eszköz. Formázza a beillesztett JSON-t, és megjeleníti a megnyitott JSON-dokumentumokat. Az eszköztáron nincs második termék, nincs belépős munkaterület, és a telepítés után nem töltődik kód a hálózatról. Amit látsz, az az egész bővítmény: egy beillesztőmező, amely szépít, ellenőriz és tömörít, meg egy fa a nyers JSON-oldalakhoz.
