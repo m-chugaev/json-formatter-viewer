@@ -33,13 +33,15 @@ English
 | Asset | Dimensions | Status | Filename |
 | --- | --- | --- | --- |
 | Store Icon | 128×128 PNG | Ready | store/formatter/icons/icon-128.png |
-| Screenshot 1 | 1280×800 | Ready | store/formatter/screenshots/01-raw-json-page.png |
-| Screenshot 2 | 1280×800 | Ready | store/formatter/screenshots/02-paste-tree.png |
-| Screenshot 3 | 1280×800 | Ready | store/formatter/screenshots/03-validate-error.png |
-| Screenshot 4 | 1280×800 | Ready | store/formatter/screenshots/04-dark-theme.png |
-| Small Promo Tile | 440×280 | Ready | store/formatter/promo-440x280.png |
+| Screenshot 1 | 1280×800 | Ready | store/formatter/graphics/screenshot-1.png |
+| Screenshot 2 | 1280×800 | Ready | store/formatter/graphics/screenshot-2.png |
+| Screenshot 3 | 1280×800 | Ready | store/formatter/graphics/screenshot-3.png |
+| Screenshot 4 | 1280×800 | Ready | store/formatter/graphics/screenshot-4.png |
+| Screenshot 5 | 1280×800 | Ready | store/formatter/graphics/screenshot-5.png |
+| Small Promo Tile | 440×280 | Ready | store/formatter/graphics/promo-440x280-a.png |
+| Marquee Promo Tile | 1400×560 | Ready | store/formatter/graphics/marquee-1400x560.png |
 
-Screenshot 1 is a raw JSON document rendered as a tree. Screenshot 2 is the paste tool with the same tree. Screenshot 3 is a validation error with the bad line marked. Screenshot 4 is the tree in the dark theme.
+Screenshot 1 shows a raw JSON page turning into the tree. Screenshot 2 is minified JSON next to a colored result. Screenshot 3 is find with matches highlighted. Screenshot 4 is a validation error. Screenshot 5 is the tree with expand and collapse. The small promo tile is the light coral variant; an indigo alternate sits beside it.
 
 ## Permissions Justification
 

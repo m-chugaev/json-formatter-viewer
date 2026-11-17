@@ -12,6 +12,8 @@
 
 ## Карточка магазина
 
+Графика для конверсии лежит в `store/formatter/graphics/`. Скриншоты 1280×800, слова крупные, фон светлый. В поиске магазина малый тайп уменьшается примерно до 275×172, поэтому на тайле только скобки и две строчки текста.
+
 | Поле в дашборде | Файл |
 | --- | --- |
 | Язык по умолчанию | English |
@@ -21,13 +23,15 @@
 | Полное описание на другом языке | `store/formatter/descriptions/<код>.txt` (код совпадает с папкой `_locales`) |
 | Категория | Developer Tools |
 | Значок 128×128 | `store/formatter/icons/icon-128.png` |
-| Скриншот 1 | `store/formatter/screenshots/01-raw-json-page.png` |
-| Скриншот 2 | `store/formatter/screenshots/02-paste-tree.png` |
-| Скриншот 3 | `store/formatter/screenshots/03-validate-error.png` |
-| Скриншот 4 | `store/formatter/screenshots/04-dark-theme.png` |
-| Малый промо-тайл 440×280 | `store/formatter/promo-440x280.png` |
+| Малый промо-тайл 440×280 | `store/formatter/graphics/promo-440x280-a.png` (тёплый светлый фон, коралловый акцент). Запасной вариант, если нужен холодный фон: `promo-440x280-b.png` |
+| Маркиз 1400×560 | `store/formatter/graphics/marquee-1400x560.png` |
+| Скриншот 1 | `store/formatter/graphics/screenshot-1.png` — сырой JSON становится деревом |
+| Скриншот 2 | `store/formatter/graphics/screenshot-2.png` — сжатый JSON и цветной результат |
+| Скриншот 3 | `store/formatter/graphics/screenshot-3.png` — поиск по результату |
+| Скриншот 4 | `store/formatter/graphics/screenshot-4.png` — ошибка на строке и столбце |
+| Скриншот 5 | `store/formatter/graphics/screenshot-5.png` — дерево с раскрытием |
 
-Скриншоты уже 1280×800. Маркиз 1400×560 не нужен.
+Те же пять скриншотов продублированы в `store/formatter/screenshots/`. В пакет расширения их класть не нужно.
 
 Полное описание вставляется вручную для каждого языка: дашборд не берёт длинный текст из пакета. В тексте нет ссылок. Не добавляйте отзывы и чужие товарные знаки.
 
