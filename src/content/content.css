@@ -73,13 +73,16 @@ html[data-jfv="on"] .jfv-brand {
 html[data-jfv="on"] .jfv-mark {
   display: grid;
   place-items: center;
-  inline-size: 2.5rem;
-  block-size: 2.5rem;
-  border-radius: 0.7rem;
-  background: var(--mark);
-  color: var(--mark-ink);
+  inline-size: auto;
+  block-size: auto;
+  border-radius: 0;
+  background: none;
+  color: light-dark(#12324f, #3ddc97);
   font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+  font-size: 1.7rem;
   font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1;
   flex: none;
 }
 

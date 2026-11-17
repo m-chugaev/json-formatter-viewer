@@ -72,7 +72,17 @@
   JF.bindThemeButton = async function (button) {
     const paint = () => {
       const current = renderedTheme();
-      button.textContent = current === 'dark' ? JF.t('switchToLight') : JF.t('switchToDark');
+      const label = current === 'dark' ? JF.t('switchToLight') : JF.t('switchToDark');
+      button.setAttribute('aria-label', label);
+      button.title = label;
+      if (button.dataset.themeIcon === 'true') {
+        const sun = button.querySelector('.jfv-ico-sun');
+        const moon = button.querySelector('.jfv-ico-moon');
+        if (sun) sun.hidden = current !== 'dark';
+        if (moon) moon.hidden = current === 'dark';
+        return;
+      }
+      button.textContent = label;
     };
     button.addEventListener('click', async () => {
       try {

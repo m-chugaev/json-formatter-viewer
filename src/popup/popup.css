@@ -43,10 +43,7 @@
 
 body {
   width: 420px;
-  min-block-size: 560px;
   margin: 0;
-  display: flex;
-  flex-direction: column;
   background: var(--canvas);
   color: var(--ink);
 }
@@ -54,18 +51,70 @@ body {
 html[data-view="page"] body {
   width: auto;
   min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .jfv-bar {
   display: flex;
-  align-items: center;
-  padding: 0.75rem 0.9rem 0.2rem;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.55rem;
+  padding: 0.7rem 0.9rem 0.15rem;
 }
 
 html[data-view="page"] .jfv-bar {
-  padding: 0.9rem 1.25rem;
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) auto auto;
+  grid-template-areas: "brand modes actions";
+  align-items: center;
+  gap: 0.8rem 1rem;
+  padding: 0.85rem 1.25rem;
   background: var(--panel);
   border-block-end: 1px solid var(--line);
+}
+
+html[data-view="page"] .jfv-titleline {
+  display: contents;
+}
+
+html[data-view="page"] .jfv-brand {
+  grid-area: brand;
+}
+
+html[data-view="page"] .jfv-modebar {
+  grid-area: modes;
+}
+
+html[data-view="page"] .jfv-head-actions {
+  grid-area: actions;
+}
+
+.jfv-titleline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.jfv-head-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+html:not([data-view="page"]) .jfv-page-theme,
+html[data-view="page"] #theme,
+html[data-view="page"] #open-tab {
+  display: none;
+}
+
+.jfv-modebar {
+  display: flex;
+  align-items: stretch;
+  gap: 0.4rem;
+  min-inline-size: 0;
 }
 
 .jfv-brand {
@@ -76,16 +125,10 @@ html[data-view="page"] .jfv-bar {
 }
 
 .jfv-mark {
-  display: grid;
-  place-items: center;
-  inline-size: 2.2rem;
-  block-size: 2.2rem;
-  border-radius: 0.55rem;
-  background: var(--mark);
-  color: var(--mark-ink);
-  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
-  font-weight: 700;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
   flex: none;
+  object-fit: contain;
 }
 
 h1, h2, p {
@@ -93,8 +136,11 @@ h1, h2, p {
 }
 
 h1 {
-  font-size: 1rem;
+  font-size: 0.98rem;
   line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 html[data-view="page"] h1 {
@@ -112,14 +158,12 @@ html[data-view="page"] #lede {
 }
 
 main {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-block-size: 0;
-  padding: 0.35rem 0.9rem 0.45rem;
+  display: block;
+  padding: 0.35rem 0.9rem 0.35rem;
 }
 
 html[data-view="page"] main {
+  flex: 1 1 auto;
   padding: 0.85rem 1.25rem 0.6rem;
 }
 
@@ -127,25 +171,26 @@ html[data-view="page"] main {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  flex: 1;
   min-block-size: 0;
-}
-
-.jfv-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  align-items: stretch;
 }
 
 .jfv-modes {
   display: flex;
-  flex: 1 1 16rem;
+  flex: 1 1 auto;
   min-inline-size: 0;
   border: 1px solid var(--line);
   border-radius: 0.7rem;
   overflow: hidden;
   background: var(--panel);
+}
+
+html[data-view="page"] .jfv-modes {
+  flex: 0 0 auto;
+}
+
+html[data-view="page"] .jfv-modes button {
+  flex: 0 0 auto;
+  padding-inline: 0.85rem;
 }
 
 .jfv-modes button {
@@ -171,10 +216,6 @@ html[data-view="page"] main {
   color: var(--accent-ink);
 }
 
-#open-file {
-  flex: none;
-}
-
 .jfv-panes {
   display: grid;
   gap: 0.65rem;
@@ -182,8 +223,7 @@ html[data-view="page"] main {
 
 html[data-view="page"] .jfv-panes {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  flex: 1;
-  min-block-size: 0;
+  align-items: start;
 }
 
 .jfv-pane {
@@ -196,9 +236,7 @@ html[data-view="page"] .jfv-panes {
 
 .jfv-field {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
+  display: block;
   min-block-size: 0;
 }
 
@@ -216,25 +254,28 @@ html[data-view="page"] #output-heading {
 
 textarea,
 #output {
+  display: block;
   inline-size: 100%;
-  min-block-size: 8.2rem;
-  max-block-size: 10.5rem;
+  min-block-size: 7.5rem;
+  block-size: 9rem;
+  max-block-size: 13.5rem;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
   background: var(--panel);
   color: var(--ink);
-  padding: 0.65rem 2.5rem 0.65rem 0.7rem;
+  padding: 0.65rem 2.6rem 0.65rem 0.7rem;
+  resize: vertical;
+  overflow: auto;
 }
 
 html[data-view="page"] textarea,
 html[data-view="page"] #output {
-  flex: 1;
-  min-block-size: 24rem;
+  min-block-size: 14rem;
+  block-size: 24rem;
   max-block-size: none;
 }
 
 textarea {
-  resize: vertical;
   font: 0.92rem/1.45 ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
 }
 
@@ -246,8 +287,14 @@ textarea::placeholder {
   color: var(--muted);
 }
 
-#output {
-  overflow: auto;
+.jfv-result-tools {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 0.35rem;
+  inset-inline-end: 0.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
 }
 
 .jfv-drop.is-dragover textarea {
@@ -285,6 +332,14 @@ button {
   color: var(--ink);
 }
 
+.jfv-result-tools .jfv-icon-btn {
+  position: static;
+}
+
+.jfv-icon-btn[hidden] {
+  display: none;
+}
+
 .jfv-icon-btn svg {
   inline-size: 1.05rem;
   block-size: 1.05rem;
@@ -300,18 +355,55 @@ button {
   border-color: color-mix(in srgb, var(--danger) 45%, var(--line));
 }
 
+.jfv-file {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 2.35rem;
+  min-inline-size: 2.35rem;
+  padding: 0;
+}
+
+.jfv-file svg,
+.jfv-theme-link svg {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  display: block;
+}
+
+.jfv-theme-link svg[hidden] {
+  display: none;
+}
+
+.jfv-theme-link {
+  display: grid;
+  place-items: center;
+  inline-size: 1.7rem;
+  block-size: 1.7rem;
+  min-block-size: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+
 .jfv-footer {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: auto;
-  padding: 0.55rem 0.9rem 0.7rem;
-  border-block-start: 1px solid var(--line);
-  background: var(--panel);
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.2rem 0.9rem 0.4rem;
 }
 
 html[data-view="page"] .jfv-footer {
-  padding: 0.7rem 1.25rem;
+  margin-top: auto;
+  padding: 0.45rem 1.25rem 0.6rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.jfv-legal {
+  color: var(--muted);
+  font-size: 0.75rem;
 }
 
 #status,
