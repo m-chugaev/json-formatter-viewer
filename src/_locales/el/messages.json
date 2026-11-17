@@ -146,7 +146,7 @@
     "message": "ανοίγει σε νέα καρτέλα"
   },
   "openFile": {
-    "message": "Open"
+    "message": "Open file"
   },
   "dropError": {
     "message": "Not a text file"
