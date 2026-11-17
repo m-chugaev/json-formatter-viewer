@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, fa, minify"
+    "message": "JSON Formatter – formázás, fanézet, minify"
   },
   "appTitle": {
     "message": "JSON-formázó és megjelenítő"
   },
   "description": {
-    "message": "JSON-formázó és szépítő fanézettel nyers API-oldalakhoz. Ellenőrzés, tömörítés, keresés. Offline, követés nélkül."
+    "message": "JSON-formázó és szépítő fanézettel nyers API-oldalakhoz. Ellenőrzés, tömörítés és keresés. Offline, követés nélkül."
   },
   "lede": {
     "message": "Illesszen be JSON-t a szépítéshez, ellenőrzéshez, tömörítéshez vagy fanézethez."

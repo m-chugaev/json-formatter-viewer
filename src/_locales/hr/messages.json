@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, stablo, minify"
+    "message": "JSON Formatter – formatiranje, stablo, minify"
   },
   "appTitle": {
     "message": "JSON formatirator i preglednik"
   },
   "description": {
-    "message": "JSON formatirator i beautifier sa stablom za sirove API stranice. Provjera, minifikacija, pretraga. Offline, bez praćenja."
+    "message": "JSON formatirator i beautifier sa stablom za sirove API stranice. Provjera, minifikacija i pretraga. Offline, bez praćenja."
   },
   "lede": {
     "message": "Zalijepite JSON da ga uljepšate, provjerite, minificirate ili otvorite kao stablo."

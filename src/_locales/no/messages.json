@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, tre, minify"
+    "message": "JSON Formatter – formatere, tre, minify"
   },
   "appTitle": {
     "message": "JSON-formater og viser"
   },
   "description": {
-    "message": "JSON-formater og beautifier med tre for rå API-sider. Valider, minifiser, søk. Offline, ingen sporing."
+    "message": "JSON-formater og beautifier med tre for rå API-sider. Valider, minifiser og søk. Offline, ingen sporing."
   },
   "lede": {
     "message": "Lim inn JSON for å pynte, validere, minifisere eller åpne det som et tre."

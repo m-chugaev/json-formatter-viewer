@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, δέντρο, minify"
+    "message": "JSON Formatter – μορφοποίηση και προβολή JSON"
   },
   "appTitle": {
     "message": "Μορφοποιητής JSON και προβολή"
   },
   "description": {
-    "message": "Μορφοποιητής και beautifier JSON με δέντρο για σελίδες API. Έλεγχος, συμπίεση, αναζήτηση. Offline, χωρίς παρακολούθηση."
+    "message": "Μορφοποιητής και beautifier JSON με δέντρο για ακατέργαστες σελίδες API. Έλεγχος, συμπίεση, αναζήτηση. Offline, χωρίς παρακολούθηση."
   },
   "lede": {
     "message": "Επικολλήστε JSON για στοίχιση, έλεγχο, συμπίεση ή άνοιγμα ως δέντρο."

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, ağaç, minify"
+    "message": "JSON Formatter – biçimlendirme ve görüntüleme"
   },
   "appTitle": {
     "message": "JSON Biçimlendirici ve Görüntüleyici"
   },
   "description": {
-    "message": "JSON biçimlendirici ve güzelleştirici, ham API için ağaç. Doğrula, sıkıştır, ara. Çevrimdışı, izleme yok."
+    "message": "JSON biçimlendirici ve güzelleştirici. Ham API sayfaları için ağaç, doğrulama, sıkıştırma ve arama. Çevrimdışı, izleme yok."
   },
   "lede": {
     "message": "JSON yapıştırın: güzelleştirin, doğrulayın, sıkıştırın veya ağaç olarak açın."

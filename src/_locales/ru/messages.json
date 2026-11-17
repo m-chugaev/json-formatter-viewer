@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – форматер, дерево, minify"
+    "message": "JSON Formatter – форматирование и просмотр JSON"
   },
   "appTitle": {
     "message": "Форматер JSON и просмотр"
   },
   "description": {
-    "message": "Форматер и beautifier JSON с деревом для сырых API-страниц. Проверка, минификация, поиск. Офлайн, без слежки."
+    "message": "JSON Formatter: форматирование, проверка и просмотр JSON. Дерево для сырых API-страниц, минификация и поиск. Офлайн, без слежки."
   },
   "lede": {
     "message": "Вставьте JSON или перетащите файл"

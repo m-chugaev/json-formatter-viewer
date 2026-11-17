@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – 整形、検証、ツリー"
+    "message": "JSON Formatter – 整形・ツリー表示・圧縮"
   },
   "appTitle": {
     "message": "JSONフォーマッター＆ビューア"
   },
   "description": {
-    "message": "JSONフォーマッターとビューア。整形、検証、圧縮、生のAPIページのツリー表示と検索。オフライン、追跡なし。"
+    "message": "JSONフォーマッター。整形、検証、圧縮、生のAPIページのツリー表示と検索。オフラインで動作し、追跡しません。"
   },
   "lede": {
     "message": "JSONを貼り付けて、整形、検証、圧縮、またはツリー表示します。"

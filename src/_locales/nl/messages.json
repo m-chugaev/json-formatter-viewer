@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – Beautifier, boom, minify"
+    "message": "JSON Formatter – formatteren, boom, minify"
   },
   "appTitle": {
     "message": "JSON-formatter en viewer"
   },
   "description": {
-    "message": "JSON-formatter en beautifier met boom voor ruwe API-data. Valideren, minificeren, zoeken. Offline, geen tracking."
+    "message": "JSON-formatter en beautifier met boom voor ruwe API-pagina's. Valideren, minificeren, zoeken. Offline, geen tracking."
   },
   "lede": {
     "message": "Plak JSON om het te verfraaien, te valideren, te minificeren of als boom te openen."

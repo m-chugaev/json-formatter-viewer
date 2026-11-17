@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – 格式化、驗證、樹狀"
+    "message": "JSON Formatter – 格式化、樹狀檢視、壓縮"
   },
   "appTitle": {
     "message": "JSON格式化與檢視器"
   },
   "description": {
-    "message": "JSON 格式化與檢視器。美化、驗證、壓縮 JSON，以樹狀檢視原始 API 頁面並搜尋。離線執行，不追蹤。"
+    "message": "JSON 格式化與檢視：美化、驗證、壓縮，以樹狀檢視原始 API 頁面並搜尋。離線執行，不追蹤。"
   },
   "lede": {
     "message": "貼上 JSON，以便美化、驗證、壓縮，或以樹狀打開。"

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "JSON Formatter & Viewer – 格式化、校验、树形"
+    "message": "JSON Formatter – 格式化、树形查看、压缩"
   },
   "appTitle": {
     "message": "JSON格式化与查看器"
   },
   "description": {
-    "message": "JSON 格式化与查看器。美化、校验、压缩 JSON，用树形查看原始 API 页面并搜索。离线运行，无追踪。"
+    "message": "JSON 格式化与查看：美化、校验、压缩，用树形查看原始 API 页面并搜索。离线运行，无追踪。"
   },
   "lede": {
     "message": "粘贴 JSON，以美化、校验、压缩，或用树形打开。"
