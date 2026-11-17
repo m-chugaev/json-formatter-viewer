@@ -145,6 +145,18 @@
   "newTab": {
     "message": "abre num novo separador"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "Formatador JSON e visualizador"
   }

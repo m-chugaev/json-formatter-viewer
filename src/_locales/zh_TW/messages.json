@@ -145,6 +145,18 @@
   "newTab": {
     "message": "在新分頁打開"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "JSON格式化與檢視器"
   }

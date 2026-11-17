@@ -1,6 +1,6 @@
 # Chrome Web Store Listing — JSON Formatter & Viewer
 
-> Last Updated: 2026-11-16
+> Last Updated: 2026-11-17
 
 ## Store Listing
 
@@ -76,4 +76,5 @@ Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL int
 
 | Version | Date | Changes | Status |
 | --- | --- | --- | --- |
+| 1.0.1 | 2026-11-17 | Popup and full-tab tool: mode switch for beautify, minify, validate, and tree; file drop; copy and clear icons; colored JSON result. Square store icon with padding. Screenshots refreshed. | Draft |
 | 1.0.0 | 2026-11-16 | First listing. Tree view for raw JSON pages, paste tool to beautify, minify, and validate. | Draft |

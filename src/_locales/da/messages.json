@@ -145,6 +145,18 @@
   "newTab": {
     "message": "åbner i en ny fane"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "JSON-formater og fremviser"
   }

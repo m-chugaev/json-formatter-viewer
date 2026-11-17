@@ -145,6 +145,18 @@
   "newTab": {
     "message": "새 탭에서 열립니다"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "JSON 포매터 및 뷰어"
   }

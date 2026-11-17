@@ -6,13 +6,13 @@
     "message": "JSON Formatter to beautify, validate and minify JSON, with a tree viewer for raw JSON pages."
   },
   "lede": {
-    "message": "Paste JSON to beautify, validate, minify, or open it as a tree."
+    "message": "Paste JSON or drop a file"
   },
   "inputLabel": {
-    "message": "JSON input"
+    "message": "JSON"
   },
   "inputHint": {
-    "message": "Paste one JSON value. Comments and trailing commas are not valid JSON."
+    "message": "One JSON value."
   },
   "outputHeading": {
     "message": "Result"
@@ -27,7 +27,7 @@
     "message": "Validate"
   },
   "tree": {
-    "message": "Tree view"
+    "message": "Tree"
   },
   "raw": {
     "message": "Raw"
@@ -42,28 +42,28 @@
     "message": "Clear"
   },
   "expandAll": {
-    "message": "Expand all"
+    "message": "Expand"
   },
   "collapseAll": {
-    "message": "Collapse all"
+    "message": "Collapse"
   },
   "switchToDark": {
-    "message": "Switch to dark theme"
+    "message": "Dark"
   },
   "switchToLight": {
-    "message": "Switch to light theme"
+    "message": "Light"
   },
   "openTab": {
-    "message": "Open full tab"
+    "message": "Full tab"
   },
   "empty": {
-    "message": "Paste JSON to begin."
+    "message": "Paste JSON or drop a file"
   },
   "valid": {
-    "message": "Valid JSON."
+    "message": "Valid JSON"
   },
   "invalid": {
-    "message": "Invalid JSON at line $LINE$, column $COL$.",
+    "message": "Invalid JSON at line $LINE$, col $COL$",
     "placeholders": {
       "line": {
         "content": "$1"
@@ -99,25 +99,25 @@
     "message": "Array"
   },
   "beautified": {
-    "message": "Beautified with two-space indentation."
+    "message": "Beautified"
   },
   "minified": {
-    "message": "Minified to one line."
+    "message": "Minified"
   },
   "treeReady": {
-    "message": "Tree ready."
+    "message": "Tree"
   },
   "cleared": {
-    "message": "Cleared."
+    "message": "Cleared"
   },
   "copyFailed": {
-    "message": "Copy failed. Select the result and copy it manually."
+    "message": "Copy failed"
   },
   "rawHeading": {
-    "message": "Raw JSON"
+    "message": "Raw"
   },
   "charCount": {
-    "message": "$COUNT$ characters",
+    "message": "$COUNT$ chars",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -125,25 +125,37 @@
     }
   },
   "placeholder": {
-    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+    "message": "Paste JSON or drop a file"
   },
   "skipToInput": {
-    "message": "Skip to JSON input"
+    "message": "Skip to input"
   },
   "skipToTree": {
     "message": "Skip to tree"
   },
   "pageLabel": {
-    "message": "Raw JSON page"
+    "message": "Raw JSON"
   },
   "renderTree": {
     "message": "Render tree"
   },
   "largeFile": {
-    "message": "This document is large. Raw text stays visible until you render the tree."
+    "message": "Large file. Raw text until you render the tree."
   },
   "newTab": {
-    "message": "opens in a new tab"
+    "message": "new tab"
+  },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
   },
   "appTitle": {
     "message": "JSON Formatter & Viewer"

@@ -145,6 +145,18 @@
   "newTab": {
     "message": "เปิดในแท็บใหม่"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "ตัวจัดรูปแบบ JSON และตัวดู"
   }

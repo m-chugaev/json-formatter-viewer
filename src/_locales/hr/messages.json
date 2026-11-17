@@ -145,6 +145,18 @@
   "newTab": {
     "message": "otvara se u novoj kartici"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "JSON formatirator i preglednik"
   }

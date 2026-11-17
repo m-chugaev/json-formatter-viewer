@@ -88,14 +88,14 @@ async function main() {
     browser = await puppeteer.launch({
       executablePath: findChrome(),
       headless: 'new',
-      protocolTimeout: 12000,
+      pipe: true,
+      enableExtensions: [extension],
+      protocolTimeout: 20000,
       args: [
         '--no-sandbox',
         '--disable-dev-shm-usage',
         '--disable-gpu',
         `--user-data-dir=${profile}`,
-        `--disable-extensions-except=${extension}`,
-        `--load-extension=${extension}`,
       ],
     });
     const workerTarget = await browser.waitForTarget(

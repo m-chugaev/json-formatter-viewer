@@ -145,6 +145,18 @@
   "newTab": {
     "message": "mở trong tab mới"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "Trình định dạng JSON và trình xem"
   }

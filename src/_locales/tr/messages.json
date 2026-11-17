@@ -145,6 +145,18 @@
   "newTab": {
     "message": "yeni sekmede açılır"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "JSON Biçimlendirici ve Görüntüleyici"
   }

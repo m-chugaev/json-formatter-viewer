@@ -173,6 +173,23 @@
     container.replaceChildren(tree);
   };
 
+  JF.renderColored = function (container, value, pretty, label) {
+    const pre = document.createElement('pre');
+    pre.className = 'jfv-raw jfv-code';
+    pre.tabIndex = 0;
+    pre.setAttribute('role', 'region');
+    pre.setAttribute('aria-label', label);
+    const code = document.createElement('code');
+    for (const part of JF.jsonParts(value, pretty)) {
+      const span = document.createElement('span');
+      if (part.cls) span.className = part.cls;
+      span.textContent = part.text;
+      code.append(span);
+    }
+    pre.append(code);
+    container.replaceChildren(pre);
+  };
+
   JF.renderPlain = function (container, text, label) {
     const pre = document.createElement('pre');
     pre.className = 'jfv-raw';

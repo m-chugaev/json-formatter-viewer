@@ -6,31 +6,31 @@
     "message": "Форматер JSON: оформить, проверить и сжать JSON, плюс дерево для сырых страниц."
   },
   "lede": {
-    "message": "Вставьте JSON, чтобы украсить, проверить, сжать или открыть деревом."
+    "message": "Вставьте JSON или перетащите файл"
   },
   "inputLabel": {
-    "message": "Ввод JSON"
+    "message": "JSON"
   },
   "inputHint": {
-    "message": "Вставьте одно значение JSON. Комментарии и висячие запятые недопустимы."
+    "message": "Одно значение JSON."
   },
   "outputHeading": {
     "message": "Результат"
   },
   "beautify": {
-    "message": "Украсить"
+    "message": "Формат"
   },
   "minify": {
-    "message": "Сжать"
+    "message": "Мини"
   },
   "validate": {
-    "message": "Проверить"
+    "message": "Проверка"
   },
   "tree": {
     "message": "Дерево"
   },
   "raw": {
-    "message": "Как есть"
+    "message": "Текст"
   },
   "copy": {
     "message": "Копировать"
@@ -42,28 +42,28 @@
     "message": "Очистить"
   },
   "expandAll": {
-    "message": "Развернуть всё"
+    "message": "Развернуть"
   },
   "collapseAll": {
-    "message": "Свернуть всё"
+    "message": "Свернуть"
   },
   "switchToDark": {
-    "message": "Тёмная тема"
+    "message": "Тёмная"
   },
   "switchToLight": {
-    "message": "Светлая тема"
+    "message": "Светлая"
   },
   "openTab": {
-    "message": "Открыть вкладку"
+    "message": "Вкладка"
   },
   "empty": {
-    "message": "Вставьте JSON, чтобы начать."
+    "message": "Вставьте JSON или перетащите файл"
   },
   "valid": {
-    "message": "JSON верный."
+    "message": "JSON верный"
   },
   "invalid": {
-    "message": "Неверный JSON, строка $LINE$, столбец $COL$.",
+    "message": "Неверный JSON, строка $LINE$, кол. $COL$",
     "placeholders": {
       "line": {
         "content": "$1"
@@ -74,7 +74,7 @@
     }
   },
   "showMore": {
-    "message": "Показать ещё $COUNT$",
+    "message": "Ещё $COUNT$",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -99,25 +99,25 @@
     "message": "Массив"
   },
   "beautified": {
-    "message": "Украшено с отступом в два пробела."
+    "message": "Форматирован"
   },
   "minified": {
-    "message": "Сжато в одну строку."
+    "message": "Сжат"
   },
   "treeReady": {
-    "message": "Дерево готово."
+    "message": "Дерево"
   },
   "cleared": {
-    "message": "Очищено."
+    "message": "Очищено"
   },
   "copyFailed": {
-    "message": "Не удалось скопировать. Выделите результат и скопируйте вручную."
+    "message": "Не скопировано"
   },
   "rawHeading": {
-    "message": "Исходный JSON"
+    "message": "Текст"
   },
   "charCount": {
-    "message": "$COUNT$ символов",
+    "message": "$COUNT$ симв.",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -125,25 +125,37 @@
     }
   },
   "placeholder": {
-    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+    "message": "Вставьте JSON или перетащите файл"
   },
   "skipToInput": {
-    "message": "К вводу JSON"
+    "message": "К полю"
   },
   "skipToTree": {
     "message": "К дереву"
   },
   "pageLabel": {
-    "message": "Сырая JSON-страница"
+    "message": "Сырой JSON"
   },
   "renderTree": {
-    "message": "Построить дерево"
+    "message": "Дерево"
   },
   "largeFile": {
-    "message": "Документ большой. Исходный текст виден, пока вы не построите дерево."
+    "message": "Большой файл. Текст, пока не построите дерево."
   },
   "newTab": {
-    "message": "открывается в новой вкладке"
+    "message": "новая вкладка"
+  },
+  "openFile": {
+    "message": "Открыть"
+  },
+  "dropError": {
+    "message": "Не текстовый файл"
+  },
+  "fileError": {
+    "message": "Файл не прочитан"
+  },
+  "modeLabel": {
+    "message": "Режим"
   },
   "appTitle": {
     "message": "Форматер JSON и просмотр"

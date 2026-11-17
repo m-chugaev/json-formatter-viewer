@@ -145,6 +145,18 @@
   "newTab": {
     "message": "dibuka dalam tab baharu"
   },
+  "openFile": {
+    "message": "Open"
+  },
+  "dropError": {
+    "message": "Not a text file"
+  },
+  "fileError": {
+    "message": "Could not read file"
+  },
+  "modeLabel": {
+    "message": "Mode"
+  },
   "appTitle": {
     "message": "Pemformat JSON dan pemapar"
   }

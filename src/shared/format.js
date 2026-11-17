@@ -68,4 +68,100 @@
     const suffix = end < text.length ? '…' : '';
     return prefix + text.slice(start, end) + suffix;
   };
+
+  const TEXT_EXT = new Set([
+    'json', 'txt', 'jsonl', 'ndjson', 'log', 'csv', 'tsv', 'md', 'xml', 'yml', 'yaml',
+    'html', 'css', 'js', 'mjs', 'cjs', 'ts', 'svg',
+  ]);
+
+  JF.isTextFile = function (name, type) {
+    const mime = String(type || '').toLowerCase().split(';')[0].trim();
+    const base = String(name || '').toLowerCase();
+    const dot = base.lastIndexOf('.');
+    const ext = dot > 0 ? base.slice(dot + 1) : '';
+    if (mime.startsWith('text/')) return true;
+    if (
+      mime === 'application/json' ||
+      mime === 'application/ld+json' ||
+      mime === 'application/xml' ||
+      mime === 'application/javascript' ||
+      mime === 'application/x-javascript'
+    ) {
+      return true;
+    }
+    if (ext === 'json' || ext === 'txt') {
+      return mime === '' || mime === 'application/octet-stream' || mime.startsWith('text/') || mime === 'application/json';
+    }
+    if (TEXT_EXT.has(ext)) {
+      return mime === '' || mime === 'application/octet-stream' || mime.startsWith('text/');
+    }
+    return mime === '';
+  };
+
+  JF.hasNul = function (text) {
+    return String(text ?? '').includes('\u0000');
+  };
+
+  JF.jsonParts = function (value, pretty) {
+    const out = [];
+    const nl = pretty ? '\n' : '';
+    const gap = pretty ? '  ' : '';
+    const colon = pretty ? ': ' : ':';
+    const emit = (cls, text) => {
+      out.push({ cls, text });
+    };
+    const walk = (val, level) => {
+      if (val === null) {
+        emit('jfv-null', 'null');
+        return;
+      }
+      const kind = typeof val;
+      if (kind === 'boolean') {
+        emit('jfv-bool', val ? 'true' : 'false');
+        return;
+      }
+      if (kind === 'number') {
+        emit('jfv-number', JSON.stringify(val));
+        return;
+      }
+      if (kind === 'string') {
+        emit('jfv-string', JSON.stringify(val));
+        return;
+      }
+      if (Array.isArray(val)) {
+        if (val.length === 0) {
+          emit('jfv-punct', '[]');
+          return;
+        }
+        emit('jfv-punct', `[${nl}`);
+        for (let index = 0; index < val.length; index += 1) {
+          if (pretty) emit('jfv-punct', gap.repeat(level + 1));
+          walk(val[index], level + 1);
+          if (index < val.length - 1) emit('jfv-punct', ',');
+          if (pretty) emit('jfv-punct', nl);
+        }
+        if (pretty) emit('jfv-punct', gap.repeat(level));
+        emit('jfv-punct', ']');
+        return;
+      }
+      const keys = Object.keys(val);
+      if (keys.length === 0) {
+        emit('jfv-punct', '{}');
+        return;
+      }
+      emit('jfv-punct', `{${nl}`);
+      for (let index = 0; index < keys.length; index += 1) {
+        if (pretty) emit('jfv-punct', gap.repeat(level + 1));
+        emit('jfv-key', JSON.stringify(keys[index]));
+        emit('jfv-punct', colon);
+        walk(val[keys[index]], level + 1);
+        if (index < keys.length - 1) emit('jfv-punct', ',');
+        if (pretty) emit('jfv-punct', nl);
+      }
+      if (pretty) emit('jfv-punct', gap.repeat(level));
+      emit('jfv-punct', '}');
+    };
+    walk(value, 0);
+    return out;
+  };
 })();
