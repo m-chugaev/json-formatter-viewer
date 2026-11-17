@@ -146,7 +146,7 @@
     "message": "새 탭에서 열립니다"
   },
   "openFile": {
-    "message": "Open file"
+    "message": "Open"
   },
   "dropError": {
     "message": "Not a text file"

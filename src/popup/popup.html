@@ -11,44 +11,26 @@
   <body>
     <a class="jfv-skip" href="#json-input">Skip to input</a>
     <header class="jfv-bar">
-      <div class="jfv-titleline">
-        <div class="jfv-brand">
-          <img class="jfv-mark" src="../icons/icon-48.png" alt="" width="40" height="40">
-          <div>
-            <h1 id="title">JSON Formatter &amp; Viewer</h1>
-            <p id="lede">Paste JSON or drop a file</p>
-          </div>
+      <div class="jfv-brand">
+        <span class="jfv-mark" aria-hidden="true">{ }</span>
+        <div>
+          <h1 id="title">JSON Formatter &amp; Viewer</h1>
+          <p id="lede">Paste JSON or drop a file</p>
         </div>
-        <div class="jfv-head-actions">
-          <button type="button" id="open-tab">Full tab</button>
-          <button type="button" id="theme-page" class="jfv-theme-link jfv-page-theme" data-theme-toggle data-theme-icon="true" aria-label="Dark" title="Dark">
-            <svg class="jfv-ico-sun" viewBox="0 0 24 24" aria-hidden="true" hidden>
-              <circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
-              <path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-            </svg>
-            <svg class="jfv-ico-moon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M15.5 3.8A7.8 7.8 0 1 0 20.2 14 6.2 6.2 0 0 1 15.5 3.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
-            </svg>
-          </button>
-        </div>
-      </div>
-      <div class="jfv-modebar">
-        <div class="jfv-modes" id="modes" role="tablist">
-          <button type="button" id="beautify" role="tab" aria-selected="true" aria-controls="output">Beautify</button>
-          <button type="button" id="minify" role="tab" aria-selected="false" aria-controls="output">Minify</button>
-          <button type="button" id="validate" role="tab" aria-selected="false" aria-controls="output">Validate</button>
-          <button type="button" id="tree" role="tab" aria-selected="false" aria-controls="output">Tree</button>
-        </div>
-        <button type="button" id="open-file" class="jfv-file" aria-label="Open file" title="Open file">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M3.5 8.2V18A1.5 1.5 0 0 0 5 19.5h14A1.5 1.5 0 0 0 20.5 18V9.4a1.5 1.5 0 0 0-1.5-1.5h-6.2L10.3 5.2H5A1.5 1.5 0 0 0 3.5 6.7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
-          </svg>
-        </button>
-        <input id="file-input" type="file" accept=".json,.txt,text/*,application/json" hidden>
       </div>
     </header>
     <main>
       <form id="tool" aria-labelledby="title">
+        <div class="jfv-toolbar">
+          <div class="jfv-modes" id="modes" role="tablist">
+            <button type="button" id="beautify" role="tab" aria-selected="true" aria-controls="output">Beautify</button>
+            <button type="button" id="minify" role="tab" aria-selected="false" aria-controls="output">Minify</button>
+            <button type="button" id="validate" role="tab" aria-selected="false" aria-controls="output">Validate</button>
+            <button type="button" id="tree" role="tab" aria-selected="false" aria-controls="output">Tree</button>
+          </div>
+          <button type="button" id="open-file">Open</button>
+          <input id="file-input" type="file" accept=".json,.txt,text/*,application/json" hidden>
+        </div>
         <div class="jfv-panes">
           <section class="jfv-pane jfv-drop" aria-labelledby="input-label">
             <label id="input-label" for="json-input">JSON</label>
@@ -67,27 +49,15 @@
           <section class="jfv-pane" aria-labelledby="output-heading">
             <h2 id="output-heading">Result</h2>
             <div class="jfv-field">
-              <div class="jfv-result-tools">
-                <button type="button" id="copy" class="jfv-icon-btn jfv-copy" aria-label="Copy" title="Copy">
-                  <svg class="jfv-ico-copy" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="8" y="8" width="11.5" height="11.5" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8"></rect>
-                    <rect x="3.5" y="3.5" width="11.5" height="11.5" rx="2.6" fill="var(--panel)" stroke="currentColor" stroke-width="1.8"></rect>
-                  </svg>
-                  <svg class="jfv-ico-check" viewBox="0 0 24 24" aria-hidden="true" hidden>
-                    <path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </button>
-                <button type="button" id="expand" class="jfv-icon-btn" hidden aria-label="Expand all" title="Expand all">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </button>
-                <button type="button" id="collapse" class="jfv-icon-btn" hidden aria-label="Collapse all" title="Collapse all">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </button>
-              </div>
+              <button type="button" id="copy" class="jfv-icon-btn jfv-copy" aria-label="Copy" title="Copy">
+                <svg class="jfv-ico-copy" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="8" y="8" width="11.5" height="11.5" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.8"></rect>
+                  <rect x="3.5" y="3.5" width="11.5" height="11.5" rx="2.6" fill="var(--panel)" stroke="currentColor" stroke-width="1.8"></rect>
+                </svg>
+                <svg class="jfv-ico-check" viewBox="0 0 24 24" aria-hidden="true" hidden>
+                  <path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
               <div id="output" role="tabpanel" tabindex="-1"></div>
             </div>
           </section>
@@ -97,16 +67,8 @@
       </form>
     </main>
     <footer class="jfv-footer">
-      <button type="button" id="theme" class="jfv-theme-link" data-theme-toggle data-theme-icon="true" aria-label="Dark" title="Dark">
-        <svg class="jfv-ico-sun" viewBox="0 0 24 24" aria-hidden="true" hidden>
-          <circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
-          <path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-        </svg>
-        <svg class="jfv-ico-moon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M15.5 3.8A7.8 7.8 0 1 0 20.2 14 6.2 6.2 0 0 1 15.5 3.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
-        </svg>
-      </button>
-      <p class="jfv-legal">© 2026 JSON Formatter &amp; Viewer</p>
+      <button type="button" id="theme">Dark</button>
+      <button type="button" id="open-tab">Full tab</button>
     </footer>
     <script src="../shared/i18n.js"></script>
     <script src="../shared/format.js"></script>

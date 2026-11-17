@@ -42,10 +42,10 @@
     "message": "Clear"
   },
   "expandAll": {
-    "message": "Expand all"
+    "message": "Expand"
   },
   "collapseAll": {
-    "message": "Collapse all"
+    "message": "Collapse"
   },
   "switchToDark": {
     "message": "Dark"
@@ -146,7 +146,7 @@
     "message": "new tab"
   },
   "openFile": {
-    "message": "Open file"
+    "message": "Open"
   },
   "dropError": {
     "message": "Not a text file"

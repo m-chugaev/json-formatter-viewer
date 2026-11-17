@@ -1,7 +1,7 @@
 {
   "name": "json-formatter-viewer",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -11,6 +11,6 @@
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
-    "puppeteer-core": "^24.29.0"
+    "puppeteer-core": "^25.17.0"
   }
 }

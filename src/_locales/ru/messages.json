@@ -42,10 +42,10 @@
     "message": "Очистить"
   },
   "expandAll": {
-    "message": "Развернуть всё"
+    "message": "Развернуть"
   },
   "collapseAll": {
-    "message": "Свернуть всё"
+    "message": "Свернуть"
   },
   "switchToDark": {
     "message": "Тёмная"
@@ -146,7 +146,7 @@
     "message": "новая вкладка"
   },
   "openFile": {
-    "message": "Открыть файл"
+    "message": "Открыть"
   },
   "dropError": {
     "message": "Не текстовый файл"

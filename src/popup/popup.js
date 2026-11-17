@@ -6,11 +6,8 @@
   const output = document.getElementById('output');
   const status = document.getElementById('status');
   const alert = document.getElementById('alert');
-  const HANDOFF = 'tabHandoff';
   const copyButton = document.getElementById('copy');
   const clearButton = document.getElementById('clear');
-  const expandButton = document.getElementById('expand');
-  const collapseButton = document.getElementById('collapse');
   const openTab = document.getElementById('open-tab');
   const openFile = document.getElementById('open-file');
   const fileInput = document.getElementById('file-input');
@@ -33,12 +30,7 @@
     document.getElementById('minify').textContent = JF.t('minify');
     document.getElementById('validate').textContent = JF.t('validate');
     document.getElementById('tree').textContent = JF.t('tree');
-    openFile.setAttribute('aria-label', JF.t('openFile'));
-    openFile.title = JF.t('openFile');
-    expandButton.setAttribute('aria-label', JF.t('expandAll'));
-    expandButton.title = JF.t('expandAll');
-    collapseButton.setAttribute('aria-label', JF.t('collapseAll'));
-    collapseButton.title = JF.t('collapseAll');
+    openFile.textContent = JF.t('openFile');
     clearButton.setAttribute('aria-label', JF.t('clear'));
     clearButton.title = JF.t('clear');
     openTab.textContent = JF.t('openTab');
@@ -75,9 +67,6 @@
       button.tabIndex = on ? 0 : -1;
     }
     output.setAttribute('aria-labelledby', mode);
-    const tree = mode === 'tree';
-    expandButton.hidden = !tree;
-    collapseButton.hidden = !tree;
   }
 
   function paintCopy(copied) {
@@ -148,39 +137,6 @@
     }
   }
 
-  async function storageArea(name) {
-    try {
-      const area = globalThis.chrome?.storage?.[name];
-      if (!area) return null;
-      await area.get(HANDOFF);
-      return area;
-    } catch (error) {
-      return null;
-    }
-  }
-
-  async function writeHandoff(payload) {
-    const session = await storageArea('session');
-    if (session) {
-      await session.set({ [HANDOFF]: payload });
-      return;
-    }
-    const local = await storageArea('local');
-    if (local) await local.set({ [HANDOFF]: payload });
-  }
-
-  async function takeHandoff() {
-    for (const name of ['session', 'local']) {
-      const area = await storageArea(name);
-      if (!area) continue;
-      const data = await area.get(HANDOFF);
-      if (!data || data[HANDOFF] == null) continue;
-      await area.remove(HANDOFF);
-      return data[HANDOFF];
-    }
-    return null;
-  }
-
   async function loadMode() {
     try {
       if (globalThis.chrome?.storage?.local) {
@@ -230,21 +186,11 @@
   async function init() {
     JF.applyLang();
     fillText();
-    const pageView = document.documentElement.dataset.view === 'page';
+    if (document.documentElement.dataset.view === 'page') openTab.hidden = true;
     mode = await loadMode();
-    if (pageView) {
-      const handoff = await takeHandoff();
-      if (handoff && typeof handoff.text === 'string') {
-        input.value = handoff.text;
-        if (MODES.includes(handoff.mode)) mode = handoff.mode;
-      }
-    }
     paintMode();
-    if (input.value.trim()) applyMode();
-    else showEmpty();
-    for (const button of document.querySelectorAll('[data-theme-toggle]')) {
-      await JF.bindThemeButton(button);
-    }
+    showEmpty();
+    await JF.bindThemeButton(document.getElementById('theme'));
     if (globalThis.chrome?.storage?.onChanged) {
       chrome.storage.onChanged.addListener((changes, area) => {
         if (area !== 'local' || !changes.mode) return;
@@ -351,20 +297,7 @@
     event.preventDefault();
   });
 
-  expandButton.addEventListener('click', async () => {
-    if (mode !== 'tree') return;
-    await JF.expandAll(output);
-    report(JF.t('expandAll'), false);
-  });
-
-  collapseButton.addEventListener('click', () => {
-    if (mode !== 'tree') return;
-    JF.collapseAll(output);
-    report(JF.t('collapseAll'), false);
-  });
-
   openTab.addEventListener('click', async () => {
-    await writeHandoff({ text: input.value, mode });
     await chrome.tabs.create({ url: chrome.runtime.getURL('popup/popup.html?view=page') });
   });
 })();
