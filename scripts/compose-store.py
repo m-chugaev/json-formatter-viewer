@@ -24,7 +24,7 @@ HEADLINES = [
     ("beautify", "Beautify JSON in one click"),
     ("find", "Find anything instantly"),
     ("error", "Spot errors fast"),
-    ("tree", "Tree view for any JSON"),
+    ("dark", "Dark theme"),
 ]
 
 
@@ -51,14 +51,14 @@ def braces(px: int, fill: tuple[int, int, int, int]) -> Image.Image:
 
 def content_bbox(image: Image.Image) -> tuple[int, int, int, int]:
     arr = np.asarray(image.convert("RGBA"))
-    red, green, blue, alpha = arr[:, :, 0], arr[:, :, 1], arr[:, :, 2], arr[:, :, 3]
+    red, green, blue, alpha = [arr[:, :, i].astype(np.int16) for i in range(4)]
     low = np.minimum(np.minimum(red, green), blue)
     high = np.maximum(np.maximum(red, green), blue)
-    mask = (alpha >= 16) & ~((low >= 206) & ((high - low) < 28))
+    mask = (alpha >= 16) & (((high - low) > 28) | (low < 90))
     if not mask.any():
         return (0, 0, image.width, image.height)
     core = mask.copy()
-    core[:, max(0, mask.shape[1] - 72) :] = False
+    core[:, max(0, mask.shape[1] - 80) :] = False
     rows = np.where(core.any(axis=1))[0]
     cols = np.where(mask.any(axis=0))[0]
     if len(rows) == 0 or len(cols) == 0:
@@ -81,9 +81,10 @@ def tight_card(image: Image.Image, pad: int = 26) -> Image.Image:
 
 
 def fit(image: Image.Image, box: tuple[int, int]) -> Image.Image:
-    copy = image.convert("RGBA")
-    copy.thumbnail(box, Image.Resampling.LANCZOS)
-    return copy
+    image = image.convert("RGBA")
+    scale = min(box[0] / image.width, box[1] / image.height)
+    size = (max(1, round(image.width * scale)), max(1, round(image.height * scale)))
+    return image.resize(size, Image.Resampling.LANCZOS)
 
 
 def rounded(image: Image.Image, radius: int) -> Image.Image:
@@ -177,42 +178,106 @@ def place_card(canvas: Image.Image, image: Image.Image, top: int) -> None:
     shadow_paste(canvas, image.convert("RGBA"), ((canvas.width - image.width) // 2, top))
 
 
-def shot(title: str, body: Image.Image) -> Image.Image:
+def shot(title: str, body: Image.Image, box: tuple[int, int] = (1160, 600)) -> Image.Image:
     canvas = paper(1280, 800, (255, 236, 224))
     draw = ImageDraw.Draw(canvas)
     face = headline_font(title)
-    draw.text((48, 36), title, font=face, fill=INK)
-    draw.rounded_rectangle((48, 112, 168, 122), radius=4, fill=CORAL)
-    fitted = fit(body, (1160, 600))
-    place_card(canvas, fitted, 148)
+    draw.text((48, 28), title, font=face, fill=INK)
+    draw.rounded_rectangle((48, 104, 168, 114), radius=4, fill=CORAL)
+    fitted = fit(body, box)
+    place_card(canvas, fitted, 132)
     return canvas
 
 
-def before_after(left_name: str, right_name: str, left_label: str, right_label: str) -> Image.Image:
-    left = tight_ready(left_name)
-    right = tight_ready(right_name)
-    left.thumbnail((620, 700), Image.Resampling.LANCZOS)
-    right.thumbnail((760, 760), Image.Resampling.LANCZOS)
-    label = font(28)
-    gap = 96
-    block = max(left.height, right.height)
-    width = left.width + gap + right.width
-    height = block + 52
+def text_crop(image: Image.Image, pad: int = 12) -> Image.Image:
+    image = image.convert("RGBA")
+    arr = np.asarray(image).astype(np.int16)
+    height, width = arr.shape[:2]
+    sample = np.median(arr[28:44, 70:110, :3].reshape(-1, 3), axis=0)
+    diff = np.abs(arr[:, :, :3] - sample).sum(axis=2)
+    mask = diff > 48
+    inset = max(12, int(min(height, width) * 0.025))
+    mask[:inset, :] = False
+    mask[-inset:, :] = False
+    mask[:, :inset] = False
+    mask[:, -inset:] = False
+    height, width = mask.shape
+    grip = np.zeros_like(mask)
+    grip[max(0, height - 36) :, max(0, width - 42) :] = True
+    mask &= ~grip
+    ys, xs = np.where(mask)
+    if len(xs) == 0:
+        return image
+    box = (
+        max(0, int(xs.min()) - pad),
+        max(0, int(ys.min()) - pad),
+        min(width, int(xs.max()) + 1 + pad),
+        min(height, int(ys.max()) + 1 + pad),
+    )
+    return image.crop(box)
+
+
+def rounded_card(size: tuple[int, int], fill: tuple[int, int, int, int], outline: tuple[int, int, int, int]) -> Image.Image:
+    image = Image.new("RGBA", size, (0, 0, 0, 0))
+    ImageDraw.Draw(image).rounded_rectangle(
+        (1, 1, size[0] - 2, size[1] - 2),
+        radius=26,
+        fill=fill,
+        outline=outline,
+        width=3,
+    )
+    return image
+
+
+def paint_into(panel: Image.Image, text: Image.Image, margin: int) -> None:
+    inner = (panel.width - margin * 2, panel.height - margin * 2)
+    fitted = fit(text, inner)
+    x = margin + (inner[0] - fitted.width) // 2
+    y = margin + max(0, (inner[1] - fitted.height) // 2)
+    panel.alpha_composite(fitted, (x, y))
+
+
+def pair_board(
+    left_name: str,
+    right_name: str,
+    left_label: str,
+    right_label: str,
+    left_ratio: float = 0.4,
+) -> Image.Image:
+    width, height = 1200, 668
+    label_h = 54
+    gap = 86
+    card_h = height - label_h
+    left_w = int((width - gap) * left_ratio)
+    right_w = width - gap - left_w
     board = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw = ImageDraw.Draw(board)
-    draw.text((8, 0), left_label, font=label, fill=INK)
-    draw.text((left.width + gap + 8, 0), right_label, font=label, fill=CORAL)
-    board.paste(left, (0, 48 + (block - left.height) // 2), left)
-    board.paste(right, (left.width + gap, 48 + (block - right.height) // 2), right)
-    draw.text((left.width + 22, 48 + block // 2 - 28), "→", font=font(48), fill=CORAL)
+    label = font(34)
+    draw.text((6, 6), left_label, font=label, fill=INK)
+    draw.text((left_w + gap + 6, 6), right_label, font=label, fill=CORAL)
+    left = rounded_card((left_w, card_h), (255, 255, 255, 255), (226, 220, 214, 255))
+    right = rounded_card((right_w, card_h), (255, 255, 255, 255), (226, 220, 214, 255))
+    paint_into(left, text_crop(Image.open(CAPTURES / left_name)), 32)
+    paint_into(right, text_crop(Image.open(CAPTURES / right_name)), 32)
+    board.alpha_composite(left, (0, label_h))
+    board.alpha_composite(right, (left_w + gap, label_h))
+    draw.text((left_w + 24, label_h + card_h // 2 - 34), "→", font=font(54), fill=CORAL)
     return board
+
+
+def dark_board() -> Image.Image:
+    source = Image.open(CAPTURES / "dark.png").convert("RGBA")
+    arr = np.asarray(source)
+    pixel = np.median(arr[28:44, 70:110, :3].reshape(-1, 3), axis=0)
+    fill = (int(pixel[0]), int(pixel[1]), int(pixel[2]), 255)
+    panel = rounded_card((1200, 668), fill, (58, 74, 92, 255))
+    paint_into(panel, text_crop(source), 40)
+    return panel
 
 
 def tight_ready(name: str) -> Image.Image:
     image = Image.open(CAPTURES / name).convert("RGBA")
-    if name == "raw-plain.png":
-        image = image.crop((0, 64, image.width, image.height))
-    return rounded(tight_card(image), 22)
+    return rounded(tight_card(image, pad=36), 22)
 
 
 def main() -> None:
@@ -238,14 +303,17 @@ def main() -> None:
     draw.text((origin + glyph.width + 48, 290), "JSON", font=font(128), fill=INK)
     marquee.convert("RGB").save(GRAPHICS / "marquee-1400x560.png", optimize=True)
     boards = {
-        "raw": before_after("raw-plain.png", "raw-light.png", "Raw", "Tree"),
-        "beautify": before_after("minified.png", "beautify.png", "Minified", "Formatted"),
+        "raw": pair_board("raw-plain.png", "raw-light.png", "Raw", "Tree", 0.42),
+        "beautify": pair_board("minified.png", "beautify.png", "Minified", "Formatted", 0.4),
         "find": tight_ready("find.png"),
         "error": tight_ready("error.png"),
-        "tree": tight_ready("tree.png"),
+        "dark": dark_board(),
     }
     for index, (key, title) in enumerate(HEADLINES, start=1):
-        image = shot(title, boards[key])
+        if key in {"raw", "beautify", "dark"}:
+            image = shot(title, boards[key], (1200, 650))
+        else:
+            image = shot(title, boards[key], (1180, 620))
         image.convert("RGB").save(GRAPHICS / f"screenshot-{index}.png", optimize=True)
         image.convert("RGB").save(SHOTS / f"screenshot-{index}.png", optimize=True)
 

@@ -29,7 +29,7 @@
 | Скриншот 2 | `store/formatter/graphics/screenshot-2.png` — сжатый JSON и цветной результат |
 | Скриншот 3 | `store/formatter/graphics/screenshot-3.png` — поиск по результату |
 | Скриншот 4 | `store/formatter/graphics/screenshot-4.png` — ошибка на строке и столбце |
-| Скриншот 5 | `store/formatter/graphics/screenshot-5.png` — дерево с раскрытием |
+| Скриншот 5 | `store/formatter/graphics/screenshot-5.png` — тёмная тема |
 
 Те же пять скриншотов продублированы в `store/formatter/screenshots/`. В пакет расширения их класть не нужно.
 
