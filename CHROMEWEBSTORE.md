@@ -76,6 +76,7 @@ Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL int
 
 | Version | Date | Changes | Status |
 | --- | --- | --- | --- |
+| 1.0.4 | 2026-11-17 | Find in the result: highlights, next and previous, including matches inside a collapsed tree. | Draft |
 | 1.0.3 | 2026-11-17 | Brace icon recentered on its ink bounds at 16, 32, 48, and 128. | Draft |
 | 1.0.2 | 2026-11-17 | Full-tab controls sit in the header. Opening the full tab keeps the current JSON and mode. Transparent brace icon. Result pane resizes. Tree mode can expand and collapse. | Draft |
 | 1.0.1 | 2026-11-17 | Popup and full-tab tool: mode switch for beautify, minify, validate, and tree; file drop; copy and clear icons; colored JSON result. Square store icon with padding. Screenshots refreshed. | Draft |

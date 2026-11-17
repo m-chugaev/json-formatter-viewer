@@ -2,6 +2,8 @@
   const JF = globalThis.JF || (globalThis.JF = {});
   const URL_PATTERN = /https?:\/\/[^\s<>"']+/gi;
   const CHUNK = 80;
+  const TREE_VALUE = new WeakMap();
+  const BUILDERS = new WeakMap();
 
   function safeHttpUrl(value) {
     try {
@@ -158,6 +160,7 @@
       built = true;
       appendEntries(kids, entries, depth + 1, Array.isArray(value));
     };
+    BUILDERS.set(details, build);
     details.addEventListener('toggle', () => {
       if (details.open) build();
     });
@@ -169,8 +172,122 @@
   JF.renderTree = function (container, value) {
     const tree = document.createElement('div');
     tree.className = 'jfv-tree';
+    TREE_VALUE.set(tree, value);
     tree.append(renderValue(null, value, 0, false));
     container.replaceChildren(tree);
+  };
+
+  function matchSpans(text, needle, matchCase) {
+    if (!needle) return 0;
+    const hay = matchCase ? text : String(text).toLowerCase();
+    const want = matchCase ? needle : needle.toLowerCase();
+    if (!want) return 0;
+    let count = 0;
+    let from = 0;
+    while (from <= hay.length - want.length) {
+      const at = hay.indexOf(want, from);
+      if (at < 0) break;
+      count += 1;
+      from = at + want.length;
+    }
+    return count;
+  }
+
+  function primitiveText(value) {
+    if (value === null) return 'null';
+    if (typeof value === 'string') return value;
+    if (typeof value === 'number') return JSON.stringify(value);
+    if (typeof value === 'boolean') return value ? 'true' : 'false';
+    return String(value);
+  }
+
+  function keyElement(node) {
+    return node.querySelector(
+      ':scope > summary > .jfv-keyline > .jfv-key, :scope > summary > .jfv-keyline > .jfv-index, :scope > .jfv-keyline > .jfv-key, :scope > .jfv-keyline > .jfv-index',
+    );
+  }
+
+  function openDetails(details) {
+    if (!details || details.tagName !== 'DETAILS') return;
+    details.open = true;
+    const build = BUILDERS.get(details);
+    if (build) build();
+  }
+
+  function findChild(details, key) {
+    const kids = details.querySelector(':scope > .jfv-kids');
+    if (!kids) return null;
+    const match = (el) => {
+      const keyEl = keyElement(el);
+      return Boolean(keyEl && keyEl.textContent === key);
+    };
+    let child = [...kids.children].find(match);
+    let guard = 0;
+    while (!child && guard < 400) {
+      const more = kids.querySelector(':scope > .jfv-more');
+      if (!more) break;
+      more.click();
+      child = [...kids.children].find(match);
+      guard += 1;
+    }
+    return child || null;
+  }
+
+  function openPath(root, path) {
+    let details = root;
+    openDetails(details);
+    for (const key of path) {
+      const child = findChild(details, key);
+      if (!child) return;
+      if (child.tagName !== 'DETAILS') return;
+      openDetails(child);
+      details = child;
+    }
+  }
+
+  JF.revealSearch = function (container, query, matchCase, limit) {
+    const tree = container.querySelector('.jfv-tree');
+    const value = tree && TREE_VALUE.get(tree);
+    const root = tree && tree.querySelector(':scope > .jfv-node');
+    if (!tree || value === undefined || !root || !query) return false;
+    const paths = [];
+    const seenPaths = new Set();
+    let seen = 0;
+    let more = false;
+    const consider = (text, path) => {
+      const count = matchSpans(text, query, matchCase);
+      if (!count) return;
+      if (seen >= limit) {
+        more = true;
+        return;
+      }
+      const id = JSON.stringify(path);
+      if (!seenPaths.has(id)) {
+        seenPaths.add(id);
+        paths.push(path);
+      }
+      seen += count;
+      if (seen > limit) more = true;
+    };
+    const scan = (nodeValue, path, key) => {
+      if (more && seen >= limit) return;
+      if (key !== undefined) consider(key, path);
+      if (more && seen >= limit) return;
+      if (nodeValue !== null && typeof nodeValue === 'object') {
+        const entries = Array.isArray(nodeValue)
+          ? nodeValue.map((item, index) => [String(index), item])
+          : Object.entries(nodeValue);
+        for (const [childKey, childValue] of entries) {
+          scan(childValue, path.concat(childKey), childKey);
+          if (more && seen >= limit) return;
+        }
+        return;
+      }
+      consider(primitiveText(nodeValue), path);
+    };
+    scan(value, [], undefined);
+    for (const path of paths) openPath(root, path);
+    return more;
   };
 
   JF.renderColored = function (container, value, pretty, label) {

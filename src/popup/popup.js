@@ -13,6 +13,12 @@
   const collapseButton = document.getElementById('collapse');
   const openTab = document.getElementById('open-tab');
   const openFile = document.getElementById('open-file');
+  const findButton = document.getElementById('find-open');
+  const findWidget = document.getElementById('find');
+  const findInput = document.getElementById('find-input');
+  const findCount = document.getElementById('find-count');
+  const findCase = document.getElementById('find-case');
+  const MATCH_CAP = 2000;
   const fileInput = document.getElementById('file-input');
   const dropZone = document.querySelector('.jfv-drop');
   const modes = document.getElementById('modes');
@@ -20,6 +26,10 @@
   let copyValue = '';
   let copyTimer = 0;
   let dragDepth = 0;
+  let findTimer = 0;
+  let findMarks = [];
+  let findIndex = 0;
+  let findCapped = false;
 
   function fillText() {
     document.title = JF.t('appTitle');
@@ -35,6 +45,17 @@
     document.getElementById('tree').textContent = JF.t('tree');
     openFile.setAttribute('aria-label', JF.t('openFile'));
     openFile.title = JF.t('openFile');
+    findButton.setAttribute('aria-label', JF.t('find'));
+    findButton.title = JF.t('find');
+    findInput.setAttribute('aria-label', JF.t('find'));
+    document.getElementById('find-prev').setAttribute('aria-label', JF.t('findPrev'));
+    document.getElementById('find-prev').title = JF.t('findPrev');
+    document.getElementById('find-next').setAttribute('aria-label', JF.t('findNext'));
+    document.getElementById('find-next').title = JF.t('findNext');
+    document.getElementById('find-close').setAttribute('aria-label', JF.t('findClose'));
+    document.getElementById('find-close').title = JF.t('findClose');
+    findCase.setAttribute('aria-label', JF.t('matchCase'));
+    findCase.title = JF.t('matchCase');
     expandButton.setAttribute('aria-label', JF.t('expandAll'));
     expandButton.title = JF.t('expandAll');
     collapseButton.setAttribute('aria-label', JF.t('collapseAll'));
@@ -88,28 +109,149 @@
     copyButton.title = label;
   }
 
+  function clearMarks() {
+    for (const mark of output.querySelectorAll('mark.jfv-hit')) {
+      const parent = mark.parentNode;
+      while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+      mark.remove();
+      parent.normalize();
+    }
+    findMarks = [];
+    findIndex = 0;
+  }
+
+  function paintFindCount(capped) {
+    const total = findMarks.length;
+    if (!findInput.value) {
+      findCount.textContent = '';
+      return;
+    }
+    if (!total) {
+      findCount.textContent = JF.t('findNone');
+      return;
+    }
+    const current = String(findIndex + 1);
+    const shown = String(total);
+    findCount.textContent = capped
+      ? JF.t('findCountMore', [current, shown])
+      : JF.t('findCount', [current, shown]);
+  }
+
+  function focusMatch(scroll) {
+    for (const mark of findMarks) mark.classList.remove('jfv-hit-current');
+    const mark = findMarks[findIndex];
+    if (!mark) return;
+    mark.classList.add('jfv-hit-current');
+    let node = mark.parentElement;
+    while (node && node !== output) {
+      if (node.tagName === 'DETAILS') node.open = true;
+      node = node.parentElement;
+    }
+    if (scroll) mark.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+
+  function runSearch() {
+    clearMarks();
+    const query = findInput.value;
+    if (findWidget.hidden || !query) {
+      paintFindCount(false);
+      return;
+    }
+    const matchCase = findCase.getAttribute('aria-pressed') === 'true';
+    let more = false;
+    if (mode === 'tree' && typeof JF.revealSearch === 'function') {
+      more = Boolean(JF.revealSearch(output, query, matchCase, MATCH_CAP));
+    }
+    const needle = matchCase ? query : query.toLowerCase();
+    const walker = document.createTreeWalker(output, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+        if (node.parentElement && node.parentElement.closest('.jfv-sr')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    const textNodes = [];
+    let current = walker.nextNode();
+    while (current) {
+      textNodes.push(current);
+      current = walker.nextNode();
+    }
+    for (const textNode of textNodes) {
+      if (findMarks.length >= MATCH_CAP) {
+        more = true;
+        break;
+      }
+      const text = textNode.nodeValue;
+      const hay = matchCase ? text : text.toLowerCase();
+      const ranges = [];
+      let from = 0;
+      while (from <= hay.length - needle.length && findMarks.length + ranges.length < MATCH_CAP) {
+        const at = hay.indexOf(needle, from);
+        if (at < 0) break;
+        ranges.push(at);
+        from = at + needle.length;
+      }
+      if (hay.indexOf(needle, from) >= 0) more = true;
+      if (!ranges.length) continue;
+      const fragment = document.createDocumentFragment();
+      let cursor = 0;
+      for (const at of ranges) {
+        if (at > cursor) fragment.append(document.createTextNode(text.slice(cursor, at)));
+        const mark = document.createElement('mark');
+        mark.className = 'jfv-hit';
+        mark.textContent = text.slice(at, at + query.length);
+        fragment.append(mark);
+        findMarks.push(mark);
+        cursor = at + query.length;
+      }
+      if (cursor < text.length) fragment.append(document.createTextNode(text.slice(cursor)));
+      textNode.parentNode.replaceChild(fragment, textNode);
+    }
+    findIndex = 0;
+    findCapped = more;
+    focusMatch(true);
+    paintFindCount(findCapped);
+  }
+
+  function moveMatch(delta) {
+    if (!findMarks.length) return;
+    findIndex = (findIndex + delta + findMarks.length) % findMarks.length;
+    focusMatch(true);
+    paintFindCount(findCapped);
+  }
+
+  function openFind() {
+    findWidget.hidden = false;
+    findButton.setAttribute('aria-pressed', 'true');
+    findInput.focus();
+    findInput.select();
+    runSearch();
+  }
+
+  function closeFind() {
+    findWidget.hidden = true;
+    findButton.setAttribute('aria-pressed', 'false');
+    findCapped = false;
+    clearMarks();
+    findCount.textContent = '';
+  }
+
   function applyMode(options) {
     const focus = Boolean(options && options.focus);
     const parsed = read();
     if (parsed.empty) {
       showEmpty();
       report(options && options.reportEmpty ? JF.t('empty') : '', Boolean(options && options.reportEmpty));
-      return;
-    }
-    if (!parsed.ok) {
+    } else if (!parsed.ok) {
       JF.renderError(output, parsed);
       report(JF.t('invalid', [String(parsed.error.line), String(parsed.error.column)]), true);
       copyValue = parsed.text;
       if (focus) output.focus();
-      return;
-    }
-    if (mode === 'minify') {
+    } else if (mode === 'minify') {
       copyValue = JF.minify(parsed.value);
       JF.renderColored(output, parsed.value, false, JF.t('outputHeading'));
       report(JF.t('minified'), false);
-      return;
-    }
-    if (mode === 'validate') {
+    } else if (mode === 'validate') {
       copyValue = JF.beautify(parsed.value);
       output.replaceChildren();
       const card = document.createElement('div');
@@ -122,17 +264,16 @@
       card.append(title, detail);
       output.append(card);
       report(JF.t('valid'), false);
-      return;
-    }
-    if (mode === 'tree') {
+    } else if (mode === 'tree') {
       copyValue = JF.beautify(parsed.value);
       JF.renderTree(output, parsed.value);
       report(JF.t('treeReady'), false);
-      return;
+    } else {
+      copyValue = JF.beautify(parsed.value);
+      JF.renderColored(output, parsed.value, true, JF.t('outputHeading'));
+      report(JF.t('beautified'), false);
     }
-    copyValue = JF.beautify(parsed.value);
-    JF.renderColored(output, parsed.value, true, JF.t('outputHeading'));
-    report(JF.t('beautified'), false);
+    runSearch();
   }
 
   async function chooseMode(next, options) {
@@ -361,6 +502,57 @@
     if (mode !== 'tree') return;
     JF.collapseAll(output);
     report(JF.t('collapseAll'), false);
+  });
+
+  findButton.addEventListener('click', () => {
+    if (findWidget.hidden) openFind();
+    else closeFind();
+  });
+
+  findInput.addEventListener('input', () => {
+    clearTimeout(findTimer);
+    findTimer = setTimeout(runSearch, 100);
+  });
+
+  findInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      moveMatch(event.shiftKey ? -1 : 1);
+    } else if (event.key === 'Escape') {
+      event.preventDefault();
+      closeFind();
+    }
+  });
+
+  document.getElementById('find-next').addEventListener('click', () => {
+    moveMatch(1);
+  });
+
+  document.getElementById('find-prev').addEventListener('click', () => {
+    moveMatch(-1);
+  });
+
+  findCase.addEventListener('click', () => {
+    const on = findCase.getAttribute('aria-pressed') === 'true';
+    findCase.setAttribute('aria-pressed', on ? 'false' : 'true');
+    runSearch();
+  });
+
+  document.getElementById('find-close').addEventListener('click', () => {
+    closeFind();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'f') {
+      event.preventDefault();
+      openFind();
+      return;
+    }
+    if (findWidget.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeFind();
+    }
   });
 
   openTab.addEventListener('click', async () => {

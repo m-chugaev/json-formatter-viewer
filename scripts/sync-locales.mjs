@@ -11,6 +11,14 @@ const placeholders = {
   showMore: [['count', '$1']],
   manyItems: [['count', '$1']],
   charCount: [['count', '$1']],
+  findCount: [
+    ['cur', '$1'],
+    ['total', '$2'],
+  ],
+  findCountMore: [
+    ['cur', '$1'],
+    ['total', '$2'],
+  ],
 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');

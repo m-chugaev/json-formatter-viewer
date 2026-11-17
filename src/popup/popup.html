@@ -77,6 +77,12 @@
                     <path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                   </svg>
                 </button>
+                <button type="button" id="find-open" class="jfv-icon-btn" aria-label="Find" title="Find" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="5.4" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+                    <path d="M14.8 14.8 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  </svg>
+                </button>
                 <button type="button" id="expand" class="jfv-icon-btn" hidden aria-label="Expand all" title="Expand all">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -87,6 +93,14 @@
                     <path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
                   </svg>
                 </button>
+              </div>
+              <div id="find" class="jfv-find" hidden>
+                <input id="find-input" type="text" autocomplete="off" spellcheck="false" aria-label="Find">
+                <span id="find-count" aria-live="polite"></span>
+                <button type="button" id="find-prev" aria-label="Previous">↑</button>
+                <button type="button" id="find-next" aria-label="Next">↓</button>
+                <button type="button" id="find-case" aria-pressed="false" aria-label="Match case">Aa</button>
+                <button type="button" id="find-close" aria-label="Close">×</button>
               </div>
               <div id="output" role="tabpanel" tabindex="-1"></div>
             </div>

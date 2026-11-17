@@ -46,6 +46,14 @@ const en = {
   dropError: 'Not a text file',
   fileError: 'Could not read file',
   modeLabel: 'Mode',
+  find: 'Find',
+  findPrev: 'Previous',
+  findNext: 'Next',
+  findClose: 'Close',
+  matchCase: 'Match case',
+  findCount: '$CUR$ of $TOTAL$',
+  findCountMore: '$CUR$ of $TOTAL$+',
+  findNone: 'No results',
 };
 
 function variant(base, overrides) {
@@ -493,6 +501,14 @@ export const packs = {
     dropError: 'Не текстовый файл',
     fileError: 'Файл не прочитан',
     modeLabel: 'Режим',
+    find: 'Найти',
+    findPrev: 'Предыдущее',
+    findNext: 'Следующее',
+    findClose: 'Закрыть',
+    matchCase: 'Регистр',
+    findCount: '$CUR$ из $TOTAL$',
+    findCountMore: '$CUR$ из $TOTAL$+',
+    findNone: 'Нет совпадений',
   },
   uk: {
     name: 'Форматер JSON і перегляд',

@@ -289,12 +289,77 @@ textarea::placeholder {
 
 .jfv-result-tools {
   position: absolute;
-  z-index: 1;
+  z-index: 2;
   inset-block-start: 0.35rem;
   inset-inline-end: 0.35rem;
   display: flex;
   flex-direction: column;
   gap: 0.28rem;
+}
+
+.jfv-find {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 0.35rem;
+  inset-inline-end: 2.55rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem;
+  max-inline-size: calc(100% - 3.1rem);
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--panel);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+}
+
+.jfv-find[hidden] {
+  display: none;
+}
+
+.jfv-find input {
+  flex: 1 1 6.5rem;
+  inline-size: 7.5rem;
+  min-inline-size: 0;
+  min-block-size: 1.65rem;
+  margin: 0;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 0.82rem/1.2 ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+}
+
+#find-count {
+  color: var(--muted);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.jfv-find button {
+  min-block-size: 1.65rem;
+  padding: 0 0.4rem;
+  font-size: 0.78rem;
+}
+
+.jfv-find button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.jfv-hit {
+  background: light-dark(#ffe08a, #6a5420);
+  color: inherit;
+  border-radius: 0.12em;
+}
+
+.jfv-hit-current {
+  background: light-dark(#ffb020, #e39b12);
+  color: inherit;
+  outline: 1px solid light-dark(#b45309, #ffe7ad);
 }
 
 .jfv-drop.is-dragover textarea {

@@ -157,6 +157,46 @@
   "modeLabel": {
     "message": "Режим"
   },
+  "find": {
+    "message": "Найти"
+  },
+  "findPrev": {
+    "message": "Предыдущее"
+  },
+  "findNext": {
+    "message": "Следующее"
+  },
+  "findClose": {
+    "message": "Закрыть"
+  },
+  "matchCase": {
+    "message": "Регистр"
+  },
+  "findCount": {
+    "message": "$CUR$ из $TOTAL$",
+    "placeholders": {
+      "cur": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "findCountMore": {
+    "message": "$CUR$ из $TOTAL$+",
+    "placeholders": {
+      "cur": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "findNone": {
+    "message": "Нет совпадений"
+  },
   "appTitle": {
     "message": "Форматер JSON и просмотр"
   }

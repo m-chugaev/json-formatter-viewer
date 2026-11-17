@@ -157,6 +157,46 @@
   "modeLabel": {
     "message": "Mode"
   },
+  "find": {
+    "message": "Find"
+  },
+  "findPrev": {
+    "message": "Previous"
+  },
+  "findNext": {
+    "message": "Next"
+  },
+  "findClose": {
+    "message": "Close"
+  },
+  "matchCase": {
+    "message": "Match case"
+  },
+  "findCount": {
+    "message": "$CUR$ of $TOTAL$",
+    "placeholders": {
+      "cur": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "findCountMore": {
+    "message": "$CUR$ of $TOTAL$+",
+    "placeholders": {
+      "cur": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "findNone": {
+    "message": "No results"
+  },
   "appTitle": {
     "message": "JSON-formatter en viewer"
   }
