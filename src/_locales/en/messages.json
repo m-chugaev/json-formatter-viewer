@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, Tree, Minify"
+  },
+  "appTitle": {
     "message": "JSON Formatter & Viewer"
   },
   "description": {
-    "message": "JSON Formatter to beautify, validate, and minify JSON, with a tree viewer for raw JSON pages."
+    "message": "JSON formatter & beautifier with a JSON viewer tree for raw API pages. Validate, minify, search. Runs offline, no tracking."
   },
   "lede": {
     "message": "Paste JSON or drop a file"
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "JSON Formatter & Viewer"
   }
 }

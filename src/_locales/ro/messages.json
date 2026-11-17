@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, arbore, minify"
+  },
+  "appTitle": {
     "message": "Formator JSON și vizualizator"
   },
   "description": {
-    "message": "Formator JSON pentru înfrumusețare, validare și minificare, cu vizualizare în arbore."
+    "message": "Formator și beautifier JSON cu arbore pentru pagini API. Validare, minificare, căutare. Offline, fără urmărire."
   },
   "lede": {
     "message": "Lipiți JSON ca să îl înfrumusețați, validați, minificați sau să îl deschideți ca arbore."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Formator JSON și vizualizator"
   }
 }

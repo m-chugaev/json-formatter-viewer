@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, strom, minify"
+  },
+  "appTitle": {
     "message": "Formátovač JSON a prehliadač"
   },
   "description": {
-    "message": "Formátovač JSON na skrášlenie, kontrolu a minifikáciu JSON a stromové zobrazenie."
+    "message": "Formátovač a beautifier JSON so stromom pre surové API. Kontrola, minifikácia, hľadanie. Offline, bez sledovania."
   },
   "lede": {
     "message": "Vložte JSON, ak ho chcete skrášliť, skontrolovať, minifikovať alebo otvoriť ako strom."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Formátovač JSON a prehliadač"
   }
 }

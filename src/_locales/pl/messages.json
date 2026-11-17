@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, drzewo, minify"
+  },
+  "appTitle": {
     "message": "Formater JSON i przeglądarka"
   },
   "description": {
-    "message": "Formater JSON do upiększania, sprawdzania i minifikacji oraz widoku drzewa."
+    "message": "Formatter i beautifier JSON z drzewem dla stron API. Walidacja, minifikacja i szukanie. Offline, bez śledzenia."
   },
   "lede": {
     "message": "Wklej JSON, aby go upiększyć, sprawdzić, zwinąć albo otworzyć jako drzewo."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Formater JSON i przeglądarka"
   }
 }

@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, puu, minify"
+  },
+  "appTitle": {
     "message": "JSON-muotoilija ja katselin"
   },
   "description": {
-    "message": "JSON-muotoilija kaunistamiseen, tarkistukseen ja tiivistykseen sekä puunäkymään."
+    "message": "JSON-muotoilija ja kaunistaja puunäkymällä API-sivuille. Tarkista, tiivistä ja hae. Offline, ei seurantaa."
   },
   "lede": {
     "message": "Liitä JSON kaunistaaksesi, tarkistaaksesi, tiivistääksesi tai avataksesi sen puuna."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "JSON-muotoilija ja katselin"
   }
 }

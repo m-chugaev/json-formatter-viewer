@@ -1,0 +1,16 @@
+JSON Formatter & Viewer is a JSON formatter, JSON beautifier, and JSON viewer for people who read API payloads, config files, and fixtures.
+
+Pretty print messy JSON in one click. Validate JSON and see the exact line and column when the syntax is wrong. Minify JSON to a single line. Open a JSON tree viewer for nested objects and arrays. Search keys and values in the result. A raw JSON page from an API becomes a highlighted tree automatically.
+
+Features:
+- JSON formatter and JSON beautifier with two-space pretty print
+- JSON minifier for a one-line payload
+- JSON validator that names the line and column
+- JSON tree viewer with expand and collapse
+- JSON viewer for raw API pages
+- Find in the result, including text inside a collapsed branch
+- Syntax colors for keys, strings, numbers, booleans, and null
+- Light theme and dark theme
+- Copy the result as plain text
+
+Privacy: the extension runs offline. JSON you paste or open stays on your device. There is no tracking, no account, and no remote code. The only saved setting is the theme word light or dark.

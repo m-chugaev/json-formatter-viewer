@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – מעצב, עץ, minify"
+  },
+  "appTitle": {
     "message": "מעצב JSON ומציג"
   },
   "description": {
-    "message": "מעצב JSON לייפוי, לאימות ולדחיסת JSON, עם תצוגת עץ לדפים גולמיים."
+    "message": "מעצב JSON ו-beautifier עם עץ לדפי API גולמיים. אימות, דחיסה וחיפוש. לא מקוון, בלי מעקב."
   },
   "lede": {
     "message": "הדביקו JSON כדי לייפות, לאמת, לדחוס או לפתוח כעץ."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "מעצב JSON ומציג"
   }
 }

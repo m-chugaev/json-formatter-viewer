@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, Baum, Minifier"
+  },
+  "appTitle": {
     "message": "JSON-Formatierer & Betrachter"
   },
   "description": {
-    "message": "JSON-Formatierer zum Verschönern, Prüfen und Minifizieren, mit Baumansicht für JSON-Seiten."
+    "message": "JSON-Formatter und Beautifier mit Baumansicht für API-Rohseiten. Prüfen, minifizieren, suchen. Offline, ohne Tracking."
   },
   "lede": {
     "message": "JSON einfügen, um es zu verschönern, zu prüfen, zu minifizieren oder als Baum zu öffnen."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "JSON-Formatierer & Betrachter"
   }
 }

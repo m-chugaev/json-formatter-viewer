@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – 정리, 검증, 트리"
+  },
+  "appTitle": {
     "message": "JSON 포매터 및 뷰어"
   },
   "description": {
-    "message": "JSON 포매터. JSON을 정리하고 검사하고 압축하며, 원문 페이지를 트리로 봅니다."
+    "message": "JSON 포매터와 뷰어. JSON을 정리, 검사, 압축하고 원문 API 페이지를 트리로 봅니다. 검색 지원. 오프라인, 추적 없음."
   },
   "lede": {
     "message": "JSON을 붙여 넣어 정리, 검사, 압축하거나 트리로 엽니다."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "JSON 포매터 및 뷰어"
   }
 }

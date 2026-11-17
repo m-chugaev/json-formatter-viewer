@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, árvore, minify"
+  },
+  "appTitle": {
     "message": "Formatador JSON e visualizador"
   },
   "description": {
-    "message": "Formatador JSON para embelezar, validar e minificar JSON, com visualizador em árvore."
+    "message": "Formatador e embelezador JSON com árvore para páginas de API. Validar, minificar e pesquisar. Offline, sem rastreio."
   },
   "lede": {
     "message": "Cole JSON para embelezar, validar, minificar ou abrir como árvore."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Formatador JSON e visualizador"
   }
 }

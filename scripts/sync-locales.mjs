@@ -26,7 +26,7 @@ const english = packs.en;
 
 export async function writeLocales(targetRoot = path.join(root, 'src')) {
   for (const [code, pack] of Object.entries(packs)) {
-    const merged = { ...english, ...pack, appTitle: pack.name };
+    const merged = { ...english, ...pack, appTitle: pack.appTitle || pack.name };
     const messages = {};
     for (const [key, message] of Object.entries(merged)) {
       const entry = { message };

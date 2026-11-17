@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, pohon, minify"
+  },
+  "appTitle": {
     "message": "Pemformat JSON dan penampil"
   },
   "description": {
-    "message": "Pemformat JSON untuk memperindah, memvalidasi, dan meringkas JSON, dengan tampilan pohon."
+    "message": "Pemformat dan pemercantik JSON dengan pohon untuk halaman API mentah. Validasi, ringkas, cari. Offline, tanpa pelacakan."
   },
   "lede": {
     "message": "Tempel JSON untuk memperindah, memvalidasi, meringkas, atau membuka sebagai pohon."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Pemformat JSON dan penampil"
   }
 }

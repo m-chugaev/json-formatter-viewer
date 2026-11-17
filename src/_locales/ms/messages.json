@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, pokok, minify"
+  },
+  "appTitle": {
     "message": "Pemformat JSON dan pemapar"
   },
   "description": {
-    "message": "Pemformat JSON untuk mencantikkan, mengesahkan dan meringkaskan JSON, dengan paparan pokok."
+    "message": "Pemformat dan pengcantik JSON dengan pokok untuk halaman API mentah. Sahkan, ringkas, cari. Luar talian, tanpa jejak."
   },
   "lede": {
     "message": "Tampal JSON untuk mencantikkan, mengesahkan, meringkaskan atau membuka sebagai pokok."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Pemformat JSON dan pemapar"
   }
 }

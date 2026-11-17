@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – làm đẹp, cây, minify"
+  },
+  "appTitle": {
     "message": "Trình định dạng JSON và trình xem"
   },
   "description": {
-    "message": "Trình định dạng JSON để làm đẹp, kiểm tra và rút gọn JSON, kèm cây xem trang thô."
+    "message": "Định dạng và làm đẹp JSON, cây cho trang API thô. Kiểm tra, rút gọn, tìm kiếm. Ngoại tuyến, không theo dõi."
   },
   "lede": {
     "message": "Dán JSON để làm đẹp, kiểm tra, rút gọn hoặc mở dạng cây."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Trình định dạng JSON và trình xem"
   }
 }

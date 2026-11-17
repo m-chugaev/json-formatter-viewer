@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – منسّق، شجرة، minify"
+  },
+  "appTitle": {
     "message": "منسّق JSON وعارض"
   },
   "description": {
-    "message": "منسّق JSON لتجميل JSON والتحقق منه وضغطه، مع عارض شجري للصفحات الخام."
+    "message": "منسّق JSON ومحسّن مع شجرة لصفحات API الخام. تحقق، ضغط وبحث. يعمل دون اتصال وبدون تتبع."
   },
   "lede": {
     "message": "الصق JSON لتجميله أو التحقق منه أو ضغطه أو فتحه كشجرة."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "منسّق JSON وعارض"
   }
 }

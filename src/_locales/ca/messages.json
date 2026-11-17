@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, arbre, minify"
+  },
+  "appTitle": {
     "message": "Formatador JSON i visor"
   },
   "description": {
-    "message": "Formatador JSON per embellir, validar i minificar JSON, amb una vista en arbre."
+    "message": "Formatador i embellidor JSON amb arbre per a pàgines API. Valida, minifica i cerca. Sense connexió ni seguiment."
   },
   "lede": {
     "message": "Enganxeu JSON per embellir-lo, validar-lo, minificar-lo o obrir-lo com a arbre."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "Formatador JSON i visor"
   }
 }

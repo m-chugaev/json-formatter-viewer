@@ -1,9 +1,12 @@
 {
   "name": {
+    "message": "JSON Formatter & Viewer – Beautifier, ट्री, minify"
+  },
+  "appTitle": {
     "message": "JSON फ़ॉर्मेटर और व्यूअर"
   },
   "description": {
-    "message": "JSON फ़ॉर्मेटर JSON को सुंदर बनाने, जाँचने और छोटा करने के लिए, पेड़ दृश्य सहित."
+    "message": "JSON फ़ॉर्मेटर और ब्यूटीफ़ायर, रॉ API पेज के लिए ट्री। जाँचें, छोटा करें, खोजें। ऑफ़लाइन, बिना ट्रैकिंग।"
   },
   "lede": {
     "message": "JSON चिपकाएँ: सुंदर बनाएँ, जाँचें, छोटा करें या पेड़ के रूप में खोलें."
@@ -196,8 +199,5 @@
   },
   "findNone": {
     "message": "No results"
-  },
-  "appTitle": {
-    "message": "JSON फ़ॉर्मेटर और व्यूअर"
   }
 }
