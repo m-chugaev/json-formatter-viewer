@@ -78,6 +78,7 @@ Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL int
 
 | Version | Date | Changes | Status |
 | --- | --- | --- | --- |
+| 1.0.7 | 2026-11-17 | First install opens the welcome page. Removing the extension opens the uninstall page. | Draft |
 | 1.0.4 | 2026-11-17 | Find in the result: highlights, next and previous, including matches inside a collapsed tree. | Draft |
 | 1.0.3 | 2026-11-17 | Brace icon recentered on its ink bounds at 16, 32, 48, and 128. | Draft |
 | 1.0.2 | 2026-11-17 | Full-tab controls sit in the header. Opening the full tab keeps the current JSON and mode. Transparent brace icon. Result pane resizes. Tree mode can expand and collapse. | Draft |

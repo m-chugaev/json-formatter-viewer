@@ -1,13 +1,13 @@
 {
   "name": "json-formatter-viewer",
   "private": true,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
     "assets": "python3 scripts/generate_assets.py",
     "check": "node scripts/check-listing.mjs",
-    "test": "node --test tests/logic.test.mjs",
+    "test": "node --test tests/*.test.mjs",
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
