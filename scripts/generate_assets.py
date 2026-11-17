@@ -15,50 +15,54 @@ INK = (232, 238, 245, 255)
 MUTED = (176, 196, 186, 255)
 
 
-def draw_icon_16() -> Image.Image:
-    rows = [
-        "................",
-        "................",
-        "..mmm....mmm....",
-        ".m.........m....",
-        "m...........m...",
-        ".mm.......mm....",
-        "m...........m...",
-        ".m.........m....",
-        "..mmm....mmm....",
-        "................",
-        "................",
-        "................",
-        "................",
-        "................",
-        "................",
-        "................",
-    ]
-    image = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
-    pixels = image.load()
-    for y, row in enumerate(rows):
-        for x, cell in enumerate(row):
-            if cell == "n":
-                pixels[x, y] = NAVY
-            elif cell == "m":
-                pixels[x, y] = MINT
-    return image
+def brace_glyph(font_px: int, stroke: int, text: str) -> Image.Image:
+    span = font_px * 6
+    image = Image.new("RGBA", (span, span), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(image)
+    font = ImageFont.truetype(MONO, font_px)
+    draw.text(
+        (span / 2, span / 2),
+        text,
+        font=font,
+        fill=MINT,
+        anchor="mm",
+        stroke_width=stroke,
+        stroke_fill=NAVY,
+    )
+    return image.crop(image.getbbox())
+
+
+def brace_pair(font_px: int, stroke: int, gap: int) -> Image.Image:
+    left = brace_glyph(font_px, stroke, "{")
+    right = brace_glyph(font_px, stroke, "}")
+    height = max(left.height, right.height)
+    width = left.width + gap + right.width
+    image = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    image.paste(left, (0, (height - left.height) // 2), left)
+    image.paste(right, (left.width + gap, (height - right.height) // 2), right)
+    return image.crop(image.getbbox())
 
 
 def draw_icon(size: int) -> Image.Image:
-    if size <= 16:
-        return draw_icon_16()
+    target = round(size * 96 / 128)
+    limit = size - 2
+    stroke = 0 if size < 24 else max(1, round(size / 42))
+    chosen = None
+    for font_px in range(4, size * 3):
+        for gap in range(1, max(5, size // 16)):
+            art = brace_pair(font_px, stroke, gap)
+            if art.width > limit or art.height > limit:
+                continue
+            score = (
+                abs(art.width - target) + abs(art.height - target),
+                abs(art.width - art.height),
+                -(art.width * art.height),
+            )
+            if chosen is None or score < chosen[0]:
+                chosen = (score, art)
+    art = chosen[1]
     image = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(image)
-    pad = max(1, round(size * 16 / 128))
-    art = size - (pad * 2)
-    font = ImageFont.truetype(MONO, max(8, round(art * 0.86)))
-    center = size / 2
-    gap = art * 0.24
-    baseline = center + size * 0.03
-    stroke = max(2, round(size / 22))
-    draw.text((center - gap, baseline), "{", font=font, fill=MINT, anchor="mm", stroke_width=stroke, stroke_fill=NAVY)
-    draw.text((center + gap, baseline), "}", font=font, fill=MINT, anchor="mm", stroke_width=stroke, stroke_fill=NAVY)
+    image.paste(art, ((size - art.width) // 2, (size - art.height) // 2), art)
     return image
 
 
