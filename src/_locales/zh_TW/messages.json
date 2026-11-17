@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON格式化與檢視器"
+  },
+  "description": {
+    "message": "JSON格式化工具：美化、驗證並壓縮 JSON，以樹狀檢視原始 JSON 頁面。"
+  },
+  "lede": {
+    "message": "貼上 JSON，以便美化、驗證、壓縮，或以樹狀打開。"
+  },
+  "inputLabel": {
+    "message": "JSON 輸入"
+  },
+  "inputHint": {
+    "message": "貼上一個 JSON 值。註解和尾隨逗號不是有效的 JSON。"
+  },
+  "outputHeading": {
+    "message": "結果"
+  },
+  "beautify": {
+    "message": "美化"
+  },
+  "minify": {
+    "message": "壓縮"
+  },
+  "validate": {
+    "message": "驗證"
+  },
+  "tree": {
+    "message": "樹狀"
+  },
+  "raw": {
+    "message": "原始"
+  },
+  "copy": {
+    "message": "複製"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "clear": {
+    "message": "清除"
+  },
+  "expandAll": {
+    "message": "全部展開"
+  },
+  "collapseAll": {
+    "message": "全部摺疊"
+  },
+  "switchToDark": {
+    "message": "切換到深色"
+  },
+  "switchToLight": {
+    "message": "切換到淺色"
+  },
+  "openTab": {
+    "message": "打開完整分頁"
+  },
+  "empty": {
+    "message": "貼上 JSON 開始。"
+  },
+  "valid": {
+    "message": "JSON 有效。"
+  },
+  "invalid": {
+    "message": "無效的 JSON，第 $LINE$ 列，第 $COL$ 欄。",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "再顯示 $COUNT$ 項",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 項"
+  },
+  "manyItems": {
+    "message": "$COUNT$ 項",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "物件"
+  },
+  "rootArray": {
+    "message": "陣列"
+  },
+  "beautified": {
+    "message": "已用兩個空格縮排美化。"
+  },
+  "minified": {
+    "message": "已壓縮成一行。"
+  },
+  "treeReady": {
+    "message": "樹已就緒。"
+  },
+  "cleared": {
+    "message": "已清除。"
+  },
+  "copyFailed": {
+    "message": "複製失敗。請選取結果後手動複製。"
+  },
+  "rawHeading": {
+    "message": "原始 JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ 個字元",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "跳到 JSON 輸入"
+  },
+  "skipToTree": {
+    "message": "跳到樹"
+  },
+  "pageLabel": {
+    "message": "原始 JSON 頁面"
+  },
+  "renderTree": {
+    "message": "繪製樹"
+  },
+  "largeFile": {
+    "message": "文件較大。繪製樹之前仍顯示原始文字。"
+  },
+  "newTab": {
+    "message": "在新分頁打開"
+  },
+  "appTitle": {
+    "message": "JSON格式化與檢視器"
+  }
+}

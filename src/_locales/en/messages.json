@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON Formatter & Viewer"
+  },
+  "description": {
+    "message": "JSON Formatter to beautify, validate, and minify JSON, with a tree viewer for raw JSON pages."
+  },
+  "lede": {
+    "message": "Paste JSON to beautify, validate, minify, or open it as a tree."
+  },
+  "inputLabel": {
+    "message": "JSON input"
+  },
+  "inputHint": {
+    "message": "Paste one JSON value. Comments and trailing commas are not valid JSON."
+  },
+  "outputHeading": {
+    "message": "Result"
+  },
+  "beautify": {
+    "message": "Beautify"
+  },
+  "minify": {
+    "message": "Minify"
+  },
+  "validate": {
+    "message": "Validate"
+  },
+  "tree": {
+    "message": "Tree view"
+  },
+  "raw": {
+    "message": "Raw"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "expandAll": {
+    "message": "Expand all"
+  },
+  "collapseAll": {
+    "message": "Collapse all"
+  },
+  "switchToDark": {
+    "message": "Switch to dark theme"
+  },
+  "switchToLight": {
+    "message": "Switch to light theme"
+  },
+  "openTab": {
+    "message": "Open full tab"
+  },
+  "empty": {
+    "message": "Paste JSON to begin."
+  },
+  "valid": {
+    "message": "Valid JSON."
+  },
+  "invalid": {
+    "message": "Invalid JSON at line $LINE$, column $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Show $COUNT$ more",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 item"
+  },
+  "manyItems": {
+    "message": "$COUNT$ items",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Object"
+  },
+  "rootArray": {
+    "message": "Array"
+  },
+  "beautified": {
+    "message": "Beautified with two-space indentation."
+  },
+  "minified": {
+    "message": "Minified to one line."
+  },
+  "treeReady": {
+    "message": "Tree ready."
+  },
+  "cleared": {
+    "message": "Cleared."
+  },
+  "copyFailed": {
+    "message": "Copy failed. Select the result and copy it manually."
+  },
+  "rawHeading": {
+    "message": "Raw JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ characters",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Skip to JSON input"
+  },
+  "skipToTree": {
+    "message": "Skip to tree"
+  },
+  "pageLabel": {
+    "message": "Raw JSON page"
+  },
+  "renderTree": {
+    "message": "Render tree"
+  },
+  "largeFile": {
+    "message": "This document is large. Raw text stays visible until you render the tree."
+  },
+  "newTab": {
+    "message": "opens in a new tab"
+  },
+  "appTitle": {
+    "message": "JSON Formatter & Viewer"
+  }
+}

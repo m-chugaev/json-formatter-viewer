@@ -1,0 +1,41 @@
+JSON formatirator i preglednik uljepšava JSON koji zalijepite i otvara sirovu JSON stranicu kao stablo koje se može sklopiti. Uljepšaj umeće uvlaku od dva razmaka, Sažmi vraća jedan redak, a Provjeri imenuje redak i stupac kad je sintaksa pogrešna. Stablo je JSON preglednik. Okvir za lijepljenje je JSON formatirator. Radnja Uljepšaj je JSON uljepšavač. Sve tri stoje u ovom jednom proširenju.
+
+Ljudi koji čitaju odgovore API-ja, izvezene postavke i datoteke s ispitnim podacima troše vrijeme na usklađivanje zagrada. Ovo proširenje to čitanje obavlja u kartici koju već imate otvorenu. Tekst koji zalijepite i JSON koji otvorite ostaju na uređaju. Ne šalje se, ne zapisuje u dnevnik i ne vezuje se uz račun.
+
+Sirova JSON stranica prepoznaje se iz samog dokumenta. Uobičajen je slučaj adresa koja vraća medijski tip JSON, a web-preglednik je zatim prikazuje kao običan tekst. Proširenje raščlanjuje taj tekst i zamjenjuje ga istaknutim stablom. Obično web-mjesto ostaje točno onakvo kakvim ga je mjesto napisalo, uključujući stranicu koja JSON samo spominje ili pokazuje uzorak unutar članka. Ako odgovor tvrdi da je JSON i ne može se raščlaniti, izvorni tekst ostaje dostupan, a pogreška javlja redak i stupac.
+
+✦ Nizovi znakova, brojevi, true, false i null ostaju čitljivi kao riječi. Boja je drugi znak, ne jedini.
+
+Objekti i nizovi pokazuju koliko podstavki sadrže. Svaka grana ima kontrolu za otvaranje, pa se velik objekt može sklopiti. Proširi sve otvara svaku granu koja je već izgrađena. Skupi sve ostavlja gornju vitičastu zagradu. Adresa http ili https unutar niza znakova postaje poveznica i otvara se u novoj kartici. Sirovo pokazuje točan tekst koji je poslužitelj poslao, uključujući izvorni razmak. Kopiraj stavlja na međuspremnik uljepšan ispis s uvlakom od dva razmaka. Dok ne odaberete drukčije, tema prati postavku sustava, a prikvačeni svijetli ili tamni izbor čuva se samo na ovom uređaju.
+
+Upotrijebite ikonu na alatnoj traci kad je JSON već u zahtjevu, poruci ili uređivaču.
+
+1. Kliknite ikonu JSON formatirator i preglednik.
+2. Zalijepite jednu JSON vrijednost u okvir.
+3. Odaberite Uljepšaj, Sažmi, Provjeri ili Prikaz stabla.
+4. Pročitajte redak stanja ispod gumba.
+5. Kopirajte rezultat ili očistite okvir i zalijepite drugi sadržaj.
+6. Otvorite cijelu karticu kad je skočni prozor preuzak da biste usporedili unos i rezultat.
+
+Uljepšaj prepisuje vrijednost s novim retkom za svaki ključ i dva razmaka za svaku razinu. Redoslijed ključeva slijedi redoslijed u tekstu. Sažmi uklanja beznačajan razmak kako bi sadržaj stao u upitni niz ili u jedno polje. Provjeri ne prepisuje ništa. Raščlanjuje i pri neuspjehu pokazuje poruku raščlanjivača zajedno s retkom i stupcem, plus kratak isječak s označenim tim retkom. Prikaz stabla rabi isti sklopivi raspored kao sirova JSON stranica, unutar okna rezultata.
+
+- Uljepšan ispis s uvlakom od dva razmaka
+- Sažimanje u jedan redak za polja i upitne nizove
+- Provjera koja imenuje redak i stupac
+- Sklopivi objekti i nizovi s brojem podstavki
+- Vidljiva riječ za nizove znakova, brojeve, logičke vrijednosti i null
+- Poveznice http i https na koje se može kliknuti
+- Sirovi tekst uz raščlanjeno stablo
+- Kopija uljepšanog JSON-a
+- Svijetla i tamna tema, u početku prema sustavu
+- Raspored cijele kartice kad treba više mjesta
+
+Formatirator prihvaća jednu JSON vrijednost, isto pravilo koje rabi tijelo odgovora. Završni zarez, jednostruki navodnik ili komentar nije valjan. Redak stanja to kaže umjesto da pogađa što ste mislili. Prazan unos javlja se kao prazan, a ne kao pad. Grane ispod treće razine počinju sklopljene. Vrlo dugi nizovi i objekti pokazuju prvu skupinu unosa i kontrolu za ostatak, tako da velik sadržaj ne zamrzne karticu.
+
+Proširenje ne dodaje vlastiti mrežni zahtjev. Nema modula za analitiku, nema udaljene skripte i nema računa. Jedina vrijednost zapisana na disk je tema koju prikvačite, spremljena lokalno kao riječ svijetlo ili tamno. Ako nikad ne prikvačite temu, ništa se ne zapisuje. Uklanjanje proširenja uklanja tu spremljenu riječ zajedno s ostalim lokalnim podacima.
+
+Pristup stranicama postoji za jedan posao: uočiti karticu čiji je dokument sirovi JSON i nacrtati stablo. Na svakoj drugoj stranici skripta se odmah vraća. Ne čita članak, obrazac ni adresu koju ste upisali i ne mijenja stranicu. Pohrana drži samo temu. Proširenje ne traži povijest, kolačiće, knjižne oznake ni lozinke.
+
+Nekoliko navika čini izvješće lakšim za povjerenje. Ako provjera pokazuje na stupac, pogledajte znak neposredno prije njega. Nedostajući zarez obično je ondje. Sklopite dugi niz prije nego što pregledate jedan objekt. Najprije uljepšajte, a sažmite tek kad oblik izgleda ispravno. Otvorite cijelu karticu za sadržaj koji ćete čitati dulje od minute. Upotrijebite Kopiraj kad drugi alat želi uvučeni oblik, a Sirovo kad vam treba točan tekst poslužitelja.
+
+JSON formatirator i preglednik je alat jedne namjene. Formatira JSON koji zalijepite i pregledava JSON dokumente koje otvorite. Na alatnoj traci nema drugog proizvoda, nema radnog prostora za prijavu i nema koda učitanog s mreže nakon instalacije. Ono što vidite cijelo je proširenje: okvir za lijepljenje koji uljepšava, provjerava i sažima, i stablo za sirove JSON stranice.

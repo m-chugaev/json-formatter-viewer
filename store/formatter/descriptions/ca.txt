@@ -1,0 +1,41 @@
+Formatador JSON i visor embelleix el JSON que enganxes i obre una pàgina JSON en brut com un arbre plegable. Embelleix insereix un sagnat de dos espais, Minifica retorna una sola línia, i Valida indica la línia i la columna quan la sintaxi és incorrecta. L'arbre és el visor JSON. La caixa d'enganxar és el formatador JSON. L'acció Embelleix és l'embellidor JSON. Les tres funcions són en aquesta extensió.
+
+Qui llegeix respostes d'API, paràmetres exportats i fitxers de prova passa temps a aparellar claus. Aquesta extensió fa la lectura a la pestanya que ja tens oberta. El text que enganxes i el JSON que obres es queden al dispositiu. No es puja, no es registra i no es lliga a un compte.
+
+Una pàgina JSON en brut es reconeix pel document. El cas habitual és una adreça que retorna un tipus de mitjà JSON i el navegador la mostra com a text pla. L'extensió analitza aquest text i el substitueix per un arbre ressaltat. Un lloc web normal es queda tal com el lloc l'ha escrit, fins i tot si només esmenta JSON o mostra un exemple dins d'un article. Si una resposta diu que és JSON i no s'analitza, el text original continua disponible i l'error indica la línia i la columna.
+
+✦ Les cadenes, els nombres, true, false i null continuen llegibles com a paraules. El color és una segona pista, no l'única.
+
+Els objectes i les matrius mostren quants fills contenen. Cada branca té un control, així un objecte gran es pot tancar. Expandeix-ho tot obre cada branca que ja s'ha construït. Plega-ho tot deixa la clau superior. Una adreça http o https en una cadena esdevé un enllaç i s'obre en una pestanya nova. Cru mostra el text exacte del servidor, amb l'espaiat original. Copia deixa al porta-retalls un text amb sagnat de dos espais. Fins que no triïs una altra cosa, el tema segueix la configuració del sistema, i una elecció clara o fosca fixada només es desa en aquest dispositiu.
+
+Fes servir la icona de la barra quan el JSON ja és en un tiquet, un missatge o un editor.
+
+1. Fes clic a la icona Formatador JSON i visor.
+2. Enganxa un valor JSON a la caixa.
+3. Tria Embelleix, Minifica, Valida o Vista d'arbre.
+4. Llegeix la línia d'estat sota els botons.
+5. Copia el resultat, o buida la caixa i enganxa una altra càrrega.
+6. Obre la pestanya completa si la finestra emergent és massa estreta per comparar l'entrada i el resultat.
+
+Embelleix reescriu el valor amb un salt de línia per cada clau i dos espais per cada nivell. L'ordre de les claus segueix l'ordre del text. Minifica treu l'espai inútil perquè la càrrega càpiga en una cadena de consulta o en un camp. Valida no reescriu res. Analitza i, si falla, mostra el missatge de l'analitzador amb la línia i la columna, i un fragment curt amb aquesta línia marcada. La vista d'arbre fa servir la mateixa disposició plegable que una pàgina JSON en brut, al plafó de resultat.
+
+- Impressió amb sagnat de dos espais
+- Minificació d'una línia per a camps i consultes
+- Validació que indica la línia i la columna
+- Objectes i matrius plegables amb el nombre de fills
+- Paraula visible per a cadenes, nombres, valors booleans i null
+- Adreces http i https amb clic
+- Text cru al costat de l'arbre analitzat
+- Còpia del JSON embellit
+- Tema clar i fosc, al principi segons el sistema
+- Pestanya completa quan necessites més espai
+
+El formatador accepta un sol valor JSON, la mateixa regla que el cos d'una resposta. Una coma final, una cometa simple o un comentari no és vàlid. La línia d'estat ho diu sense endevinar què volies dir. Una entrada buida s'informa com a buida, no com a una fallada. Les branques per sota del tercer nivell comencen plegades. Les matrius i els objectes molt llargs mostren el primer grup i un control per a la resta, perquè una càrrega gran no congeli la pestanya.
+
+L'extensió no afegeix una petició de xarxa pròpia. No hi ha mòdul d'analítica, ni script remot, ni compte. L'únic valor al disc és el tema que fixes, desat localment com a la paraula clar o fosc. Si no fixes mai un tema, no s'escriu res. Treure l'extensió treu aquesta paraula amb la resta de dades locals.
+
+L'accés als llocs té una sola feina: notar una pestanya el document de la qual és JSON en brut i dibuixar l'arbre. En una altra pàgina l'script torna de seguida. No llegeix l'article, ni el formulari, ni l'adreça escrita, i no canvia la pàgina. L'emmagatzematge només guarda el tema. L'extensió no demana historial, galetes, adreces d'interès ni contrasenyes.
+
+Uns hàbits fan un informe més fiable. Si la validació assenyala una columna, mira el caràcter just anterior. Una coma que falta sol ser allà. Plega una matriu llarga abans de mirar un objecte. Embelleix primer i minifica només quan la forma és correcta. Obre la pestanya completa si llegiràs la càrrega més d'un minut. Fes servir Copia si una altra eina vol la forma amb sagnat, i Cru si necessites el text exacte del servidor.
+
+Formatador JSON i visor és una eina d'un sol propòsit. Formata el JSON que enganxes i mostra els documents JSON que obres. No hi ha un segon producte a la barra, ni un espai de treball on iniciar sessió, ni codi carregat de la xarxa després de la instal·lació. El que veus és tota l'extensió: una caixa per enganxar que embelleix, valida i minifica, i un arbre per a pàgines JSON en brut.

@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Trình định dạng JSON và trình xem"
+  },
+  "description": {
+    "message": "Trình định dạng JSON để làm đẹp, kiểm tra và rút gọn JSON, kèm cây xem trang thô."
+  },
+  "lede": {
+    "message": "Dán JSON để làm đẹp, kiểm tra, rút gọn hoặc mở dạng cây."
+  },
+  "inputLabel": {
+    "message": "Đầu vào JSON"
+  },
+  "inputHint": {
+    "message": "Dán một giá trị JSON. Chú thích và dấu phẩy cuối không phải JSON hợp lệ."
+  },
+  "outputHeading": {
+    "message": "Kết quả"
+  },
+  "beautify": {
+    "message": "Làm đẹp"
+  },
+  "minify": {
+    "message": "Rút gọn"
+  },
+  "validate": {
+    "message": "Kiểm tra"
+  },
+  "tree": {
+    "message": "Cây"
+  },
+  "raw": {
+    "message": "Thô"
+  },
+  "copy": {
+    "message": "Sao chép"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "clear": {
+    "message": "Xóa"
+  },
+  "expandAll": {
+    "message": "Mở tất cả"
+  },
+  "collapseAll": {
+    "message": "Thu tất cả"
+  },
+  "switchToDark": {
+    "message": "Chuyển sang nền tối"
+  },
+  "switchToLight": {
+    "message": "Chuyển sang nền sáng"
+  },
+  "openTab": {
+    "message": "Mở tab đầy đủ"
+  },
+  "empty": {
+    "message": "Dán JSON để bắt đầu."
+  },
+  "valid": {
+    "message": "JSON hợp lệ."
+  },
+  "invalid": {
+    "message": "JSON không hợp lệ tại dòng $LINE$, cột $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Hiện thêm $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 mục"
+  },
+  "manyItems": {
+    "message": "$COUNT$ mục",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Đối tượng"
+  },
+  "rootArray": {
+    "message": "Mảng"
+  },
+  "beautified": {
+    "message": "Đã làm đẹp với thụt lề hai dấu cách."
+  },
+  "minified": {
+    "message": "Đã rút gọn thành một dòng."
+  },
+  "treeReady": {
+    "message": "Cây đã sẵn sàng."
+  },
+  "cleared": {
+    "message": "Đã xóa."
+  },
+  "copyFailed": {
+    "message": "Sao chép thất bại. Chọn kết quả và sao chép thủ công."
+  },
+  "rawHeading": {
+    "message": "JSON thô"
+  },
+  "charCount": {
+    "message": "$COUNT$ ký tự",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Tới ô JSON"
+  },
+  "skipToTree": {
+    "message": "Tới cây"
+  },
+  "pageLabel": {
+    "message": "Trang JSON thô"
+  },
+  "renderTree": {
+    "message": "Vẽ cây"
+  },
+  "largeFile": {
+    "message": "Tài liệu lớn. Văn bản thô vẫn hiện cho đến khi bạn vẽ cây."
+  },
+  "newTab": {
+    "message": "mở trong tab mới"
+  },
+  "appTitle": {
+    "message": "Trình định dạng JSON và trình xem"
+  }
+}

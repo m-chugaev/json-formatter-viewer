@@ -1,0 +1,79 @@
+# Chrome Web Store Listing — JSON Formatter & Viewer
+
+> Last Updated: 2026-11-16
+
+## Store Listing
+
+**Extension Name**
+
+JSON Formatter & Viewer
+
+**Short Description**
+
+JSON Formatter to beautify, validate, and minify JSON, with a tree viewer for raw JSON pages.
+
+**Detailed Description**
+
+See `store/formatter/descriptions/en.txt`. Other languages are the matching files in that folder. Localized names and short descriptions are the `name` and `description` messages in `src/_locales`.
+
+**Category**
+
+Developer Tools
+
+**Single Purpose**
+
+Format, validate, minify, and display JSON, including raw JSON pages opened in a tab.
+
+**Primary Language**
+
+English
+
+## Graphics & Assets
+
+| Asset | Dimensions | Status | Filename |
+| --- | --- | --- | --- |
+| Store Icon | 128×128 PNG | Ready | store/formatter/icons/icon-128.png |
+| Screenshot 1 | 1280×800 | Ready | store/formatter/screenshots/01-raw-json-page.png |
+| Screenshot 2 | 1280×800 | Ready | store/formatter/screenshots/02-paste-tree.png |
+| Screenshot 3 | 1280×800 | Ready | store/formatter/screenshots/03-validate-error.png |
+| Screenshot 4 | 1280×800 | Ready | store/formatter/screenshots/04-dark-theme.png |
+| Small Promo Tile | 440×280 | Ready | store/formatter/promo-440x280.png |
+
+Screenshot 1 is a raw JSON document rendered as a tree. Screenshot 2 is the paste tool with the same tree. Screenshot 3 is a validation error with the bad line marked. Screenshot 4 is the tree in the dark theme.
+
+## Permissions Justification
+
+| Permission | Type | Justification |
+| --- | --- | --- |
+| storage | permissions | Stores the light or dark theme choice in chrome.storage.local. The value is only the word light or dark. It is not synced and is not sent anywhere. Pasted JSON is not stored. |
+| http://*/\* and https://*/\* | content script match | Detects a tab whose document is raw JSON and replaces that document with a tree. On an ordinary page the script returns immediately and does not read, change, store, or transmit the page. |
+
+The manifest does not declare a separate `host_permissions` array. There is no `tabs` permission.
+
+## Privacy & Data Use
+
+**Does the extension collect user data?** No
+
+The extension processes pasted text and raw JSON documents in memory to format and display them. That content is not saved and not transmitted. The only disk value is the optional theme word, kept with chrome.storage.local on the device.
+
+### Data Use Certification
+
+- Data is NOT sold to third parties
+- Data is NOT used for purposes unrelated to the extension's core functionality
+- Data is NOT used for creditworthiness or lending purposes
+
+## Privacy Policy
+
+Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL into the dashboard. The page states that no personal data is collected. Contact is the email shown on the store listing. Do not invent an address.
+
+## Distribution
+
+**Visibility**: Public
+**Regions**: All regions
+**Pricing**: Free
+
+## Version History
+
+| Version | Date | Changes | Status |
+| --- | --- | --- | --- |
+| 1.0.0 | 2026-11-16 | First listing. Tree view for raw JSON pages, paste tool to beautify, minify, and validate. | Draft |

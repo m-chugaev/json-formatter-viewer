@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formater JSON i przeglądarka"
+  },
+  "description": {
+    "message": "Formater JSON do upiększania, sprawdzania i minifikacji oraz widoku drzewa."
+  },
+  "lede": {
+    "message": "Wklej JSON, aby go upiększyć, sprawdzić, zwinąć albo otworzyć jako drzewo."
+  },
+  "inputLabel": {
+    "message": "Wejście JSON"
+  },
+  "inputHint": {
+    "message": "Wklej jedną wartość JSON. Komentarze i końcowe przecinki nie są poprawnym JSON."
+  },
+  "outputHeading": {
+    "message": "Wynik"
+  },
+  "beautify": {
+    "message": "Upiększ"
+  },
+  "minify": {
+    "message": "Zwiń"
+  },
+  "validate": {
+    "message": "Sprawdź"
+  },
+  "tree": {
+    "message": "Widok drzewa"
+  },
+  "raw": {
+    "message": "Surowy"
+  },
+  "copy": {
+    "message": "Kopiuj"
+  },
+  "copied": {
+    "message": "Skopiowano"
+  },
+  "clear": {
+    "message": "Wyczyść"
+  },
+  "expandAll": {
+    "message": "Rozwiń wszystko"
+  },
+  "collapseAll": {
+    "message": "Zwiń wszystko"
+  },
+  "switchToDark": {
+    "message": "Przełącz na ciemny motyw"
+  },
+  "switchToLight": {
+    "message": "Przełącz na jasny motyw"
+  },
+  "openTab": {
+    "message": "Otwórz pełną kartę"
+  },
+  "empty": {
+    "message": "Wklej JSON, aby zacząć."
+  },
+  "valid": {
+    "message": "Poprawny JSON."
+  },
+  "invalid": {
+    "message": "Niepoprawny JSON w wierszu $LINE$, kolumna $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Pokaż jeszcze $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 element"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elementów",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Obiekt"
+  },
+  "rootArray": {
+    "message": "Tablica"
+  },
+  "beautified": {
+    "message": "Upiększono z wcięciem dwóch spacji."
+  },
+  "minified": {
+    "message": "Zwinięto do jednej linii."
+  },
+  "treeReady": {
+    "message": "Drzewo gotowe."
+  },
+  "cleared": {
+    "message": "Wyczyszczono."
+  },
+  "copyFailed": {
+    "message": "Kopiowanie nie powiodło się. Zaznacz wynik i skopiuj go ręcznie."
+  },
+  "rawHeading": {
+    "message": "Surowy JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ znaków",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Przejdź do wejścia JSON"
+  },
+  "skipToTree": {
+    "message": "Przejdź do drzewa"
+  },
+  "pageLabel": {
+    "message": "Surowa strona JSON"
+  },
+  "renderTree": {
+    "message": "Narysuj drzewo"
+  },
+  "largeFile": {
+    "message": "Ten dokument jest duży. Surowy tekst zostaje, dopóki nie narysujesz drzewa."
+  },
+  "newTab": {
+    "message": "otwiera się w nowej karcie"
+  },
+  "appTitle": {
+    "message": "Formater JSON i przeglądarka"
+  }
+}

@@ -1,0 +1,41 @@
+JSON Biçimlendirici ve Görüntüleyici, yapıştırdığınız JSON’u okunur kılar ve ham bir JSON sayfasını katlanabilir bir ağaç olarak açar. Güzelleştir iki boşluk girintisi koyar, Küçült değeri tek satıra indirir, Doğrula ise sözdizimi yanlışsa satırı ve sütunu söyler. Ağaç, JSON görüntüleyicisidir. Yapıştırma kutusu JSON biçimlendiricisidir. Güzelleştir eylemi JSON güzelleştiricisidir. Üçü de bu tek eklentidedir.
+
+API yanıtlarını, dışa aktarılmış ayarları ve deneme dosyalarını okuyan kişi parantezleri eşleştirmekle vakit geçirir. Bu eklenti o okumayı zaten açık olan sekmede yapar. Yapıştırdığınız metin ve açtığınız JSON aygıtta kalır. Yüklenmez, günlüğe yazılmaz ve bir hesaba bağlanmaz.
+
+Ham bir JSON sayfası belgenin kendisinden tanınır. Sık görülen durum, JSON ortam türü döndüren ve tarayıcının düz metin olarak gösterdiği bir adrestir. Eklenti bu metni ayrıştırır ve vurgulu bir ağaçla değiştirir. Olağan bir site, JSON’dan yalnızca söz eden veya yazı içinde bir örnek gösteren sayfa dahil, sitenin yazdığı gibi kalır. Bir yanıt JSON olduğunu söyleyip ayrışmıyorsa özgün metin durur ve hata satırı ile sütunu bildirir.
+
+✦ Dizeler, sayılar, true, false ve null sözcük olarak okunur. Renk ikinci bir ipucudur, tek ipucu değildir.
+
+Nesneler ve diziler kaç çocuk taşıdıklarını gösterir. Her dalın bir açma denetimi vardır, bu yüzden büyük bir nesne kapanabilir. Tümünü aç, kurulmuş her dalı açar. Tümünü kapat üst ayraçtan başka bir şey bırakmaz. Bir dizenin içindeki http veya https adresi bağlantı olur ve yeni sekmede açılır. Ham, sunucunun gönderdiği tam metni, özgün boşluklarıyla gösterir. Kopyala, iki boşluk girintili biçimi panoya koyar. Siz başka bir şey seçene kadar tema sistem ayarını izler ve sabitlenen açık veya koyu seçim yalnızca bu aygıtta durur.
+
+JSON zaten bir kayıtta, iletide veya düzenleyicideyse araç çubuğu simgesini kullanın.
+
+1. JSON Biçimlendirici ve Görüntüleyici simgesine tıklayın.
+2. Kutuya bir JSON değeri yapıştırın.
+3. Güzelleştir, Küçült, Doğrula veya Ağaç görünümünü seçin.
+4. Düğmelerin altındaki durum satırını okuyun.
+5. Sonucu kopyalayın ya da kutuyu temizleyip başka bir yük yapıştırın.
+6. Açılır pencere giriş ile sonucu karşılaştırmak için darsa tam sekmeyi açın.
+
+Güzelleştir, her anahtar için bir satır sonu ve her düzey için iki boşlukla değeri yeniden yazar. Anahtar sırası metindeki sırayı izler. Küçült, anlamsız boşluğu kaldırır ki yük bir sorguya veya tek alana sığsın. Doğrula hiçbir şeyi yeniden yazmaz. Metni ayrıştırır ve başarısız olursa ayrıştırıcının iletisini satır ve sütunla birlikte, o satırın işaretli olduğu kısa bir alıntıyla gösterir. Ağaç görünümü, sonuç bölmesinde, ham bir JSON sayfasıyla aynı katlanır düzeni kullanır.
+
+- İki boşluk girintili düzgün yazdırma
+- Alanlar ve sorgular için tek satırlık küçültme
+- Satırı ve sütunu söyleyen doğrulama
+- Çocuk sayısı görünen, katlanır nesneler ve diziler
+- Dizeler, sayılar, mantıksal değerler ve null için görünen bir sözcük
+- Tıklanabilir http ve https adresleri
+- Ayrıştırılmış ağacın yanında ham metin
+- Güzelleştirilmiş JSON’un kopyası
+- Başlangıçta sistemi izleyen açık ve koyu tema
+- Daha çok yer gerektiğinde tam sekme
+
+Biçimlendirici tek bir JSON değeri kabul eder; bu, bir yanıt gövdesiyle aynı kuraldır. Sondaki virgül, tek tırnak veya açıklama geçersizdir. Durum satırı, ne demek istediğinizi tahmin etmek yerine bunu söyler. Boş giriş boş olarak bildirilir, çökme olarak değil. Üçüncü düzeyin altındaki dallar kapalı başlar. Çok uzun diziler ve nesneler ilk grubu ve gerisi için bir denetim gösterir, böylece büyük bir yük sekmeyi dondurmaz.
+
+Eklenti kendiliğinden bir ağ isteği yapmaz. Çözümleme modülü, uzaktan betik ve hesap yoktur. Diske yazılan tek değer, sabitlediğiniz temadır; yerelde açık veya koyu sözcüğü olarak durur. Hiç tema sabitlemezseniz hiçbir şey yazılmaz. Eklentiyi kaldırmak bu sözcüğü, kalan yerel verisiyle birlikte siler.
+
+Sitelere erişim tek bir iş içindir: belgesi ham JSON olan bir sekmeyi fark etmek ve ağacı çizmek. Başka her sayfada betik hemen döner. Yazıyı, formu veya yazdığınız adresi okumaz ve sayfayı değiştirmez. Depolama yalnızca temayı tutar. Eklenti geçmiş, çerez, yer imi veya parola istemez.
+
+Birkaç alışkanlık raporu daha güvenilir kılar. Doğrulama bir sütunu gösteriyorsa hemen önceki karaktere bakın. Eksik virgül genellikle oradadır. Uzun bir diziyi, tek bir nesneye bakmadan önce kapatın. Önce güzelleştirin, biçim doğru olduktan sonra küçültün. Bir dakikadan uzun okuyacağınız yük için tam sekmeyi açın. Başka bir araç girintili biçim istiyorsa Kopyala’yı, sunucunun tam metni gerekiyorsa Ham’ı kullanın.
+
+JSON Biçimlendirici ve Görüntüleyici tek amaçlı bir araçtır. Yapıştırdığınız JSON’u biçimlendirir ve açtığınız JSON belgelerini gösterir. Araç çubuğunda ikinci bir ürün yoktur, oturum açılacak bir çalışma alanı yoktur ve kurulumdan sonra ağdan kod yüklenmez. Gördüğünüz şey eklentinin tamamıdır: güzelleştiren, doğrulayan ve küçülten bir yapıştırma kutusu ile ham JSON sayfaları için bir ağaç.

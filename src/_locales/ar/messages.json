@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "منسّق JSON وعارض"
+  },
+  "description": {
+    "message": "منسّق JSON لتجميل JSON والتحقق منه وضغطه، مع عارض شجري للصفحات الخام."
+  },
+  "lede": {
+    "message": "الصق JSON لتجميله أو التحقق منه أو ضغطه أو فتحه كشجرة."
+  },
+  "inputLabel": {
+    "message": "إدخال JSON"
+  },
+  "inputHint": {
+    "message": "الصق قيمة JSON واحدة. التعليقات والفواصل الزائدة ليست JSON صالحا."
+  },
+  "outputHeading": {
+    "message": "النتيجة"
+  },
+  "beautify": {
+    "message": "تجميل"
+  },
+  "minify": {
+    "message": "ضغط"
+  },
+  "validate": {
+    "message": "تحقق"
+  },
+  "tree": {
+    "message": "شجرة"
+  },
+  "raw": {
+    "message": "خام"
+  },
+  "copy": {
+    "message": "نسخ"
+  },
+  "copied": {
+    "message": "تم النسخ"
+  },
+  "clear": {
+    "message": "مسح"
+  },
+  "expandAll": {
+    "message": "توسيع الكل"
+  },
+  "collapseAll": {
+    "message": "طي الكل"
+  },
+  "switchToDark": {
+    "message": "التبديل إلى السمة الداكنة"
+  },
+  "switchToLight": {
+    "message": "التبديل إلى السمة الفاتحة"
+  },
+  "openTab": {
+    "message": "فتح التبويب كاملا"
+  },
+  "empty": {
+    "message": "الصق JSON للبدء."
+  },
+  "valid": {
+    "message": "JSON صالح."
+  },
+  "invalid": {
+    "message": "JSON غير صالح عند السطر $LINE$، العمود $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "إظهار $COUNT$ إضافية",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "عنصر واحد"
+  },
+  "manyItems": {
+    "message": "$COUNT$ عناصر",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "كائن"
+  },
+  "rootArray": {
+    "message": "مصفوفة"
+  },
+  "beautified": {
+    "message": "تم التجميل بمسافة بادئة من مسافتين."
+  },
+  "minified": {
+    "message": "تم الضغط في سطر واحد."
+  },
+  "treeReady": {
+    "message": "الشجرة جاهزة."
+  },
+  "cleared": {
+    "message": "تم المسح."
+  },
+  "copyFailed": {
+    "message": "فشل النسخ. حدّد النتيجة وانسخها يدويا."
+  },
+  "rawHeading": {
+    "message": "JSON خام"
+  },
+  "charCount": {
+    "message": "$COUNT$ حرفا",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "الانتقال إلى إدخال JSON"
+  },
+  "skipToTree": {
+    "message": "الانتقال إلى الشجرة"
+  },
+  "pageLabel": {
+    "message": "صفحة JSON خام"
+  },
+  "renderTree": {
+    "message": "رسم الشجرة"
+  },
+  "largeFile": {
+    "message": "هذا المستند كبير. يبقى النص الخام ظاهرا حتى ترسم الشجرة."
+  },
+  "newTab": {
+    "message": "يفتح في تبويب جديد"
+  },
+  "appTitle": {
+    "message": "منسّق JSON وعارض"
+  }
+}

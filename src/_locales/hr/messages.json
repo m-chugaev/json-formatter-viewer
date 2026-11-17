@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON formatirator i preglednik"
+  },
+  "description": {
+    "message": "JSON formatirator za uljepšavanje, provjeru i minifikaciju JSON-a, uz prikaz stabla."
+  },
+  "lede": {
+    "message": "Zalijepite JSON da ga uljepšate, provjerite, minificirate ili otvorite kao stablo."
+  },
+  "inputLabel": {
+    "message": "JSON unos"
+  },
+  "inputHint": {
+    "message": "Zalijepite jednu JSON vrijednost. Komentari i završni zarezi nisu valjani JSON."
+  },
+  "outputHeading": {
+    "message": "Rezultat"
+  },
+  "beautify": {
+    "message": "Uljepšaj"
+  },
+  "minify": {
+    "message": "Minificiraj"
+  },
+  "validate": {
+    "message": "Provjeri"
+  },
+  "tree": {
+    "message": "Stablo"
+  },
+  "raw": {
+    "message": "Sirovo"
+  },
+  "copy": {
+    "message": "Kopiraj"
+  },
+  "copied": {
+    "message": "Kopirano"
+  },
+  "clear": {
+    "message": "Očisti"
+  },
+  "expandAll": {
+    "message": "Proširi sve"
+  },
+  "collapseAll": {
+    "message": "Skupi sve"
+  },
+  "switchToDark": {
+    "message": "Prijeđi na tamnu temu"
+  },
+  "switchToLight": {
+    "message": "Prijeđi na svijetlu temu"
+  },
+  "openTab": {
+    "message": "Otvori cijelu karticu"
+  },
+  "empty": {
+    "message": "Zalijepite JSON da biste počeli."
+  },
+  "valid": {
+    "message": "Valjani JSON."
+  },
+  "invalid": {
+    "message": "Nevaljani JSON u retku $LINE$, stupac $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Prikaži još $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 stavka"
+  },
+  "manyItems": {
+    "message": "$COUNT$ stavki",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekt"
+  },
+  "rootArray": {
+    "message": "Polje"
+  },
+  "beautified": {
+    "message": "Uljepšano s uvlakom od dva razmaka."
+  },
+  "minified": {
+    "message": "Minificirano u jedan redak."
+  },
+  "treeReady": {
+    "message": "Stablo je spremno."
+  },
+  "cleared": {
+    "message": "Očišćeno."
+  },
+  "copyFailed": {
+    "message": "Kopiranje nije uspjelo. Odaberite rezultat i kopirajte ga ručno."
+  },
+  "rawHeading": {
+    "message": "Sirovi JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ znakova",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Na JSON unos"
+  },
+  "skipToTree": {
+    "message": "Na stablo"
+  },
+  "pageLabel": {
+    "message": "Sirova JSON stranica"
+  },
+  "renderTree": {
+    "message": "Nacrtaj stablo"
+  },
+  "largeFile": {
+    "message": "Dokument je velik. Sirovi tekst ostaje dok ne nacrtate stablo."
+  },
+  "newTab": {
+    "message": "otvara se u novoj kartici"
+  },
+  "appTitle": {
+    "message": "JSON formatirator i preglednik"
+  }
+}

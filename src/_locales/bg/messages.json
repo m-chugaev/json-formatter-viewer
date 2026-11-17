@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON форматер и визуализатор"
+  },
+  "description": {
+    "message": "JSON форматер за оформяне, проверка и свиване на JSON, с дървовиден изглед."
+  },
+  "lede": {
+    "message": "Поставете JSON, за да го оформите, проверите, свиете или отворите като дърво."
+  },
+  "inputLabel": {
+    "message": "Вход JSON"
+  },
+  "inputHint": {
+    "message": "Поставете една JSON стойност. Коментарите и крайните запетаи не са валиден JSON."
+  },
+  "outputHeading": {
+    "message": "Резултат"
+  },
+  "beautify": {
+    "message": "Оформи"
+  },
+  "minify": {
+    "message": "Свий"
+  },
+  "validate": {
+    "message": "Провери"
+  },
+  "tree": {
+    "message": "Дърво"
+  },
+  "raw": {
+    "message": "Суров"
+  },
+  "copy": {
+    "message": "Копирай"
+  },
+  "copied": {
+    "message": "Копирано"
+  },
+  "clear": {
+    "message": "Изчисти"
+  },
+  "expandAll": {
+    "message": "Разгъни всички"
+  },
+  "collapseAll": {
+    "message": "Сгъни всички"
+  },
+  "switchToDark": {
+    "message": "Към тъмна тема"
+  },
+  "switchToLight": {
+    "message": "Към светла тема"
+  },
+  "openTab": {
+    "message": "Отвори цял раздел"
+  },
+  "empty": {
+    "message": "Поставете JSON, за да започнете."
+  },
+  "valid": {
+    "message": "Валиден JSON."
+  },
+  "invalid": {
+    "message": "Невалиден JSON на ред $LINE$, колона $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Покажи още $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 елемент"
+  },
+  "manyItems": {
+    "message": "$COUNT$ елемента",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Обект"
+  },
+  "rootArray": {
+    "message": "Масив"
+  },
+  "beautified": {
+    "message": "Оформено с отстъп от два интервала."
+  },
+  "minified": {
+    "message": "Свито на един ред."
+  },
+  "treeReady": {
+    "message": "Дървото е готово."
+  },
+  "cleared": {
+    "message": "Изчистено."
+  },
+  "copyFailed": {
+    "message": "Копирането не успя. Изберете резултата и го копирайте ръчно."
+  },
+  "rawHeading": {
+    "message": "Суров JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ знака",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Към входа JSON"
+  },
+  "skipToTree": {
+    "message": "Към дървото"
+  },
+  "pageLabel": {
+    "message": "Сурова JSON страница"
+  },
+  "renderTree": {
+    "message": "Начертай дървото"
+  },
+  "largeFile": {
+    "message": "Документът е голям. Суровият текст остава, докато не начертаете дървото."
+  },
+  "newTab": {
+    "message": "се отваря в нов раздел"
+  },
+  "appTitle": {
+    "message": "JSON форматер и визуализатор"
+  }
+}

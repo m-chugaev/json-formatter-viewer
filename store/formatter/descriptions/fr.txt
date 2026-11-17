@@ -1,0 +1,41 @@
+Formateur JSON et visionneuse met en forme le JSON que vous collez et ouvre une page JSON brute sous la forme d’un arbre repliable. Embellir ajoute un retrait de deux espaces, Minifier ramène la valeur sur une seule ligne, et Valider indique la ligne et la colonne quand la syntaxe est fausse. L’arbre est la visionneuse JSON. La zone de collage est le formateur JSON. L’action Embellir est l’embellisseur JSON. Les trois tiennent dans cette seule extension.
+
+Les personnes qui lisent des réponses d’API, des réglages exportés ou des jeux d’essai passent du temps à apparier les crochets. Cette extension fait cette lecture dans l’onglet déjà ouvert. Le texte collé et le JSON ouvert restent sur l’appareil. Rien n’est envoyé, journalisé ni lié à un compte.
+
+Une page JSON brute est reconnue à partir du document lui-même. Le cas courant est une adresse qui renvoie un type de média JSON, que le navigateur affiche ensuite comme du texte simple. L’extension analyse ce texte et le remplace par un arbre coloré. Un site ordinaire reste tel que le site l’a écrit, y compris une page qui ne fait que parler de JSON ou qui montre un exemple dans un article. Si une réponse prétend être du JSON et ne s’analyse pas, le texte d’origine reste disponible et l’erreur indique la ligne et la colonne.
+
+✦ Les chaînes, les nombres, true, false et null restent lisibles comme des mots. La couleur est un second indice, pas le seul.
+
+Les objets et les tableaux indiquent combien d’enfants ils contiennent. Chaque branche a un contrôle d’ouverture, pour qu’un gros objet puisse se replier. Tout développer ouvre chaque branche déjà construite. Tout réduire ne laisse que l’accolade du haut. Une adresse http ou https dans une chaîne devient un lien et s’ouvre dans un nouvel onglet. Brut montre le texte exact envoyé par le serveur, y compris ses espaces d’origine. Copier place dans le presse-papiers une version indentée de deux espaces. Tant que vous ne choisissez pas autrement, le thème suit le réglage du système, et un choix clair ou sombre épinglé n’est gardé que sur cet appareil.
+
+Utilisez l’icône de la barre d’outils quand le JSON est déjà dans un ticket, un message ou un éditeur.
+
+1. Cliquez sur l’icône Formateur JSON et visionneuse.
+2. Collez une valeur JSON dans la zone.
+3. Choisissez Embellir, Minifier, Valider ou Vue en arbre.
+4. Lisez la ligne d’état sous les boutons.
+5. Copiez le résultat, ou videz la zone et collez une autre charge.
+6. Ouvrez l’onglet complet quand la fenêtre contextuelle est trop étroite pour comparer l’entrée et le résultat.
+
+Embellir réécrit la valeur avec un saut de ligne par clé et deux espaces par niveau. L’ordre des clés suit l’ordre du texte. Minifier retire les espaces non significatifs pour qu’une charge tienne dans une requête ou un seul champ. Valider ne réécrit rien. Il analyse le texte et, en cas d’échec, montre le message de l’analyseur avec la ligne et la colonne, plus un court extrait où cette ligne est marquée. La vue en arbre reprend la même disposition repliable qu’une page JSON brute, dans le volet de résultat.
+
+- Mise en forme avec un retrait de deux espaces
+- Minification sur une ligne pour les champs et les requêtes
+- Validation qui nomme la ligne et la colonne
+- Objets et tableaux repliables avec le nombre d’enfants
+- Un mot visible pour les chaînes, les nombres, les booléens et null
+- Adresses http et https cliquables
+- Texte brut à côté de l’arbre analysé
+- Copie du JSON embelli
+- Thème clair et sombre, d’abord selon le système
+- Un onglet complet quand il vous faut plus de place
+
+Le formateur accepte une seule valeur JSON, la même règle qu’un corps de réponse. Une virgule finale, une apostrophe simple ou un commentaire est invalide. La ligne d’état le dit au lieu de deviner ce que vous vouliez. Une entrée vide est signalée comme vide, pas comme un plantage. Les branches sous le troisième niveau commencent repliées. Les tableaux et objets très longs montrent le premier groupe d’entrées et un contrôle pour le reste, afin qu’une grosse charge ne fige pas l’onglet.
+
+L’extension n’ajoute aucune requête réseau de son côté. Il n’y a pas de module de mesure, pas de script distant et pas de compte. La seule valeur écrite sur le disque est le thème que vous épinglez, gardé localement sous le mot clair ou sombre. Si vous n’épinglez jamais de thème, rien n’est écrit. Retirer l’extension retire ce mot avec le reste de ses données locales.
+
+L’accès aux sites ne sert qu’à une chose : remarquer un onglet dont le document est du JSON brut et dessiner l’arbre. Sur toute autre page, le script revient tout de suite. Il ne lit ni l’article, ni le formulaire, ni l’adresse que vous avez saisie, et il ne change pas la page. Le stockage ne garde que le thème. L’extension ne demande pas l’historique, les cookies, les favoris ni les mots de passe.
+
+Quelques habitudes rendent un rapport plus sûr. Si la validation pointe une colonne, regardez le caractère juste avant. Une virgule manquante se trouve souvent là. Repliez un long tableau avant d’examiner un seul objet. Embellissez d’abord et ne minifiez qu’une fois la forme correcte. Ouvrez l’onglet complet pour une charge que vous lirez plus d’une minute. Utilisez Copier quand un autre outil veut la forme indentée, et Brut quand il vous faut le texte exact du serveur.
+
+Formateur JSON et visionneuse est un outil à but unique. Il met en forme le JSON que vous collez, et il affiche les documents JSON que vous ouvrez. Il n’y a pas de second produit dans la barre d’outils, pas d’espace de travail où se connecter, et aucun code chargé depuis le réseau après l’installation. Ce que vous voyez est toute l’extension : une zone de collage qui embellit, valide et minifie, et un arbre pour les pages JSON brutes.

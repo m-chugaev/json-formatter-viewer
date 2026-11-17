@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-formázó és megjelenítő"
+  },
+  "description": {
+    "message": "JSON-formázó a JSON szépítéséhez, ellenőrzéséhez és tömörítéséhez, fanézettel."
+  },
+  "lede": {
+    "message": "Illesszen be JSON-t a szépítéshez, ellenőrzéshez, tömörítéshez vagy fanézethez."
+  },
+  "inputLabel": {
+    "message": "JSON-bemenet"
+  },
+  "inputHint": {
+    "message": "Illesszen be egy JSON-értéket. A megjegyzés és a záró vessző nem érvényes JSON."
+  },
+  "outputHeading": {
+    "message": "Eredmény"
+  },
+  "beautify": {
+    "message": "Szépít"
+  },
+  "minify": {
+    "message": "Tömörít"
+  },
+  "validate": {
+    "message": "Ellenőriz"
+  },
+  "tree": {
+    "message": "Fa"
+  },
+  "raw": {
+    "message": "Nyers"
+  },
+  "copy": {
+    "message": "Másol"
+  },
+  "copied": {
+    "message": "Másolva"
+  },
+  "clear": {
+    "message": "Töröl"
+  },
+  "expandAll": {
+    "message": "Összes kinyitása"
+  },
+  "collapseAll": {
+    "message": "Összes összecsukása"
+  },
+  "switchToDark": {
+    "message": "Váltás sötét témára"
+  },
+  "switchToLight": {
+    "message": "Váltás világos témára"
+  },
+  "openTab": {
+    "message": "Teljes lap megnyitása"
+  },
+  "empty": {
+    "message": "Illesszen be JSON-t a kezdéshez."
+  },
+  "valid": {
+    "message": "Érvényes JSON."
+  },
+  "invalid": {
+    "message": "Érvénytelen JSON a(z) $LINE$. sorban, $COL$. oszlopban.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Mutasson még $COUNT$ elemet",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 elem"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elem",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objektum"
+  },
+  "rootArray": {
+    "message": "Tömb"
+  },
+  "beautified": {
+    "message": "Két szóközös behúzással szépítve."
+  },
+  "minified": {
+    "message": "Egy sorba tömörítve."
+  },
+  "treeReady": {
+    "message": "A fa kész."
+  },
+  "cleared": {
+    "message": "Törölve."
+  },
+  "copyFailed": {
+    "message": "A másolás nem sikerült. Jelölje ki az eredményt, és másolja kézzel."
+  },
+  "rawHeading": {
+    "message": "Nyers JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ karakter",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Ugrás a JSON-bemenetre"
+  },
+  "skipToTree": {
+    "message": "Ugrás a fára"
+  },
+  "pageLabel": {
+    "message": "Nyers JSON-oldal"
+  },
+  "renderTree": {
+    "message": "Fa rajzolása"
+  },
+  "largeFile": {
+    "message": "A dokumentum nagy. A nyers szöveg látható, amíg nem rajzolja meg a fát."
+  },
+  "newTab": {
+    "message": "új lapon nyílik meg"
+  },
+  "appTitle": {
+    "message": "JSON-formázó és megjelenítő"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-formater og fremviser"
+  },
+  "description": {
+    "message": "JSON-formater der forskønner, validerer og minificerer JSON, med trævisning."
+  },
+  "lede": {
+    "message": "Indsæt JSON for at forskønne, validere, minificere eller åbne det som et træ."
+  },
+  "inputLabel": {
+    "message": "JSON-input"
+  },
+  "inputHint": {
+    "message": "Indsæt én JSON-værdi. Kommentarer og afsluttende kommaer er ikke gyldig JSON."
+  },
+  "outputHeading": {
+    "message": "Resultat"
+  },
+  "beautify": {
+    "message": "Forskøn"
+  },
+  "minify": {
+    "message": "Minificer"
+  },
+  "validate": {
+    "message": "Validér"
+  },
+  "tree": {
+    "message": "Trævisning"
+  },
+  "raw": {
+    "message": "Rå"
+  },
+  "copy": {
+    "message": "Kopiér"
+  },
+  "copied": {
+    "message": "Kopieret"
+  },
+  "clear": {
+    "message": "Ryd"
+  },
+  "expandAll": {
+    "message": "Fold alle ud"
+  },
+  "collapseAll": {
+    "message": "Fold alle sammen"
+  },
+  "switchToDark": {
+    "message": "Skift til mørkt tema"
+  },
+  "switchToLight": {
+    "message": "Skift til lyst tema"
+  },
+  "openTab": {
+    "message": "Åbn fuld fane"
+  },
+  "empty": {
+    "message": "Indsæt JSON for at begynde."
+  },
+  "valid": {
+    "message": "Gyldig JSON."
+  },
+  "invalid": {
+    "message": "Ugyldig JSON på linje $LINE$, kolonne $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Vis $COUNT$ mere",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 element"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elementer",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekt"
+  },
+  "rootArray": {
+    "message": "Liste"
+  },
+  "beautified": {
+    "message": "Forskønnet med indrykning på to mellemrum."
+  },
+  "minified": {
+    "message": "Minificeret til én linje."
+  },
+  "treeReady": {
+    "message": "Træet er klar."
+  },
+  "cleared": {
+    "message": "Ryddet."
+  },
+  "copyFailed": {
+    "message": "Kopiering mislykkedes. Markér resultatet og kopiér det selv."
+  },
+  "rawHeading": {
+    "message": "Rå JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ tegn",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Gå til JSON-input"
+  },
+  "skipToTree": {
+    "message": "Gå til træet"
+  },
+  "pageLabel": {
+    "message": "Rå JSON-side"
+  },
+  "renderTree": {
+    "message": "Tegn træet"
+  },
+  "largeFile": {
+    "message": "Dokumentet er stort. Råteksten bliver, indtil du tegner træet."
+  },
+  "newTab": {
+    "message": "åbner i en ny fane"
+  },
+  "appTitle": {
+    "message": "JSON-formater og fremviser"
+  }
+}

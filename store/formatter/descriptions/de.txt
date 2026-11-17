@@ -1,0 +1,41 @@
+JSON-Formatierer & Betrachter macht eingefügtes JSON lesbar und öffnet eine reine JSON-Seite als einklappbaren Baum. Verschönern setzt einen Einzug von zwei Leerzeichen, Minifizieren bringt den Wert auf eine Zeile, und Prüfen nennt Zeile und Spalte, wenn die Syntax falsch ist. Der Baum ist die JSON-Ansicht. Das Eingabefeld ist der JSON-Formatierer. Verschönern ist der JSON-Verschönerer. Alle drei Funktionen stecken in dieser einen Erweiterung.
+
+Wer API-Antworten, exportierte Einstellungen oder Testdaten liest, verbringt Zeit damit, Klammern zu zählen. Diese Erweiterung übernimmt das Lesen in dem Tab, den Sie schon offen haben. Text, den Sie einfügen, und JSON, das Sie öffnen, bleibt auf dem Gerät. Nichts wird hochgeladen, protokolliert oder an ein Konto gebunden.
+
+Eine reine JSON-Seite wird am Dokument selbst erkannt. Typisch ist eine Adresse, die einen JSON-Medientyp liefert und die der Browser als einfachen Text zeigt. Die Erweiterung liest diesen Text und ersetzt ihn durch einen hervorgehobenen Baum. Eine normale Website bleibt so, wie sie geschrieben wurde, auch wenn sie JSON nur erwähnt oder ein Beispiel im Artikel zeigt. Behauptet eine Antwort, JSON zu sein, und lässt sich nicht lesen, bleibt der Originaltext stehen und der Fehler nennt Zeile und Spalte.
+
+✦ Zeichenketten, Zahlen, true, false und null bleiben als Wörter lesbar. Farbe ist ein zweiter Hinweis, nicht der einzige.
+
+Objekte und Arrays zeigen, wie viele Kinder sie haben. Jeder Zweig hat eine Aufklappsteuerung, damit ein großes Objekt sich schließen lässt. Alle aufklappen öffnet jeden Zweig, der schon aufgebaut ist. Alle zuklappen lässt die oberste Klammer stehen. Eine http- oder https-Adresse in einer Zeichenkette wird zum Link und öffnet sich in einem neuen Tab. Roh zeigt den genauen Text, den der Server geschickt hat, einschließlich der ursprünglichen Abstände. Kopieren legt eine schön gesetzte Fassung mit zwei Leerzeichen in die Zwischenablage. Solange Sie nichts anderes wählen, folgt das Thema der Systemeinstellung. Eine festgelegte helle oder dunkle Wahl liegt nur auf diesem Gerät.
+
+Nutzen Sie das Symbol in der Werkzeugleiste, wenn das JSON schon in einem Ticket, einer Nachricht oder einem Editor steht.
+
+1. Klicken Sie auf das Symbol JSON-Formatierer & Betrachter.
+2. Fügen Sie einen JSON-Wert in das Feld ein.
+3. Wählen Sie Verschönern, Minifizieren, Prüfen oder Baumansicht.
+4. Lesen Sie die Statuszeile unter den Schaltflächen.
+5. Kopieren Sie das Ergebnis oder leeren Sie das Feld und fügen Sie eine andere Nutzlast ein.
+6. Öffnen Sie den vollen Tab, wenn das Popup zu schmal ist, um Eingabe und Ergebnis zu vergleichen.
+
+Verschönern schreibt den Wert mit einem Zeilenumbruch je Schlüssel und zwei Leerzeichen je Ebene neu. Die Schlüsselreihenfolge folgt dem Text. Minifizieren entfernt bedeutungslose Leerzeichen, damit die Nutzlast in eine Abfrage oder ein einzelnes Feld passt. Prüfen schreibt nichts um. Es liest den Text und zeigt bei einem Fehler die Meldung des Parsers zusammen mit Zeile und Spalte sowie einen kurzen Auszug, in dem diese Zeile markiert ist. Die Baumansicht nutzt dasselbe einklappbare Layout wie eine reine JSON-Seite, direkt im Ergebnisfeld.
+
+- Schöner Satz mit Einzug von zwei Leerzeichen
+- Minifizieren auf eine Zeile für Felder und Abfragen
+- Prüfung, die Zeile und Spalte nennt
+- Einklappbare Objekte und Arrays mit Anzahl der Kinder
+- Ein sichtbares Wort für Zeichenketten, Zahlen, Wahrheitswerte und null
+- Klickbare http- und https-Adressen
+- Rohtext neben dem gelesenen Baum
+- Kopie des verschönerten JSON
+- Helles und dunkles Thema, anfangs nach der Systemeinstellung
+- Ein voller Tab, wenn Sie mehr Platz brauchen
+
+Der Formatierer akzeptiert einen JSON-Wert, dieselbe Regel wie ein Antwortkörper. Ein nachgestelltes Komma, ein einfaches Anführungszeichen oder ein Kommentar ist ungültig. Die Statuszeile sagt das, statt zu raten, was Sie meinten. Leere Eingabe wird als leer gemeldet, nicht als Absturz. Zweige unter der dritten Ebene starten zugeklappt. Sehr lange Arrays und Objekte zeigen die erste Gruppe von Einträgen und eine Steuerung für den Rest, damit eine große Nutzlast den Tab nicht einfriert.
+
+Die Erweiterung stellt keine eigene Netzwerkanfrage. Es gibt kein Analysemodul, kein fernes Skript und kein Konto. Der einzige Wert auf der Festplatte ist das Thema, das Sie festlegen, lokal als das Wort hell oder dunkel. Wenn Sie nie ein Thema festlegen, wird nichts geschrieben. Wenn Sie die Erweiterung entfernen, verschwindet dieses Wort mit ihren übrigen lokalen Daten.
+
+Der Zugriff auf Seiten hat genau eine Aufgabe: einen Tab erkennen, dessen Dokument reines JSON ist, und den Baum zeichnen. Auf jeder anderen Seite kehrt das Skript sofort zurück. Es liest weder den Artikel noch das Formular noch die Adresse, die Sie eingegeben haben, und es ändert die Seite nicht. Der Speicher hält nur das Thema. Die Erweiterung verlangt keine Chronik, keine Cookies, keine Lesezeichen und keine Passwörter.
+
+Ein paar Gewohnheiten machen einen Bericht vertrauenswürdiger. Wenn die Prüfung auf eine Spalte zeigt, sehen Sie das Zeichen direkt davor an. Ein fehlendes Komma sitzt meist dort. Klappen Sie ein langes Array zu, bevor Sie ein einzelnes Objekt prüfen. Verschönern Sie zuerst und minifizieren Sie erst, wenn die Form stimmt. Öffnen Sie den vollen Tab für eine Nutzlast, die Sie länger als eine Minute lesen. Nutzen Sie Kopieren, wenn ein anderes Werkzeug die eingerückte Form will, und Roh, wenn Sie den genauen Servertext brauchen.
+
+JSON-Formatierer & Betrachter ist ein Werkzeug mit einem Zweck. Es formatiert JSON, das Sie einfügen, und es zeigt JSON-Dokumente, die Sie öffnen. In der Werkzeugleiste steckt kein zweites Produkt, es gibt keinen Arbeitsbereich mit Anmeldung, und nach der Installation wird kein Code aus dem Netz geladen. Was Sie sehen, ist die ganze Erweiterung: ein Eingabefeld, das verschönert, prüft und minifiziert, und ein Baum für reine JSON-Seiten.

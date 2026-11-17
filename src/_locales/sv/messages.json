@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-formaterare och visare"
+  },
+  "description": {
+    "message": "JSON-formaterare som snyggar till, validerar och minifierar JSON, med trädvy."
+  },
+  "lede": {
+    "message": "Klistra in JSON för att försköna, validera, minifiera eller öppna det som ett träd."
+  },
+  "inputLabel": {
+    "message": "JSON-indata"
+  },
+  "inputHint": {
+    "message": "Klistra in ett JSON-värde. Kommentarer och avslutande komman är inte giltig JSON."
+  },
+  "outputHeading": {
+    "message": "Resultat"
+  },
+  "beautify": {
+    "message": "Försköna"
+  },
+  "minify": {
+    "message": "Minifiera"
+  },
+  "validate": {
+    "message": "Validera"
+  },
+  "tree": {
+    "message": "Trädvy"
+  },
+  "raw": {
+    "message": "Rå"
+  },
+  "copy": {
+    "message": "Kopiera"
+  },
+  "copied": {
+    "message": "Kopierat"
+  },
+  "clear": {
+    "message": "Rensa"
+  },
+  "expandAll": {
+    "message": "Expandera alla"
+  },
+  "collapseAll": {
+    "message": "Fäll ihop alla"
+  },
+  "switchToDark": {
+    "message": "Byt till mörkt tema"
+  },
+  "switchToLight": {
+    "message": "Byt till ljust tema"
+  },
+  "openTab": {
+    "message": "Öppna hel flik"
+  },
+  "empty": {
+    "message": "Klistra in JSON för att börja."
+  },
+  "valid": {
+    "message": "Giltig JSON."
+  },
+  "invalid": {
+    "message": "Ogiltig JSON på rad $LINE$, kolumn $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Visa $COUNT$ till",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 post"
+  },
+  "manyItems": {
+    "message": "$COUNT$ poster",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekt"
+  },
+  "rootArray": {
+    "message": "Lista"
+  },
+  "beautified": {
+    "message": "Förskönad med två mellanslags indrag."
+  },
+  "minified": {
+    "message": "Minifierad till en rad."
+  },
+  "treeReady": {
+    "message": "Trädet är klart."
+  },
+  "cleared": {
+    "message": "Rensat."
+  },
+  "copyFailed": {
+    "message": "Kopieringen misslyckades. Markera resultatet och kopiera det för hand."
+  },
+  "rawHeading": {
+    "message": "Rå JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ tecken",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Hoppa till JSON-indata"
+  },
+  "skipToTree": {
+    "message": "Hoppa till trädet"
+  },
+  "pageLabel": {
+    "message": "Rå JSON-sida"
+  },
+  "renderTree": {
+    "message": "Rita trädet"
+  },
+  "largeFile": {
+    "message": "Dokumentet är stort. Råtexten syns tills du ritar trädet."
+  },
+  "newTab": {
+    "message": "öppnas i en ny flik"
+  },
+  "appTitle": {
+    "message": "JSON-formaterare och visare"
+  }
+}

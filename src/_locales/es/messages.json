@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "Formateador JSON y visor"
+  },
+  "description": {
+    "message": "Formateador JSON para embellecer, validar y minificar JSON, con visor en árbol."
+  },
+  "lede": {
+    "message": "Pega JSON para embellecerlo, validarlo, minificarlo o abrirlo como árbol."
+  },
+  "inputLabel": {
+    "message": "Entrada JSON"
+  },
+  "inputHint": {
+    "message": "Pega un valor JSON. Los comentarios y las comas finales no son JSON válido."
+  },
+  "outputHeading": {
+    "message": "Resultado"
+  },
+  "beautify": {
+    "message": "Embellecer"
+  },
+  "minify": {
+    "message": "Minificar"
+  },
+  "validate": {
+    "message": "Validar"
+  },
+  "tree": {
+    "message": "Vista de árbol"
+  },
+  "raw": {
+    "message": "Crudo"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "Copiado"
+  },
+  "clear": {
+    "message": "Vaciar"
+  },
+  "expandAll": {
+    "message": "Expandir todo"
+  },
+  "collapseAll": {
+    "message": "Contraer todo"
+  },
+  "switchToDark": {
+    "message": "Cambiar al tema oscuro"
+  },
+  "switchToLight": {
+    "message": "Cambiar al tema claro"
+  },
+  "openTab": {
+    "message": "Abrir pestaña completa"
+  },
+  "empty": {
+    "message": "Pega JSON para empezar."
+  },
+  "valid": {
+    "message": "JSON válido."
+  },
+  "invalid": {
+    "message": "JSON no válido en la línea $LINE$, columna $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Mostrar $COUNT$ más",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 elemento"
+  },
+  "manyItems": {
+    "message": "$COUNT$ elementos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objeto"
+  },
+  "rootArray": {
+    "message": "Matriz"
+  },
+  "beautified": {
+    "message": "Embellecido con sangría de dos espacios."
+  },
+  "minified": {
+    "message": "Minificado en una línea."
+  },
+  "treeReady": {
+    "message": "Árbol listo."
+  },
+  "cleared": {
+    "message": "Vacío."
+  },
+  "copyFailed": {
+    "message": "No se pudo copiar. Selecciona el resultado y cópialo a mano."
+  },
+  "rawHeading": {
+    "message": "JSON crudo"
+  },
+  "charCount": {
+    "message": "$COUNT$ caracteres",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Saltar a la entrada JSON"
+  },
+  "skipToTree": {
+    "message": "Saltar al árbol"
+  },
+  "pageLabel": {
+    "message": "Página JSON en bruto"
+  },
+  "renderTree": {
+    "message": "Dibujar árbol"
+  },
+  "largeFile": {
+    "message": "Este documento es grande. El texto crudo sigue visible hasta que dibujes el árbol."
+  },
+  "newTab": {
+    "message": "se abre en una pestaña nueva"
+  },
+  "appTitle": {
+    "message": "Formateador JSON y visor"
+  }
+}

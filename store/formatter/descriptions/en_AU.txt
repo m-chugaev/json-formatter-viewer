@@ -1,0 +1,41 @@
+JSON Formatter & Viewer pretty-prints JSON you paste and opens a raw JSON page as a tree you can collapse. Beautify puts in a two-space indent, minify returns one line, and validate names the line and column when the syntax is wrong. The tree is the json viewer. The paste box is the json formatter. The Beautify action is the json beautifier. All three belong in this one extension.
+
+People who read API payloads, exported settings, and fixture files spend their time matching brackets. This extension does that reading in the tab you have already got open. Text you paste, and JSON you open, stays on the device. It is not uploaded, not logged, and not tied to an account.
+
+A raw JSON page is recognised from the document itself. The usual case is an address that returns a JSON media type, which the browser then shows as plain text. The extension parses that text and replaces it with a highlighted tree. A normal website is left exactly as the site wrote it, including a page that only mentions JSON or shows a sample inside an article. If a response claims to be JSON and does not parse, the original text stays on the page and the error reports the line and column.
+
+✦ Strings, numbers, true, false, and null stay readable as words. Colour is a second cue, not the only cue.
+
+Objects and arrays show how many children they hold. Each branch has a disclosure control, so a large object can fold shut. Expand all opens every branch that has already been built. Collapse all leaves the top brace. An http or https address inside a string becomes a link and opens in a new tab. Raw shows the exact text the server sent, with the original spacing kept. Copy places a two-space pretty print on the clipboard. Until you choose otherwise, the theme follows the system setting, and a pinned light or dark choice is stored only on this device.
+
+Use the toolbar icon when the JSON is already sitting in a ticket, a message, or an editor.
+
+1. Click the JSON Formatter & Viewer icon.
+2. Paste one JSON value into the box.
+3. Choose Beautify, Minify, Validate, or Tree view.
+4. Read the status line under the buttons.
+5. Copy the result, or clear the box and paste another payload.
+6. Open the full tab when the pop-up is too narrow to compare the input with the result.
+
+Beautify rewrites the value with a newline for each key and two spaces for each level. Key order follows the order in the text. Minify removes insignificant whitespace so the payload fits a query string or a single field. Validate does not rewrite anything. It parses, and on failure it shows the parser message together with the line and column, plus a short excerpt with that line marked. Tree view uses the same collapsible layout as a raw JSON page, inside the result pane.
+
+- Pretty print with two-space indentation
+- One-line minify for fields and query strings
+- Validation that names the line and column
+- Collapsible objects and arrays with child counts
+- A visible word for strings, numbers, booleans, and null
+- Clickable http and https addresses
+- Raw text beside the parsed tree
+- Copy of the beautified JSON
+- Light and dark theme, starting from the system setting
+- A full-tab layout when you need more room
+
+The formatter accepts one JSON value, the same rule a response body uses. A trailing comma, a single quote, or a comment is invalid. The status line says so instead of guessing what you meant. Empty input is reported as empty, not as a crash. Branches below the third level start folded. Very long arrays and objects show the first group of entries and a control for the rest, so a large payload does not freeze the tab.
+
+The extension does not add a network request of its own. There is no analytics module, no remote script, and no account. The only value written to disk is the theme you pin, stored locally as the word light or dark. If you never pin a theme, nothing is written. Removing the extension removes that saved word with the rest of its local data.
+
+Access to sites exists for one job: notice a tab whose document is raw JSON and draw the tree. On any other page the script returns straight away. It does not read the article, the form, or the address you typed, and it does not change the page. Storage holds only the theme. The extension does not request history, cookies, bookmarks, or passwords.
+
+A few habits make a report easier to trust. If validate points at a column, look at the character just before it. A missing comma usually sits there. Fold a long array before you scan one object. Beautify first and minify only after the shape looks right. Open the full tab for a payload you will read for more than a minute. Use Copy when another tool wants the indented form, and use Raw when you need the exact server text.
+
+JSON Formatter & Viewer is a tool with a single purpose. It formats JSON you paste, and it views JSON documents you open. There is no second product in the toolbar, no workspace to sign in to, and no code loaded from the network once it is installed. What you see is the entire extension: a paste box that beautifies, validates, and minifies, and a tree for raw JSON pages.

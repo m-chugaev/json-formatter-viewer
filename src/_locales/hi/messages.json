@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON फ़ॉर्मेटर और व्यूअर"
+  },
+  "description": {
+    "message": "JSON फ़ॉर्मेटर JSON को सुंदर बनाने, जाँचने और छोटा करने के लिए, पेड़ दृश्य सहित."
+  },
+  "lede": {
+    "message": "JSON चिपकाएँ: सुंदर बनाएँ, जाँचें, छोटा करें या पेड़ के रूप में खोलें."
+  },
+  "inputLabel": {
+    "message": "JSON इनपुट"
+  },
+  "inputHint": {
+    "message": "एक JSON मान चिपकाएँ. टिप्पणी और अंत का अल्पविराम मान्य JSON नहीं है."
+  },
+  "outputHeading": {
+    "message": "परिणाम"
+  },
+  "beautify": {
+    "message": "सुंदर बनाएँ"
+  },
+  "minify": {
+    "message": "छोटा करें"
+  },
+  "validate": {
+    "message": "जाँचें"
+  },
+  "tree": {
+    "message": "पेड़"
+  },
+  "raw": {
+    "message": "कच्चा"
+  },
+  "copy": {
+    "message": "कॉपी"
+  },
+  "copied": {
+    "message": "कॉपी हो गया"
+  },
+  "clear": {
+    "message": "साफ़ करें"
+  },
+  "expandAll": {
+    "message": "सब खोलें"
+  },
+  "collapseAll": {
+    "message": "सब समेटें"
+  },
+  "switchToDark": {
+    "message": "गहरे थीम पर जाएँ"
+  },
+  "switchToLight": {
+    "message": "हल्के थीम पर जाएँ"
+  },
+  "openTab": {
+    "message": "पूरा टैब खोलें"
+  },
+  "empty": {
+    "message": "शुरू करने के लिए JSON चिपकाएँ."
+  },
+  "valid": {
+    "message": "मान्य JSON."
+  },
+  "invalid": {
+    "message": "अमान्य JSON, पंक्ति $LINE$, स्तंभ $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "$COUNT$ और दिखाएँ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 वस्तु"
+  },
+  "manyItems": {
+    "message": "$COUNT$ वस्तुएँ",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "ऑब्जेक्ट"
+  },
+  "rootArray": {
+    "message": "सरणी"
+  },
+  "beautified": {
+    "message": "दो स्पेस के इंडेंट से सजाया गया."
+  },
+  "minified": {
+    "message": "एक पंक्ति में छोटा किया गया."
+  },
+  "treeReady": {
+    "message": "पेड़ तैयार है."
+  },
+  "cleared": {
+    "message": "साफ़ हो गया."
+  },
+  "copyFailed": {
+    "message": "कॉपी नहीं हुई. परिणाम चुनकर हाथ से कॉपी करें."
+  },
+  "rawHeading": {
+    "message": "कच्चा JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ अक्षर",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "JSON इनपुट पर जाएँ"
+  },
+  "skipToTree": {
+    "message": "पेड़ पर जाएँ"
+  },
+  "pageLabel": {
+    "message": "कच्चा JSON पृष्ठ"
+  },
+  "renderTree": {
+    "message": "पेड़ बनाएँ"
+  },
+  "largeFile": {
+    "message": "यह दस्तावेज़ बड़ा है. पेड़ बनाने तक कच्चा पाठ दिखता रहेगा."
+  },
+  "newTab": {
+    "message": "नए टैब में खुलता है"
+  },
+  "appTitle": {
+    "message": "JSON फ़ॉर्मेटर और व्यूअर"
+  }
+}

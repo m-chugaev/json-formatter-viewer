@@ -1,0 +1,151 @@
+{
+  "name": {
+    "message": "JSON-muotoilija ja katselin"
+  },
+  "description": {
+    "message": "JSON-muotoilija kaunistamiseen, tarkistukseen ja tiivistykseen sekä puunäkymään."
+  },
+  "lede": {
+    "message": "Liitä JSON kaunistaaksesi, tarkistaaksesi, tiivistääksesi tai avataksesi sen puuna."
+  },
+  "inputLabel": {
+    "message": "JSON-syöte"
+  },
+  "inputHint": {
+    "message": "Liitä yksi JSON-arvo. Kommentit ja lopun pilkut eivät ole kelvollista JSONia."
+  },
+  "outputHeading": {
+    "message": "Tulos"
+  },
+  "beautify": {
+    "message": "Kaunista"
+  },
+  "minify": {
+    "message": "Tiivistä"
+  },
+  "validate": {
+    "message": "Tarkista"
+  },
+  "tree": {
+    "message": "Puu"
+  },
+  "raw": {
+    "message": "Raaka"
+  },
+  "copy": {
+    "message": "Kopioi"
+  },
+  "copied": {
+    "message": "Kopioitu"
+  },
+  "clear": {
+    "message": "Tyhjennä"
+  },
+  "expandAll": {
+    "message": "Avaa kaikki"
+  },
+  "collapseAll": {
+    "message": "Sulje kaikki"
+  },
+  "switchToDark": {
+    "message": "Vaihda tummaan teemaan"
+  },
+  "switchToLight": {
+    "message": "Vaihda vaaleaan teemaan"
+  },
+  "openTab": {
+    "message": "Avaa koko välilehti"
+  },
+  "empty": {
+    "message": "Liitä JSON aloittaaksesi."
+  },
+  "valid": {
+    "message": "Kelvollinen JSON."
+  },
+  "invalid": {
+    "message": "Virheellinen JSON rivillä $LINE$, sarake $COL$.",
+    "placeholders": {
+      "line": {
+        "content": "$1"
+      },
+      "col": {
+        "content": "$2"
+      }
+    }
+  },
+  "showMore": {
+    "message": "Näytä $COUNT$ lisää",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "oneItem": {
+    "message": "1 kohta"
+  },
+  "manyItems": {
+    "message": "$COUNT$ kohtaa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rootObject": {
+    "message": "Objekti"
+  },
+  "rootArray": {
+    "message": "Taulukko"
+  },
+  "beautified": {
+    "message": "Kaunistettu kahden välilyönnin sisennyksellä."
+  },
+  "minified": {
+    "message": "Tiivistetty yhdelle riville."
+  },
+  "treeReady": {
+    "message": "Puu on valmis."
+  },
+  "cleared": {
+    "message": "Tyhjennetty."
+  },
+  "copyFailed": {
+    "message": "Kopiointi epäonnistui. Valitse tulos ja kopioi se käsin."
+  },
+  "rawHeading": {
+    "message": "Raaka JSON"
+  },
+  "charCount": {
+    "message": "$COUNT$ merkkiä",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholder": {
+    "message": "{ \"station\": \"Pier 39\", \"active\": true }"
+  },
+  "skipToInput": {
+    "message": "Siirry JSON-syötteeseen"
+  },
+  "skipToTree": {
+    "message": "Siirry puuhun"
+  },
+  "pageLabel": {
+    "message": "Raaka JSON-sivu"
+  },
+  "renderTree": {
+    "message": "Piirrä puu"
+  },
+  "largeFile": {
+    "message": "Asiakirja on suuri. Raakateksti näkyy, kunnes piirrät puun."
+  },
+  "newTab": {
+    "message": "avautuu uuteen välilehteen"
+  },
+  "appTitle": {
+    "message": "JSON-muotoilija ja katselin"
+  }
+}

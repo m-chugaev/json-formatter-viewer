@@ -1,0 +1,20 @@
+Single purpose
+Format, validate, minify, and display JSON, including raw JSON pages opened in a tab.
+
+Permission: storage
+Stores the light or dark theme choice in chrome.storage.local on the device. The value is only the word light or dark. It is not synced and is not sent to any server. JSON the user pastes or views is not written to storage.
+
+Host access (content scripts on http and https)
+A content script runs on http and https pages so a raw JSON document can be detected and shown as a tree. The script checks whether the document is bare JSON. On ordinary web pages it returns immediately and does not read, change, store, or transmit page content. JSON is parsed and rendered locally in the tab.
+
+Data use
+The publisher does not collect user data. Page JSON and pasted text are processed in memory on the device and are not transmitted. Certify that data is not sold, is not used for purposes unrelated to formatting and viewing JSON, and is not used for creditworthiness or lending.
+
+Privacy policy
+Host store/formatter/privacy.html at a public HTTPS URL before submission, then paste that URL into the privacy policy field. The page states that no data is collected.
+
+Category
+Developer Tools
+
+Language
+English, plus the translations shipped in _locales.

@@ -1,0 +1,41 @@
+Trình định dạng JSON và trình xem trình bày đẹp JSON bạn dán và mở một trang JSON thô dưới dạng cây có thể thu gọn. Làm đẹp chèn thụt lề hai dấu cách, Rút gọn trả về một dòng, và Kiểm tra nêu dòng cùng cột khi cú pháp sai. Cây là trình xem JSON. Ô dán là trình định dạng JSON. Thao tác Làm đẹp là trình làm đẹp JSON. Cả ba nằm trong tiện ích duy nhất này.
+
+Người đọc phần tải API, cài đặt đã xuất và tệp dữ liệu mẫu dành thời gian để khớp ngoặc. Tiện ích này làm việc đọc đó trong thẻ bạn đang mở. Văn bản bạn dán, và JSON bạn mở, ở lại trên thiết bị. Nó không được tải lên, không được ghi nhật ký, và không gắn với tài khoản.
+
+Một trang JSON thô được nhận ra từ chính tài liệu. Trường hợp thường gặp là một địa chỉ trả về kiểu phương tiện JSON, rồi trình duyệt hiển thị nó như văn bản thuần. Tiện ích phân tích văn bản đó và thay bằng một cây được tô sáng. Một trang web bình thường được giữ đúng như trang đã viết, kể cả trang chỉ nhắc đến JSON hoặc cho thấy một mẫu bên trong bài viết. Nếu một phản hồi tuyên bố là JSON mà không phân tích được, văn bản gốc vẫn còn và lỗi báo dòng cùng cột.
+
+✦ Chuỗi, số, true, false và null vẫn đọc được như chữ. Màu sắc là tín hiệu thứ hai, không phải tín hiệu duy nhất.
+
+Đối tượng và mảng cho biết chúng giữ bao nhiêu phần tử con. Mỗi nhánh có nút mở, nên một đối tượng lớn có thể gấp lại. Mở tất cả mở mọi nhánh đã được dựng. Thu tất cả để lại ngoặc nhọn trên cùng. Một địa chỉ http hoặc https bên trong chuỗi trở thành liên kết và mở trong thẻ mới. Thô cho thấy đúng văn bản máy chủ đã gửi, kể cả khoảng trắng ban đầu. Sao chép đặt một bản in đẹp thụt hai dấu cách vào bảng tạm. Cho đến khi bạn chọn khác, chủ đề theo cài đặt hệ thống, và lựa chọn sáng hoặc tối được ghim chỉ lưu trên thiết bị này.
+
+Dùng biểu tượng trên thanh khi JSON đã nằm trong một phiếu, một tin nhắn hoặc một trình soạn thảo.
+
+1. Nhấp biểu tượng Trình định dạng JSON và trình xem.
+2. Dán một giá trị JSON vào ô.
+3. Chọn Làm đẹp, Rút gọn, Kiểm tra hoặc Xem dạng cây.
+4. Đọc dòng trạng thái dưới các nút.
+5. Sao chép kết quả, hoặc xóa ô và dán khối dữ liệu khác.
+6. Mở thẻ đầy đủ khi cửa sổ bật lên quá hẹp để so sánh dữ liệu vào và kết quả.
+
+Làm đẹp viết lại giá trị với một dòng mới cho mỗi khóa và hai dấu cách cho mỗi cấp. Thứ tự khóa theo thứ tự trong văn bản. Rút gọn bỏ khoảng trắng không có nghĩa để khối dữ liệu vừa một chuỗi truy vấn hoặc một trường. Kiểm tra không viết lại gì. Nó phân tích, và khi thất bại thì hiện thông báo của bộ phân tích cùng dòng và cột, thêm một đoạn ngắn có đánh dấu dòng đó. Xem dạng cây dùng cùng bố cục thu gọn như một trang JSON thô, bên trong khung kết quả.
+
+- In đẹp với thụt lề hai dấu cách
+- Rút gọn một dòng cho trường và chuỗi truy vấn
+- Kiểm tra nêu rõ dòng và cột
+- Đối tượng và mảng thu gọn với số phần tử con
+- Một chữ nhìn thấy được cho chuỗi, số, giá trị logic và null
+- Địa chỉ http và https có thể nhấp
+- Văn bản thô bên cạnh cây đã phân tích
+- Bản sao JSON đã làm đẹp
+- Chủ đề sáng và tối, bắt đầu từ cài đặt hệ thống
+- Bố cục thẻ đầy đủ khi bạn cần thêm chỗ
+
+Trình định dạng nhận một giá trị JSON, cùng quy tắc mà thân phản hồi dùng. Dấu phẩy cuối, dấu nháy đơn hoặc chú thích là không hợp lệ. Dòng trạng thái nói rõ điều đó thay vì đoán ý bạn. Dữ liệu vào trống được báo là trống, không phải là sự cố. Các nhánh dưới cấp thứ ba bắt đầu ở trạng thái gấp. Mảng và đối tượng rất dài hiện nhóm mục đầu và một nút cho phần còn lại, để khối dữ liệu lớn không làm treo thẻ.
+
+Tiện ích không thêm yêu cầu mạng của riêng nó. Không có mô-đun phân tích, không có tập lệnh từ xa, và không có tài khoản. Giá trị duy nhất ghi vào đĩa là chủ đề bạn ghim, lưu cục bộ dưới dạng chữ sáng hoặc tối. Nếu bạn không bao giờ ghim chủ đề, không có gì được ghi. Gỡ tiện ích sẽ gỡ chữ đã lưu đó cùng phần dữ liệu cục bộ còn lại.
+
+Quyền truy cập trang web chỉ có một việc: nhận ra thẻ có tài liệu là JSON thô và vẽ cây. Trên mọi trang khác, tập lệnh quay lại ngay. Nó không đọc bài viết, biểu mẫu hay địa chỉ bạn đã gõ, và không đổi trang. Kho lưu trữ chỉ giữ chủ đề. Tiện ích không xin lịch sử, cookie, dấu trang hay mật khẩu.
+
+Vài thói quen giúp một báo cáo đáng tin hơn. Nếu kiểm tra chỉ vào một cột, hãy nhìn ký tự ngay phía trước. Dấu phẩy thiếu thường nằm ở đó. Gấp một mảng dài trước khi xem một đối tượng. Hãy làm đẹp trước và chỉ rút gọn sau khi hình dạng đã đúng. Mở thẻ đầy đủ cho khối dữ liệu bạn sẽ đọc hơn một phút. Dùng Sao chép khi công cụ khác muốn dạng thụt lề, và dùng Thô khi bạn cần đúng văn bản máy chủ.
+
+Trình định dạng JSON và trình xem là công cụ một mục đích. Nó định dạng JSON bạn dán, và xem các tài liệu JSON bạn mở. Không có sản phẩm thứ hai trên thanh, không có không gian làm việc để đăng nhập, và không có mã được tải từ mạng sau khi cài. Những gì bạn thấy là toàn bộ tiện ích: một ô dán làm đẹp, kiểm tra và rút gọn, cùng một cây cho các trang JSON thô.

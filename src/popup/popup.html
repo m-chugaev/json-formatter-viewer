@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>JSON Formatter &amp; Viewer</title>
+    <script src="boot.js"></script>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <a class="jfv-skip" href="#json-input">Skip to JSON input</a>
+    <header class="jfv-bar">
+      <div class="jfv-brand">
+        <span class="jfv-mark" aria-hidden="true">{ }</span>
+        <div>
+          <h1 id="title">JSON Formatter &amp; Viewer</h1>
+          <p id="lede">Paste JSON to beautify, validate, minify, or open it as a tree.</p>
+        </div>
+      </div>
+      <div class="jfv-tools">
+        <button type="button" id="theme">Switch to dark theme</button>
+        <button type="button" id="open-tab">Open full tab</button>
+      </div>
+    </header>
+    <main>
+      <form id="tool" aria-labelledby="title">
+        <div class="jfv-panes">
+          <section class="jfv-pane" aria-labelledby="input-label">
+            <label id="input-label" for="json-input">JSON input</label>
+            <p id="input-hint">Paste one JSON value. Comments and trailing commas are not valid JSON.</p>
+            <textarea id="json-input" spellcheck="false" autocapitalize="none" autocorrect="off" autocomplete="off"></textarea>
+          </section>
+          <section class="jfv-pane" aria-labelledby="output-heading">
+            <h2 id="output-heading">Result</h2>
+            <div id="output" tabindex="-1"></div>
+          </section>
+        </div>
+        <div class="jfv-actions">
+          <button type="submit" id="beautify">Beautify</button>
+          <button type="button" id="minify">Minify</button>
+          <button type="button" id="validate">Validate</button>
+          <button type="button" id="tree">Tree view</button>
+          <button type="button" id="copy">Copy</button>
+          <button type="button" id="clear">Clear</button>
+        </div>
+        <p id="status" role="status"></p>
+        <p id="alert" role="alert"></p>
+      </form>
+    </main>
+    <script src="../shared/i18n.js"></script>
+    <script src="../shared/format.js"></script>
+    <script src="../shared/theme.js"></script>
+    <script src="../shared/clipboard.js"></script>
+    <script src="../shared/tree.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
