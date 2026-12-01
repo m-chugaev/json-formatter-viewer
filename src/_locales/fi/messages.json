@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Käytössä sivustolla $HOST$",
+  "siteSwitchOn": {
+    "message": "Muotoilee JSONin sivustolla $HOST$. Poista käytöstä, jos muotoilua ei tarvita tällä sivustolla.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Pois käytöstä olevat sivustot"
-  },
-  "removeSite": {
-    "message": "Poista"
-  },
-  "removeSiteNamed": {
-    "message": "Poista $HOST$",
+  "siteSwitchOff": {
+    "message": "Muotoilu on pois käytöstä sivustolla $HOST$. Ota käyttöön, jotta JSON muotoillaan täällä uudelleen.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Avaa verkkosivu, jos haluat ottaa muotoilun käyttöön tai pois käytöstä."
   },
   "badgeOffTitle": {
     "message": "Muotoilu on pois käytöstä tällä sivustolla"

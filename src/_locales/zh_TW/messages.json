@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "已在 $HOST$ 上啟用",
+  "siteSwitchOn": {
+    "message": "在 $HOST$ 上格式化 JSON。關閉後不再格式化此網站。",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "已停用的網站"
-  },
-  "removeSite": {
-    "message": "移除"
-  },
-  "removeSiteNamed": {
-    "message": "移除 $HOST$",
+  "siteSwitchOff": {
+    "message": "$HOST$ 上的格式化已關閉。開啟後會再次格式化此網站上的 JSON。",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "開啟網頁後，即可為該網站開啟或關閉格式化。"
   },
   "badgeOffTitle": {
     "message": "此網站已關閉格式化"

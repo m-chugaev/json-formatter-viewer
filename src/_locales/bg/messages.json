@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Включено за $HOST$",
+  "siteSwitchOn": {
+    "message": "Форматира JSON на $HOST$. Изключете, за да спрете форматирането за този сайт.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Изключени сайтове"
-  },
-  "removeSite": {
-    "message": "Премахни"
-  },
-  "removeSiteNamed": {
-    "message": "Премахни $HOST$",
+  "siteSwitchOff": {
+    "message": "Форматирането е изключено за $HOST$. Включете, за да форматира JSON на този сайт отново.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Отворете уеб страница, за да включите или изключите форматирането за нея."
   },
   "badgeOffTitle": {
     "message": "Форматирането е изключено за този сайт"

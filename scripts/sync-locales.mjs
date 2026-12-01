@@ -20,8 +20,8 @@ const placeholders = {
     ['cur', '$1'],
     ['total', '$2'],
   ],
-  siteEnabled: [['host', '$1']],
-  removeSiteNamed: [['host', '$1']],
+  siteSwitchOn: [['host', '$1']],
+  siteSwitchOff: [['host', '$1']],
 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');

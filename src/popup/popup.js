@@ -402,14 +402,8 @@
   async function initSites() {
     const switchWrap = document.getElementById('site-switch');
     const checkbox = document.getElementById('site-enabled');
-    const label = document.getElementById('site-enabled-label');
-    const unavailable = document.getElementById('site-unavailable');
-    const listSection = document.getElementById('disabled-sites');
-    const heading = document.getElementById('disabled-heading');
-    const list = document.getElementById('disabled-list');
-    if (!switchWrap || !checkbox || !label || !unavailable || !listSection || !heading || !list) return;
-    unavailable.textContent = JF.t('siteUnavailable');
-    heading.textContent = JF.t('disabledSites');
+    const hostName = document.getElementById('site-host');
+    if (!switchWrap || !checkbox || !hostName) return;
     let currentHost = '';
     let tabId = null;
     let lookedUp = false;
@@ -437,37 +431,28 @@
       currentHost = response && response.host ? JF.normalizeHost(response.host) : '';
     }
 
+    function paintTip(enabled) {
+      const tip = JF.t(enabled ? 'siteSwitchOn' : 'siteSwitchOff', [currentHost]);
+      switchWrap.title = tip;
+      checkbox.setAttribute('aria-label', tip);
+    }
+
     async function paint() {
       if (!lookedUp) {
         lookedUp = true;
         await lookupHost();
       }
       const hosts = await JF.readDisabledHosts();
-      if (currentHost) {
-        switchWrap.hidden = false;
-        unavailable.hidden = true;
-        checkbox.checked = !JF.isHostDisabled(hosts, currentHost);
-        label.textContent = JF.t('siteEnabled', [currentHost]);
-      } else {
+      if (!currentHost) {
         switchWrap.hidden = true;
-        unavailable.hidden = false;
+        return;
       }
-      list.replaceChildren();
-      listSection.hidden = hosts.length === 0;
-      for (const host of hosts) {
-        const item = document.createElement('li');
-        const name = document.createElement('span');
-        name.textContent = host;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.textContent = JF.t('removeSite');
-        button.setAttribute('aria-label', JF.t('removeSiteNamed', [host]));
-        button.addEventListener('click', () => {
-          void setHost(host, false);
-        });
-        item.append(name, button);
-        list.append(item);
-      }
+      const enabled = !JF.isHostDisabled(hosts, currentHost);
+      switchWrap.hidden = false;
+      checkbox.checked = enabled;
+      hostName.textContent = currentHost;
+      switchWrap.classList.toggle('is-off', !enabled);
+      paintTip(enabled);
     }
 
     async function setHost(host, disabled) {

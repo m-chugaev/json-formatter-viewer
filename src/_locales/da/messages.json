@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Slået til på $HOST$",
+  "siteSwitchOn": {
+    "message": "Formaterer JSON på $HOST$. Slå fra for at stoppe formatering på dette websted.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Deaktiverede websteder"
-  },
-  "removeSite": {
-    "message": "Fjern"
-  },
-  "removeSiteNamed": {
-    "message": "Fjern $HOST$",
+  "siteSwitchOff": {
+    "message": "Formatering er slået fra på $HOST$. Slå til for at formatere JSON på webstedet igen.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Åbn en webside for at slå formatering til eller fra for det websted."
   },
   "badgeOffTitle": {
     "message": "Formatering er slået fra for dette websted"

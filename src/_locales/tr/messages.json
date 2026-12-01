@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "$HOST$ sitesinde açık",
+  "siteSwitchOn": {
+    "message": "$HOST$ sitesinde JSON biçimlendirir. Bu sitede biçimlendirmeyi durdurmak için kapatın.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Kapatılan siteler"
-  },
-  "removeSite": {
-    "message": "Kaldır"
-  },
-  "removeSiteNamed": {
-    "message": "$HOST$ sitesini kaldır",
+  "siteSwitchOff": {
+    "message": "Biçimlendirme $HOST$ için kapalı. Bu sitede JSON’u yeniden biçimlendirmek için açın.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Bir sitenin biçimlendirmesini açmak veya kapatmak için o sayfayı açın."
   },
   "badgeOffTitle": {
     "message": "Biçimlendirme bu sitede kapalı"

@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Activat a $HOST$",
+  "siteSwitchOn": {
+    "message": "Formata JSON a $HOST$. Desactiva per deixar de formatar aquest lloc.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Llocs desactivats"
-  },
-  "removeSite": {
-    "message": "Treu"
-  },
-  "removeSiteNamed": {
-    "message": "Treu $HOST$",
+  "siteSwitchOff": {
+    "message": "El format està desactivat a $HOST$. Activa per tornar a formatar JSON en aquest lloc.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Obre una pàgina web per activar o desactivar el format en aquest lloc."
   },
   "badgeOffTitle": {
     "message": "El format està desactivat en aquest lloc"

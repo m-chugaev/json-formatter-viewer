@@ -200,30 +200,21 @@
   "findNone": {
     "message": "Нет совпадений"
   },
-  "siteEnabled": {
-    "message": "Включено на $HOST$",
+  "siteSwitchOn": {
+    "message": "Форматирует JSON на $HOST$. Выключите, чтобы не оформлять этот сайт.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Отключённые сайты"
-  },
-  "removeSite": {
-    "message": "Убрать"
-  },
-  "removeSiteNamed": {
-    "message": "Убрать $HOST$",
+  "siteSwitchOff": {
+    "message": "Оформление выключено для $HOST$. Включите, чтобы снова форматировать JSON на этом сайте.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Откройте веб-страницу, чтобы включить или выключить оформление для этого сайта."
   },
   "badgeOffTitle": {
     "message": "Оформление выключено для этого сайта"

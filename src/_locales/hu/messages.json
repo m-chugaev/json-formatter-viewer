@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Engedélyezve: $HOST$",
+  "siteSwitchOn": {
+    "message": "JSON formázása ezen: $HOST$. Kapcsolja ki, ha ezen az oldalon nem kell formázás.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Kikapcsolt oldalak"
-  },
-  "removeSite": {
-    "message": "Eltávolítás"
-  },
-  "removeSiteNamed": {
-    "message": "$HOST$ eltávolítása",
+  "siteSwitchOff": {
+    "message": "A formázás ki van kapcsolva ezen: $HOST$. Kapcsolja be, hogy a JSON újra formázódjon.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Nyisson meg egy weboldalt, ha ott be vagy ki szeretné kapcsolni a formázást."
   },
   "badgeOffTitle": {
     "message": "A formázás ki van kapcsolva ezen az oldalon"

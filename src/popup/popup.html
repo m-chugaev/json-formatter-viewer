@@ -110,18 +110,6 @@
         <p id="alert" role="alert"></p>
       </form>
     </main>
-    <section class="jfv-sites" id="site-panel">
-      <label class="jfv-switch" id="site-switch" hidden>
-        <input id="site-enabled" type="checkbox" role="switch">
-        <span class="jfv-switch-track" aria-hidden="true"></span>
-        <span id="site-enabled-label"></span>
-      </label>
-      <p id="site-unavailable" class="jfv-site-note" hidden></p>
-      <div id="disabled-sites" hidden>
-        <h2 id="disabled-heading"></h2>
-        <ul id="disabled-list"></ul>
-      </div>
-    </section>
     <footer class="jfv-footer">
       <button type="button" id="theme" class="jfv-theme-link" data-theme-toggle data-theme-icon="true" aria-label="Dark" title="Dark">
         <svg class="jfv-ico-sun" viewBox="0 0 24 24" aria-hidden="true" hidden>
@@ -133,6 +121,11 @@
         </svg>
       </button>
       <p class="jfv-legal">© 2026 JSON Formatter &amp; Viewer</p>
+      <label class="jfv-site" id="site-switch" hidden>
+        <input id="site-enabled" type="checkbox" role="switch">
+        <span class="jfv-site-track" aria-hidden="true"></span>
+        <span id="site-host"></span>
+      </label>
     </footer>
     <script src="../shared/i18n.js"></script>
     <script src="../shared/format.js"></script>

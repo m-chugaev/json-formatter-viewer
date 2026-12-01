@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "$HOST$ पर सक्षम",
+  "siteSwitchOn": {
+    "message": "$HOST$ पर JSON फ़ॉर्मैट करता है। इस साइट पर फ़ॉर्मैटिंग रोकने के लिए बंद करें।",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "बंद साइटें"
-  },
-  "removeSite": {
-    "message": "हटाएँ"
-  },
-  "removeSiteNamed": {
-    "message": "$HOST$ हटाएँ",
+  "siteSwitchOff": {
+    "message": "$HOST$ पर फ़ॉर्मैटिंग बंद है। इस साइट पर फिर से JSON फ़ॉर्मैट करने के लिए चालू करें।",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "किसी साइट पर फ़ॉर्मैटिंग चालू या बंद करने के लिए उसका वेब पेज खोलें।"
   },
   "badgeOffTitle": {
     "message": "इस साइट पर फ़ॉर्मैटिंग बंद है"

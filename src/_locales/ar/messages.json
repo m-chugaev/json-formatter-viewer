@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "مفعّل على $HOST$",
+  "siteSwitchOn": {
+    "message": "تنسيق JSON على $HOST$. أوقف المفتاح لإيقاف التنسيق لهذا الموقع.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "المواقع المعطّلة"
-  },
-  "removeSite": {
-    "message": "إزالة"
-  },
-  "removeSiteNamed": {
-    "message": "إزالة $HOST$",
+  "siteSwitchOff": {
+    "message": "التنسيق متوقف على $HOST$. شغّل المفتاح لتنسيق JSON على هذا الموقع من جديد.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "افتح صفحة ويب لتشغيل التنسيق أو إيقافه لهذا الموقع."
   },
   "badgeOffTitle": {
     "message": "التنسيق متوقف لهذا الموقع"

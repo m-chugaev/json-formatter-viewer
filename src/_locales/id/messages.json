@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Aktif di $HOST$",
+  "siteSwitchOn": {
+    "message": "Memformat JSON di $HOST$. Matikan untuk menghentikan pemformatan di situs ini.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Situs yang dinonaktifkan"
-  },
-  "removeSite": {
-    "message": "Hapus"
-  },
-  "removeSiteNamed": {
-    "message": "Hapus $HOST$",
+  "siteSwitchOff": {
+    "message": "Pemformatan nonaktif di $HOST$. Nyalakan untuk memformat JSON di situs ini lagi.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Buka halaman web untuk mengaktifkan atau menonaktifkan pemformatan di situs itu."
   },
   "badgeOffTitle": {
     "message": "Pemformatan nonaktif di situs ini"

@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Uključeno na $HOST$",
+  "siteSwitchOn": {
+    "message": "Formatira JSON na $HOST$. Isključite da biste zaustavili oblikovanje na toj stranici.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Isključene stranice"
-  },
-  "removeSite": {
-    "message": "Ukloni"
-  },
-  "removeSiteNamed": {
-    "message": "Ukloni $HOST$",
+  "siteSwitchOff": {
+    "message": "Oblikovanje je isključeno na $HOST$. Uključite da bi se JSON na toj stranici opet oblikovao.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Otvorite web-stranicu da biste uključili ili isključili oblikovanje za tu stranicu."
   },
   "badgeOffTitle": {
     "message": "Oblikovanje je isključeno za ovu stranicu"

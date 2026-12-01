@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Włączone na $HOST$",
+  "siteSwitchOn": {
+    "message": "Formatuje JSON na $HOST$. Wyłącz, aby przestać formatować tę witrynę.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Wyłączone witryny"
-  },
-  "removeSite": {
-    "message": "Usuń"
-  },
-  "removeSiteNamed": {
-    "message": "Usuń $HOST$",
+  "siteSwitchOff": {
+    "message": "Formatowanie jest wyłączone na $HOST$. Włącz, aby znowu formatować JSON na tej witrynie.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Otwórz stronę, aby włączyć lub wyłączyć formatowanie dla tej witryny."
   },
   "badgeOffTitle": {
     "message": "Formatowanie jest wyłączone dla tej witryny"

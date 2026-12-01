@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "已在 $HOST$ 上启用",
+  "siteSwitchOn": {
+    "message": "在 $HOST$ 上格式化 JSON。关闭后不再格式化此网站。",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "已停用的网站"
-  },
-  "removeSite": {
-    "message": "移除"
-  },
-  "removeSiteNamed": {
-    "message": "移除 $HOST$",
+  "siteSwitchOff": {
+    "message": "$HOST$ 上的格式化已关闭。打开后会再次格式化此网站上的 JSON。",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "打开网页后，即可为该网站打开或关闭格式化。"
   },
   "badgeOffTitle": {
     "message": "此网站已关闭格式化"

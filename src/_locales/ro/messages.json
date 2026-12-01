@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Activat pe $HOST$",
+  "siteSwitchOn": {
+    "message": "Formatează JSON pe $HOST$. Opriți pentru a nu mai formata pe acest site.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Site-uri dezactivate"
-  },
-  "removeSite": {
-    "message": "Elimină"
-  },
-  "removeSiteNamed": {
-    "message": "Elimină $HOST$",
+  "siteSwitchOff": {
+    "message": "Formatarea este oprită pe $HOST$. Porniți pentru a formata din nou JSON pe acest site.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Deschideți o pagină web pentru a activa sau dezactiva formatarea pe acel site."
   },
   "badgeOffTitle": {
     "message": "Formatarea este dezactivată pe acest site"

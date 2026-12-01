@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Diaktifkan di $HOST$",
+  "siteSwitchOn": {
+    "message": "Memformat JSON di $HOST$. Matikan untuk menghentikan pemformatan di tapak ini.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Tapak yang dimatikan"
-  },
-  "removeSite": {
-    "message": "Buang"
-  },
-  "removeSiteNamed": {
-    "message": "Buang $HOST$",
+  "siteSwitchOff": {
+    "message": "Pemformatan dimatikan di $HOST$. Hidupkan untuk memformat JSON di tapak ini semula.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Buka halaman web untuk menghidupkan atau mematikan pemformatan bagi tapak itu."
   },
   "badgeOffTitle": {
     "message": "Pemformatan dimatikan untuk tapak ini"

@@ -34,15 +34,16 @@ test('a path or blank host is not stored', () => {
 });
 
 test('every locale has the site toggle strings', () => {
-  const keys = ['siteEnabled', 'disabledSites', 'removeSite', 'removeSiteNamed', 'siteUnavailable', 'badgeOffTitle'];
+  const keys = ['siteSwitchOn', 'siteSwitchOff', 'badgeOffTitle'];
   for (const code of Object.keys(packs)) {
     const copy = code.startsWith('en') ? siteCopy.en : siteCopy[code];
     assert.ok(copy, code);
     for (const key of keys) {
       assert.equal(typeof copy[key], 'string', `${code} ${key}`);
       assert.equal(copy[key].trim(), copy[key], `${code} ${key}`);
-      const namesHost = key === 'siteEnabled' || key === 'removeSiteNamed';
-      assert.equal(copy[key].includes('$HOST$'), namesHost, `${code} ${key}`);
+      assert.equal(copy[key].includes('$HOST$'), key !== 'badgeOffTitle', `${code} ${key}`);
     }
+    assert.equal(copy.disabledSites, undefined, code);
+    assert.equal(copy.removeSite, undefined, code);
   }
 });

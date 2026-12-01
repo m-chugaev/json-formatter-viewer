@@ -78,7 +78,8 @@ Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL int
 
 | Version | Date | Changes | Status |
 | --- | --- | --- | --- |
-| 1.0.8 | 2026-12-01 | Popup switch turns formatting off for the current hostname. Disabled hosts are stored locally and listed with a remove button. The toolbar badge reads OFF on a disabled site. No new permissions. | Draft |
+| 1.0.9 | 2026-12-01 | Compact footer switch shows the current hostname. The disabled-sites list is gone. Disabled hosts stay in local storage, and the toolbar badge still reads OFF. No new permissions. | Draft |
+| 1.0.8 | 2026-12-01 | Popup switch turns formatting off for the current hostname. Disabled hosts are stored locally. The toolbar badge reads OFF on a disabled site. No new permissions. | Draft |
 | 1.0.7 | 2026-11-17 | First install opens the welcome page. Removing the extension opens the uninstall page. | Draft |
 | 1.0.4 | 2026-11-17 | Find in the result: highlights, next and previous, including matches inside a collapsed tree. | Draft |
 | 1.0.3 | 2026-11-17 | Brace icon recentered on its ink bounds at 16, 32, 48, and 128. | Draft |

@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Activado en $HOST$",
+  "siteSwitchOn": {
+    "message": "Formatea JSON en $HOST$. Desactivalo para dejar de formatear este sitio.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Sitios desactivados"
-  },
-  "removeSite": {
-    "message": "Quitar"
-  },
-  "removeSiteNamed": {
-    "message": "Quitar $HOST$",
+  "siteSwitchOff": {
+    "message": "El formato está desactivado en $HOST$. Activalo para volver a formatear JSON en este sitio.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Abrí una página web para activar o desactivar el formato en ese sitio."
   },
   "badgeOffTitle": {
     "message": "El formato está desactivado en este sitio"

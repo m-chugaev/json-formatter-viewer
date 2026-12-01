@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "פעיל ב-$HOST$",
+  "siteSwitchOn": {
+    "message": "מעצב JSON ב-$HOST$. כבו כדי להפסיק את העיצוב באתר הזה.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "אתרים כבויים"
-  },
-  "removeSite": {
-    "message": "הסרה"
-  },
-  "removeSiteNamed": {
-    "message": "הסרת $HOST$",
+  "siteSwitchOff": {
+    "message": "העיצוב כבוי ב-$HOST$. הפעילו כדי לעצב שוב JSON באתר הזה.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "פתחו דף אינטרנט כדי להפעיל או לכבות עיצוב לאתר הזה."
   },
   "badgeOffTitle": {
     "message": "העיצוב כבוי באתר הזה"

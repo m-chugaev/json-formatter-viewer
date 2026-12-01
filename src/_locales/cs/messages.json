@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Zapnuto na $HOST$",
+  "siteSwitchOn": {
+    "message": "Formátuje JSON na $HOST$. Vypněte, pokud se na tomto webu nemá formátovat.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Vypnuté weby"
-  },
-  "removeSite": {
-    "message": "Odebrat"
-  },
-  "removeSiteNamed": {
-    "message": "Odebrat $HOST$",
+  "siteSwitchOff": {
+    "message": "Formátování je na $HOST$ vypnuté. Zapněte je, aby se JSON na tomto webu znovu formátoval.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Otevřete webovou stránku, chcete-li na ní formátování zapnout nebo vypnout."
   },
   "badgeOffTitle": {
     "message": "Formátování je na tomto webu vypnuté"

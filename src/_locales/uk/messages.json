@@ -200,30 +200,21 @@
   "findNone": {
     "message": "No results"
   },
-  "siteEnabled": {
-    "message": "Увімкнено на $HOST$",
+  "siteSwitchOn": {
+    "message": "Форматує JSON на $HOST$. Вимкніть, щоб не оформлювати цей сайт.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
   },
-  "disabledSites": {
-    "message": "Вимкнені сайти"
-  },
-  "removeSite": {
-    "message": "Прибрати"
-  },
-  "removeSiteNamed": {
-    "message": "Прибрати $HOST$",
+  "siteSwitchOff": {
+    "message": "Форматування вимкнено для $HOST$. Увімкніть, щоб знову форматувати JSON на цьому сайті.",
     "placeholders": {
       "host": {
         "content": "$1"
       }
     }
-  },
-  "siteUnavailable": {
-    "message": "Відкрийте вебсторінку, щоб увімкнути або вимкнути форматування для цього сайту."
   },
   "badgeOffTitle": {
     "message": "Форматування вимкнено для цього сайту"
