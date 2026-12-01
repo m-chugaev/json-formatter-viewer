@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "$HOST$에서 사용",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "사용 안 함인 사이트"
+  },
+  "removeSite": {
+    "message": "제거"
+  },
+  "removeSiteNamed": {
+    "message": "$HOST$ 제거",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "웹 페이지를 열면 그 사이트에서 서식을 켜거나 끌 수 있습니다."
+  },
+  "badgeOffTitle": {
+    "message": "이 사이트에서는 서식이 꺼져 있습니다"
   }
 }

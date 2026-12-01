@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Slået til på $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Deaktiverede websteder"
+  },
+  "removeSite": {
+    "message": "Fjern"
+  },
+  "removeSiteNamed": {
+    "message": "Fjern $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Åbn en webside for at slå formatering til eller fra for det websted."
+  },
+  "badgeOffTitle": {
+    "message": "Formatering er slået fra for dette websted"
   }
 }

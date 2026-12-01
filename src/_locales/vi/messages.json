@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Bật trên $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Trang đã tắt"
+  },
+  "removeSite": {
+    "message": "Xóa"
+  },
+  "removeSiteNamed": {
+    "message": "Xóa $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Mở một trang web để bật hoặc tắt định dạng cho trang đó."
+  },
+  "badgeOffTitle": {
+    "message": "Đã tắt định dạng trên trang này"
   }
 }

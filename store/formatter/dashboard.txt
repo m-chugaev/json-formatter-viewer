@@ -2,7 +2,7 @@ Single purpose
 Format, validate, minify, and display JSON, including raw JSON pages opened in a tab.
 
 Permission: storage
-Stores the light or dark theme choice in chrome.storage.local on the device. The value is only the word light or dark. It is not synced and is not sent to any server. JSON the user pastes or views is not written to storage.
+Stores two kinds of values in chrome.storage.local on the device. The theme choice is the word light or dark. A site the user turns off is stored as a hostname only, so formatting can stay off for that host. Neither value is synced and neither is sent to any server. JSON the user pastes or views is not written to storage. The manifest does not add the tabs or activeTab permission. The popup asks the content script already running on the page for the hostname, and the badge uses the tab id that comes with that message.
 
 Host access (content scripts on http and https)
 A content script runs on http and https pages so a raw JSON document can be detected and shown as a tree. The script checks whether the document is bare JSON. On ordinary web pages it returns immediately and does not read, change, store, or transmit page content. JSON is parsed and rendered locally in the tab.

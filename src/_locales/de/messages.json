@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Aktiv auf $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Deaktivierte Websites"
+  },
+  "removeSite": {
+    "message": "Entfernen"
+  },
+  "removeSiteNamed": {
+    "message": "$HOST$ entfernen",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Öffnen Sie eine Webseite, um die Formatierung für diese Website ein- oder auszuschalten."
+  },
+  "badgeOffTitle": {
+    "message": "Formatierung ist für diese Website aus"
   }
 }

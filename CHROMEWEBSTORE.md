@@ -47,7 +47,7 @@ Screenshot 1 shows a raw JSON page turning into the tree. Screenshot 2 is minifi
 
 | Permission | Type | Justification |
 | --- | --- | --- |
-| storage | permissions | Stores the light or dark theme choice in chrome.storage.local. The value is only the word light or dark. It is not synced and is not sent anywhere. Pasted JSON is not stored. |
+| storage | permissions | Stores the light or dark theme word, and hostnames the user turns off, in chrome.storage.local. Values are not synced and are not sent anywhere. Pasted JSON is not stored. |
 | http://*/\* and https://*/\* | content script match | Detects a tab whose document is raw JSON and replaces that document with a tree. On an ordinary page the script returns immediately and does not read, change, store, or transmit the page. |
 
 The manifest does not declare a separate `host_permissions` array. There is no `tabs` permission.
@@ -56,7 +56,7 @@ The manifest does not declare a separate `host_permissions` array. There is no `
 
 **Does the extension collect user data?** No
 
-The extension processes pasted text and raw JSON documents in memory to format and display them. That content is not saved and not transmitted. The only disk value is the optional theme word, kept with chrome.storage.local on the device.
+The extension processes pasted text and raw JSON documents in memory to format and display them. That content is not saved and not transmitted. chrome.storage.local on the device may hold the optional theme word and the hostnames the user turns off.
 
 ### Data Use Certification
 
@@ -78,6 +78,7 @@ Host `store/formatter/privacy.html` at a public HTTPS URL and paste that URL int
 
 | Version | Date | Changes | Status |
 | --- | --- | --- | --- |
+| 1.0.8 | 2026-12-01 | Popup switch turns formatting off for the current hostname. Disabled hosts are stored locally and listed with a remove button. The toolbar badge reads OFF on a disabled site. No new permissions. | Draft |
 | 1.0.7 | 2026-11-17 | First install opens the welcome page. Removing the extension opens the uninstall page. | Draft |
 | 1.0.4 | 2026-11-17 | Find in the result: highlights, next and previous, including matches inside a collapsed tree. | Draft |
 | 1.0.3 | 2026-11-17 | Brace icon recentered on its ink bounds at 16, 32, 48, and 128. | Draft |

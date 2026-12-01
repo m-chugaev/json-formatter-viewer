@@ -386,6 +386,7 @@
     for (const button of document.querySelectorAll('[data-theme-toggle]')) {
       await JF.bindThemeButton(button);
     }
+    await initSites();
     if (globalThis.chrome?.storage?.onChanged) {
       chrome.storage.onChanged.addListener((changes, area) => {
         if (area !== 'local' || !changes.mode) return;
@@ -396,6 +397,91 @@
         applyMode();
       });
     }
+  }
+
+  async function initSites() {
+    const switchWrap = document.getElementById('site-switch');
+    const checkbox = document.getElementById('site-enabled');
+    const label = document.getElementById('site-enabled-label');
+    const unavailable = document.getElementById('site-unavailable');
+    const listSection = document.getElementById('disabled-sites');
+    const heading = document.getElementById('disabled-heading');
+    const list = document.getElementById('disabled-list');
+    if (!switchWrap || !checkbox || !label || !unavailable || !listSection || !heading || !list) return;
+    unavailable.textContent = JF.t('siteUnavailable');
+    heading.textContent = JF.t('disabledSites');
+    let currentHost = '';
+    let tabId = null;
+    let lookedUp = false;
+
+    function messageTab(action) {
+      return new Promise((resolve) => {
+        if (tabId == null || !globalThis.chrome?.tabs) {
+          resolve(null);
+          return;
+        }
+        chrome.tabs.sendMessage(tabId, { type: 'jfv-site', action }, (response) => {
+          if (chrome.runtime.lastError || !response) resolve(null);
+          else resolve(response);
+        });
+      });
+    }
+
+    async function lookupHost() {
+      if (!globalThis.chrome?.tabs) return;
+      const tabs = await chrome.tabs.query({ active: true, currentWindow: true });
+      const tab = tabs[0];
+      if (!tab || tab.id == null) return;
+      tabId = tab.id;
+      const response = await messageTab('status');
+      currentHost = response && response.host ? JF.normalizeHost(response.host) : '';
+    }
+
+    async function paint() {
+      if (!lookedUp) {
+        lookedUp = true;
+        await lookupHost();
+      }
+      const hosts = await JF.readDisabledHosts();
+      if (currentHost) {
+        switchWrap.hidden = false;
+        unavailable.hidden = true;
+        checkbox.checked = !JF.isHostDisabled(hosts, currentHost);
+        label.textContent = JF.t('siteEnabled', [currentHost]);
+      } else {
+        switchWrap.hidden = true;
+        unavailable.hidden = false;
+      }
+      list.replaceChildren();
+      listSection.hidden = hosts.length === 0;
+      for (const host of hosts) {
+        const item = document.createElement('li');
+        const name = document.createElement('span');
+        name.textContent = host;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = JF.t('removeSite');
+        button.setAttribute('aria-label', JF.t('removeSiteNamed', [host]));
+        button.addEventListener('click', () => {
+          void setHost(host, false);
+        });
+        item.append(name, button);
+        list.append(item);
+      }
+    }
+
+    async function setHost(host, disabled) {
+      const hosts = await JF.readDisabledHosts();
+      await JF.writeDisabledHosts(JF.withHostDisabled(hosts, host, disabled));
+      if (host === currentHost) await messageTab('apply');
+      await paint();
+    }
+
+    checkbox.addEventListener('change', () => {
+      if (!currentHost) return;
+      void setHost(currentHost, !checkbox.checked);
+    });
+    await paint();
   }
 
   init();

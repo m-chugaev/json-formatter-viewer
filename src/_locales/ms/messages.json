@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Diaktifkan di $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Tapak yang dimatikan"
+  },
+  "removeSite": {
+    "message": "Buang"
+  },
+  "removeSiteNamed": {
+    "message": "Buang $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Buka halaman web untuk menghidupkan atau mematikan pemformatan bagi tapak itu."
+  },
+  "badgeOffTitle": {
+    "message": "Pemformatan dimatikan untuk tapak ini"
   }
 }

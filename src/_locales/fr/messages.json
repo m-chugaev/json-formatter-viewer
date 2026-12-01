@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Activé sur $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Sites désactivés"
+  },
+  "removeSite": {
+    "message": "Retirer"
+  },
+  "removeSiteNamed": {
+    "message": "Retirer $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Ouvrez une page web pour activer ou désactiver la mise en forme sur ce site."
+  },
+  "badgeOffTitle": {
+    "message": "La mise en forme est désactivée sur ce site"
   }
 }

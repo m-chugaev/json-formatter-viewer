@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Ενεργό στο $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Ανενεργοί ιστότοποι"
+  },
+  "removeSite": {
+    "message": "Αφαίρεση"
+  },
+  "removeSiteNamed": {
+    "message": "Αφαίρεση $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Ανοίξτε μια ιστοσελίδα για να ενεργοποιήσετε ή να απενεργοποιήσετε τη μορφοποίηση."
+  },
+  "badgeOffTitle": {
+    "message": "Η μορφοποίηση είναι ανενεργή σε αυτόν τον ιστότοπο"
   }
 }

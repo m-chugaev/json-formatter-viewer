@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_name__",
   "description": "__MSG_description__",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "minimum_chrome_version": "123",
   "default_locale": "en",
   "icons": {
@@ -33,6 +33,7 @@
         "shared/theme.js",
         "shared/clipboard.js",
         "shared/tree.js",
+        "shared/sites.js",
         "content/content.js"
       ],
       "css": ["content/content.css"],

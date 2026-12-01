@@ -2,6 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { packs } from './locale-packs.mjs';
+import { siteCopy } from './site-copy.mjs';
 
 const placeholders = {
   invalid: [
@@ -19,14 +20,17 @@ const placeholders = {
     ['cur', '$1'],
     ['total', '$2'],
   ],
+  siteEnabled: [['host', '$1']],
+  removeSiteNamed: [['host', '$1']],
 };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const english = packs.en;
+const english = { ...packs.en, ...siteCopy.en };
 
 export async function writeLocales(targetRoot = path.join(root, 'src')) {
   for (const [code, pack] of Object.entries(packs)) {
-    const merged = { ...english, ...pack, appTitle: pack.appTitle || pack.name };
+    const localized = siteCopy[code] || (code.startsWith('en') ? siteCopy.en : {});
+    const merged = { ...english, ...pack, ...localized, appTitle: pack.appTitle || pack.name };
     const messages = {};
     for (const [key, message] of Object.entries(merged)) {
       const entry = { message };

@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Activat a $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Llocs desactivats"
+  },
+  "removeSite": {
+    "message": "Treu"
+  },
+  "removeSiteNamed": {
+    "message": "Treu $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Obre una pàgina web per activar o desactivar el format en aquest lloc."
+  },
+  "badgeOffTitle": {
+    "message": "El format està desactivat en aquest lloc"
   }
 }

@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Uključeno na $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Isključene stranice"
+  },
+  "removeSite": {
+    "message": "Ukloni"
+  },
+  "removeSiteNamed": {
+    "message": "Ukloni $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Otvorite web-stranicu da biste uključili ili isključili oblikovanje za tu stranicu."
+  },
+  "badgeOffTitle": {
+    "message": "Oblikovanje je isključeno za ovu stranicu"
   }
 }

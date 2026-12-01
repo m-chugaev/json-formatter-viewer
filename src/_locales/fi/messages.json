@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Käytössä sivustolla $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Pois käytöstä olevat sivustot"
+  },
+  "removeSite": {
+    "message": "Poista"
+  },
+  "removeSiteNamed": {
+    "message": "Poista $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Avaa verkkosivu, jos haluat ottaa muotoilun käyttöön tai pois käytöstä."
+  },
+  "badgeOffTitle": {
+    "message": "Muotoilu on pois käytöstä tällä sivustolla"
   }
 }

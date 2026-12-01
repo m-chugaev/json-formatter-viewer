@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "เปิดใช้บน $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "ไซต์ที่ปิดไว้"
+  },
+  "removeSite": {
+    "message": "นำออก"
+  },
+  "removeSiteNamed": {
+    "message": "นำ $HOST$ ออก",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "เปิดหน้าเว็บเพื่อเปิดหรือปิดการจัดรูปแบบสำหรับไซต์นั้น"
+  },
+  "badgeOffTitle": {
+    "message": "ปิดการจัดรูปแบบสำหรับไซต์นี้แล้ว"
   }
 }

@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "פעיל ב-$HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "אתרים כבויים"
+  },
+  "removeSite": {
+    "message": "הסרה"
+  },
+  "removeSiteNamed": {
+    "message": "הסרת $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "פתחו דף אינטרנט כדי להפעיל או לכבות עיצוב לאתר הזה."
+  },
+  "badgeOffTitle": {
+    "message": "העיצוב כבוי באתר הזה"
   }
 }

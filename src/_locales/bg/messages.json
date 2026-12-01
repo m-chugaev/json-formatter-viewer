@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Включено за $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Изключени сайтове"
+  },
+  "removeSite": {
+    "message": "Премахни"
+  },
+  "removeSiteNamed": {
+    "message": "Премахни $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Отворете уеб страница, за да включите или изключите форматирането за нея."
+  },
+  "badgeOffTitle": {
+    "message": "Форматирането е изключено за този сайт"
   }
 }

@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Zapnuté na $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Vypnuté weby"
+  },
+  "removeSite": {
+    "message": "Odstrániť"
+  },
+  "removeSiteNamed": {
+    "message": "Odstrániť $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Otvorte webovú stránku, ak chcete na nej formátovanie zapnúť alebo vypnúť."
+  },
+  "badgeOffTitle": {
+    "message": "Formátovanie je na tomto webe vypnuté"
   }
 }

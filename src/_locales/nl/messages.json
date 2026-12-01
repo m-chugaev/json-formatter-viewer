@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Ingeschakeld op $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Uitgeschakelde sites"
+  },
+  "removeSite": {
+    "message": "Verwijderen"
+  },
+  "removeSiteNamed": {
+    "message": "$HOST$ verwijderen",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Open een webpagina om opmaak voor die site in of uit te schakelen."
+  },
+  "badgeOffTitle": {
+    "message": "Opmaak staat uit voor deze site"
   }
 }

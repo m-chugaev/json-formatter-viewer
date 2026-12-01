@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "مفعّل على $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "المواقع المعطّلة"
+  },
+  "removeSite": {
+    "message": "إزالة"
+  },
+  "removeSiteNamed": {
+    "message": "إزالة $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "افتح صفحة ويب لتشغيل التنسيق أو إيقافه لهذا الموقع."
+  },
+  "badgeOffTitle": {
+    "message": "التنسيق متوقف لهذا الموقع"
   }
 }

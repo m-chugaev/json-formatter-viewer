@@ -32,9 +32,9 @@ Beautify rewrites the value with a newline for each key and two spaces for each 
 
 The formatter accepts one JSON value, the same rule a response body uses. A trailing comma, a single quote, or a comment is invalid. The status line says so instead of guessing what you meant. Empty input is reported as empty, not as a crash. Branches below the third level start folded. Very long arrays and objects show the first group of entries and a control for the rest, so a large payload does not freeze the tab.
 
-The extension does not add a network request of its own. There is no analytics module, no remote script, and no account. The only value written to disk is the theme you pin, stored locally as the word light or dark. If you never pin a theme, nothing is written. Removing the extension removes that saved word with the rest of its local data.
+The extension does not add a network request of its own. There is no analytics module, no remote script, and no account. The values written to disk are the theme you pin, stored locally as the word light or dark, and the hostnames you turn off in the popup. Page content is not written. Removing the extension removes those saved values with the rest of its local data.
 
-Access to sites exists for one job: notice a tab whose document is raw JSON and draw the tree. On any other page the script returns straight away. It does not read the article, the form, or the address you typed, and it does not change the page. Storage holds only the theme. The extension does not request history, cookies, bookmarks, or passwords.
+Access to sites exists for one job: notice a tab whose document is raw JSON and draw the tree. On any other page the script returns straight away. It does not read the article, the form, or the address you typed, and it does not change the page. Storage holds the theme and hostnames you turn off. The extension does not request history, cookies, bookmarks, or passwords.
 
 A few habits make a report easier to trust. If validate points at a column, look at the character just before it. A missing comma usually sits there. Fold a long array before you scan one object. Beautify first and minify only after the shape looks right. Open the full tab for a payload you will read for more than a minute. Use Copy when another tool wants the indented form, and use Raw when you need the exact server text.
 

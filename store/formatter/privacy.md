@@ -1,6 +1,6 @@
 # Privacy Policy for JSON Formatter & Viewer
 
-Last updated: 16 November 2026
+Last updated: 1 December 2026
 
 JSON Formatter & Viewer formats JSON you paste and displays raw JSON documents you open. It does not collect, sell, or transmit personal data.
 
@@ -8,7 +8,7 @@ JSON Formatter & Viewer formats JSON you paste and displays raw JSON documents y
 
 Text you paste, and JSON in a tab, is processed in memory in the browser so it can be validated and drawn as a tree. That text is not saved, not logged, and not sent to the publisher or to any other party.
 
-If you choose a light or dark theme, the extension stores only the word light or dark with chrome.storage.local. That value stays on the device. The extension does not use chrome.storage.sync, so the choice is not sent to a sync server. If you never choose a theme, nothing is written. Removing the extension removes the saved word with the rest of its local data.
+If you choose a light or dark theme, the extension stores the word light or dark with chrome.storage.local. If you turn formatting off for a site, it stores that site's hostname in the same local storage. The list is hostnames only. It is not a browsing history, and it does not include page addresses or page contents. The extension does not use chrome.storage.sync, so neither value is sent to a sync server. Removing a hostname from the popup deletes it. Removing the extension deletes the saved theme and the hostname list with the rest of its local data.
 
 ## What the extension does not do
 

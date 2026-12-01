@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "Нет совпадений"
+  },
+  "siteEnabled": {
+    "message": "Включено на $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Отключённые сайты"
+  },
+  "removeSite": {
+    "message": "Убрать"
+  },
+  "removeSiteNamed": {
+    "message": "Убрать $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Откройте веб-страницу, чтобы включить или выключить оформление для этого сайта."
+  },
+  "badgeOffTitle": {
+    "message": "Оформление выключено для этого сайта"
   }
 }

@@ -204,5 +204,47 @@
     }
   }
 
-  main();
+  function signalSite(disabled, reload) {
+    try {
+      chrome.runtime.sendMessage({ type: 'jfv-badge', disabled: Boolean(disabled), reload: Boolean(reload) });
+    } catch (error) {
+      return;
+    }
+  }
+
+  async function disabledHere() {
+    const hosts = await JF.readDisabledHosts();
+    return JF.isHostDisabled(hosts, location.hostname);
+  }
+
+  async function applySite() {
+    const disabled = await disabledHere();
+    const formatted = document.documentElement.dataset.jfv === 'on';
+    signalSite(disabled, disabled && formatted);
+    if (!disabled) await main();
+    return { host: location.hostname, disabled };
+  }
+
+  chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+    if (!message || message.type !== 'jfv-site') return;
+    if (message.action === 'status') {
+      disabledHere().then((disabled) => {
+        sendResponse({ host: location.hostname, disabled });
+      });
+      return true;
+    }
+    if (message.action === 'apply') {
+      applySite().then(sendResponse);
+      return true;
+    }
+  });
+
+  async function boot() {
+    const disabled = await disabledHere();
+    signalSite(disabled, false);
+    if (disabled) return;
+    await main();
+  }
+
+  boot();
 })();

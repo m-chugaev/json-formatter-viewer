@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "Attivo su $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "Siti disattivati"
+  },
+  "removeSite": {
+    "message": "Rimuovi"
+  },
+  "removeSiteNamed": {
+    "message": "Rimuovi $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "Apri una pagina web per attivare o disattivare la formattazione su quel sito."
+  },
+  "badgeOffTitle": {
+    "message": "La formattazione è disattivata su questo sito"
   }
 }

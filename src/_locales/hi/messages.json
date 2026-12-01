@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "$HOST$ पर सक्षम",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "बंद साइटें"
+  },
+  "removeSite": {
+    "message": "हटाएँ"
+  },
+  "removeSiteNamed": {
+    "message": "$HOST$ हटाएँ",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "किसी साइट पर फ़ॉर्मैटिंग चालू या बंद करने के लिए उसका वेब पेज खोलें।"
+  },
+  "badgeOffTitle": {
+    "message": "इस साइट पर फ़ॉर्मैटिंग बंद है"
   }
 }

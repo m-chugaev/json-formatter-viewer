@@ -199,5 +199,33 @@
   },
   "findNone": {
     "message": "No results"
+  },
+  "siteEnabled": {
+    "message": "$HOST$ で有効",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "disabledSites": {
+    "message": "無効なサイト"
+  },
+  "removeSite": {
+    "message": "削除"
+  },
+  "removeSiteNamed": {
+    "message": "$HOST$ を削除",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "siteUnavailable": {
+    "message": "ウェブページを開くと、そのサイトの整形をオンまたはオフにできます。"
+  },
+  "badgeOffTitle": {
+    "message": "このサイトでは整形がオフです"
   }
 }
