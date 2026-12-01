@@ -32,9 +32,9 @@ Làm đẹp viết lại giá trị với một dòng mới cho mỗi khóa và 
 
 Trình định dạng nhận một giá trị JSON, cùng quy tắc mà thân phản hồi dùng. Dấu phẩy cuối, dấu nháy đơn hoặc chú thích là không hợp lệ. Dòng trạng thái nói rõ điều đó thay vì đoán ý bạn. Dữ liệu vào trống được báo là trống, không phải là sự cố. Các nhánh dưới cấp thứ ba bắt đầu ở trạng thái gấp. Mảng và đối tượng rất dài hiện nhóm mục đầu và một nút cho phần còn lại, để khối dữ liệu lớn không làm treo thẻ.
 
-Tiện ích không thêm yêu cầu mạng của riêng nó. Không có mô-đun phân tích, không có tập lệnh từ xa, và không có tài khoản. Giá trị duy nhất ghi vào đĩa là chủ đề bạn ghim, lưu cục bộ dưới dạng chữ sáng hoặc tối. Nếu bạn không bao giờ ghim chủ đề, không có gì được ghi. Gỡ tiện ích sẽ gỡ chữ đã lưu đó cùng phần dữ liệu cục bộ còn lại.
+Tiện ích không thêm yêu cầu mạng của riêng nó. Không có mô-đun phân tích, không có tập lệnh từ xa, và không có tài khoản. Công tắc trong cửa sổ bật lên bật hoặc tắt định dạng cho trang hiện tại. Trên máy chỉ lưu chủ đề (sáng hoặc tối) và tên máy chủ bạn tắt. Danh sách chỉ có tên máy chủ, không có gì khác, và ở lại trên thiết bị. Nội dung trang không được ghi. Gỡ tiện ích sẽ gỡ các giá trị đó cùng phần dữ liệu cục bộ còn lại.
 
-Quyền truy cập trang web chỉ có một việc: nhận ra thẻ có tài liệu là JSON thô và vẽ cây. Trên mọi trang khác, tập lệnh quay lại ngay. Nó không đọc bài viết, biểu mẫu hay địa chỉ bạn đã gõ, và không đổi trang. Kho lưu trữ chỉ giữ chủ đề. Tiện ích không xin lịch sử, cookie, dấu trang hay mật khẩu.
+Quyền truy cập trang web chỉ có một việc: nhận ra thẻ có tài liệu là JSON thô và vẽ cây. Trên mọi trang khác, tập lệnh quay lại ngay. Nó không đọc bài viết, biểu mẫu hay địa chỉ bạn đã gõ, và không đổi trang. Kho lưu trữ giữ chủ đề và tên máy chủ đã tắt, chỉ tên máy chủ, trên thiết bị. Tiện ích không xin lịch sử, cookie, dấu trang hay mật khẩu.
 
 Vài thói quen giúp một báo cáo đáng tin hơn. Nếu kiểm tra chỉ vào một cột, hãy nhìn ký tự ngay phía trước. Dấu phẩy thiếu thường nằm ở đó. Gấp một mảng dài trước khi xem một đối tượng. Hãy làm đẹp trước và chỉ rút gọn sau khi hình dạng đã đúng. Mở thẻ đầy đủ cho khối dữ liệu bạn sẽ đọc hơn một phút. Dùng Sao chép khi công cụ khác muốn dạng thụt lề, và dùng Thô khi bạn cần đúng văn bản máy chủ.
 

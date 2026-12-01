@@ -32,9 +32,9 @@ Güzelleştir, her anahtar için bir satır sonu ve her düzey için iki boşluk
 
 Biçimlendirici tek bir JSON değeri kabul eder; bu, bir yanıt gövdesiyle aynı kuraldır. Sondaki virgül, tek tırnak veya açıklama geçersizdir. Durum satırı, ne demek istediğinizi tahmin etmek yerine bunu söyler. Boş giriş boş olarak bildirilir, çökme olarak değil. Üçüncü düzeyin altındaki dallar kapalı başlar. Çok uzun diziler ve nesneler ilk grubu ve gerisi için bir denetim gösterir, böylece büyük bir yük sekmeyi dondurmaz.
 
-Eklenti kendiliğinden bir ağ isteği yapmaz. Çözümleme modülü, uzaktan betik ve hesap yoktur. Diske yazılan tek değer, sabitlediğiniz temadır; yerelde açık veya koyu sözcüğü olarak durur. Hiç tema sabitlemezseniz hiçbir şey yazılmaz. Eklentiyi kaldırmak bu sözcüğü, kalan yerel verisiyle birlikte siler.
+Eklenti kendiliğinden bir ağ isteği yapmaz. Çözümleme modülü, uzaktan betik ve hesap yoktur. Açılır penceredeki anahtar, geçerli site için biçimlendirmeyi açar veya kapatır. Yerelde tema (açık veya koyu) ve kapattığınız ana makine adları durur. Liste yalnızca ana makine adını tutar, başka bir şey tutmaz ve cihazda kalır. Sayfa içeriği yazılmaz. Eklentiyi kaldırmak bu değerleri kalan yerel veriyle birlikte siler.
 
-Sitelere erişim tek bir iş içindir: belgesi ham JSON olan bir sekmeyi fark etmek ve ağacı çizmek. Başka her sayfada betik hemen döner. Yazıyı, formu veya yazdığınız adresi okumaz ve sayfayı değiştirmez. Depolama yalnızca temayı tutar. Eklenti geçmiş, çerez, yer imi veya parola istemez.
+Sitelere erişim tek bir iş içindir: belgesi ham JSON olan bir sekmeyi fark etmek ve ağacı çizmek. Başka her sayfada betik hemen döner. Yazıyı, formu veya yazdığınız adresi okumaz ve sayfayı değiştirmez. Depolama temayı ve kapatılan ana makine adlarını tutar; yalnızca adı, cihazda. Eklenti geçmiş, çerez, yer imi veya parola istemez.
 
 Birkaç alışkanlık raporu daha güvenilir kılar. Doğrulama bir sütunu gösteriyorsa hemen önceki karaktere bakın. Eksik virgül genellikle oradadır. Uzun bir diziyi, tek bir nesneye bakmadan önce kapatın. Önce güzelleştirin, biçim doğru olduktan sonra küçültün. Bir dakikadan uzun okuyacağınız yük için tam sekmeyi açın. Başka bir araç girintili biçim istiyorsa Kopyala’yı, sunucunun tam metni gerekiyorsa Ham’ı kullanın.
 

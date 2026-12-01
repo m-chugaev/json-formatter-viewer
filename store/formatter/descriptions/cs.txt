@@ -32,9 +32,9 @@ Zkrášlit přepíše hodnotu tak, že každý klíč dostane nový řádek a ka
 
 Formátovač přijme jednu hodnotu JSON, stejné pravidlo jako tělo odpovědi. Koncová čárka, jednoduchá uvozovka nebo komentář je neplatný. Stavový řádek to řekne přímo a nehádá, co jste měli na mysli. Prázdný vstup se hlásí jako prázdný, ne jako pád. Větve pod třetí úrovní začínají sbalené. Velmi dlouhá pole a objekty ukážou první skupinu položek a ovládání zbytku, takže velký obsah kartu nezasekne.
 
-Rozšíření nepřidává vlastní síťový požadavek. Není tu modul analytiky, vzdálený skript ani účet. Jediná hodnota zapsaná na disk je motiv, který připnete, uložený místně jako slovo světlý nebo tmavý. Když motiv nikdy nepřipnete, nezapíše se nic. Odebráním rozšíření zmizí i to uložené slovo spolu s ostatními místními daty.
+Rozšíření nepřidává vlastní síťový požadavek. Není tu modul analytiky, vzdálený skript ani účet. Přepínač ve vyskakovacím okně zapne nebo vypne formátování pro aktuální web. Místně se ukládá motiv (světlý nebo tmavý) a názvy hostitelů, které vypnete. Seznam obsahuje jen název hostitele, nic jiného, a zůstává v zařízení. Obsah stránky se nezapisuje. Odebráním rozšíření tyto hodnoty zmizí spolu s ostatními místními daty.
 
-Přístup k webům slouží jediné práci: všimnout si karty, jejíž dokument je surové JSON, a vykreslit strom. Na každé jiné stránce se skript hned vrátí. Nečte článek, formulář ani adresu, kterou jste napsali, a stránku nemění. Úložiště drží jen motiv. Rozšíření nežádá historii, soubory cookie, záložky ani hesla.
+Přístup k webům slouží jediné práci: všimnout si karty, jejíž dokument je surové JSON, a vykreslit strom. Na každé jiné stránce se skript hned vrátí. Nečte článek, formulář ani adresu, kterou jste napsali, a stránku nemění. Úložiště drží motiv a vypnuté názvy hostitelů, jen název hostitele, v zařízení. Rozšíření nežádá historii, soubory cookie, záložky ani hesla.
 
 Pár zvyků udělá hlášení věrohodnějším. Když ověření ukáže na sloupec, podívejte se na znak těsně před ním. Chybějící čárka bývá právě tam. Dlouhé pole nejdřív sbalte a teprve pak prohlížejte jeden objekt. Nejdřív zkrášlete a minifikujte až ve chvíli, kdy tvar sedí. Celou kartu otevřete u obsahu, který budete číst déle než minutu. Kopírovat použijte, když jiný nástroj chce odsazenou podobu, a Surový, když potřebujete přesný text serveru.
 
