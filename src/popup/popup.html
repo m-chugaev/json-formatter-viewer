@@ -13,7 +13,7 @@
     <header class="jfv-bar">
       <div class="jfv-titleline">
         <div class="jfv-brand">
-          <img class="jfv-mark" src="../icons/icon-48.png" alt="" width="40" height="40">
+          <img class="jfv-mark" src="logo.svg" alt="" width="40" height="40">
           <div>
             <h1 id="title">JSON Formatter &amp; Viewer</h1>
             <p id="lede">Paste JSON or drop a file</p>
@@ -121,11 +121,13 @@
         </svg>
       </button>
       <p class="jfv-legal">© 2026 JSON Formatter &amp; Viewer</p>
-      <label class="jfv-site" id="site-switch" hidden>
-        <input id="site-enabled" type="checkbox" role="switch">
-        <span class="jfv-site-track" aria-hidden="true"></span>
-        <span id="site-host"></span>
-      </label>
+      <button type="button" class="jfv-power" id="site-power" aria-pressed="true" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3.5v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M7.1 6.6a7.6 7.6 0 1 0 9.8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        </svg>
+        <span class="jfv-tip" id="site-tip" role="tooltip"></span>
+      </button>
     </footer>
     <script src="../shared/i18n.js"></script>
     <script src="../shared/format.js"></script>

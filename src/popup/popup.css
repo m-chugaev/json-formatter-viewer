@@ -472,71 +472,73 @@ html[data-view="page"] .jfv-footer {
   font-size: 0.75rem;
 }
 
-.jfv-site {
+.jfv-power {
   position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
+  display: grid;
+  place-items: center;
+  inline-size: 1.7rem;
+  block-size: 1.7rem;
+  min-block-size: 0;
   margin-inline-start: auto;
-  max-width: 58%;
-  color: var(--ink);
-  font-size: 0.75rem;
-  font-weight: 650;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
   cursor: pointer;
 }
 
-.jfv-site input {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
+.jfv-power[hidden] {
+  display: none;
 }
 
-.jfv-site-track {
-  position: relative;
-  flex: 0 0 auto;
-  inline-size: 1.7rem;
-  block-size: 1rem;
-  border-radius: 999px;
-  background: var(--line);
+.jfv-power svg {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  display: block;
 }
 
-.jfv-site-track::after {
-  content: "";
-  position: absolute;
-  inset-block-start: 0.12rem;
-  inset-inline-start: 0.12rem;
-  inline-size: 0.76rem;
-  block-size: 0.76rem;
-  border-radius: 50%;
-  background: var(--panel);
+.jfv-power[aria-pressed="false"] {
+  color: var(--muted);
 }
 
-.jfv-site input:checked + .jfv-site-track {
-  background: var(--accent);
-}
-
-.jfv-site input:checked + .jfv-site-track::after {
-  inset-inline-start: 0.82rem;
-}
-
-.jfv-site input:focus-visible + .jfv-site-track {
+.jfv-power:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 
-.jfv-site.is-off {
-  color: var(--muted);
-  font-weight: 550;
+.jfv-tip {
+  position: absolute;
+  inset-block-end: calc(100% + 0.5rem);
+  inset-inline-end: 0;
+  inline-size: max-content;
+  max-inline-size: 15.5rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.6rem;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 6px 22px rgb(16 36 58 / 22%), 0 0 0 1px var(--line);
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: start;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.12s ease;
+  z-index: 5;
 }
 
-#site-host {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.jfv-power:hover .jfv-tip,
+.jfv-power:focus-visible .jfv-tip {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jfv-tip {
+    transition: none;
+  }
 }
 
 #status,

@@ -400,10 +400,9 @@
   }
 
   async function initSites() {
-    const switchWrap = document.getElementById('site-switch');
-    const checkbox = document.getElementById('site-enabled');
-    const hostName = document.getElementById('site-host');
-    if (!switchWrap || !checkbox || !hostName) return;
+    const power = document.getElementById('site-power');
+    const tipEl = document.getElementById('site-tip');
+    if (!power || !tipEl) return;
     let currentHost = '';
     let tabId = null;
     let lookedUp = false;
@@ -433,8 +432,8 @@
 
     function paintTip(enabled) {
       const tip = JF.t(enabled ? 'siteSwitchOn' : 'siteSwitchOff', [currentHost]);
-      switchWrap.title = tip;
-      checkbox.setAttribute('aria-label', tip);
+      tipEl.textContent = tip;
+      power.setAttribute('aria-label', tip);
     }
 
     async function paint() {
@@ -444,14 +443,12 @@
       }
       const hosts = await JF.readDisabledHosts();
       if (!currentHost) {
-        switchWrap.hidden = true;
+        power.hidden = true;
         return;
       }
       const enabled = !JF.isHostDisabled(hosts, currentHost);
-      switchWrap.hidden = false;
-      checkbox.checked = enabled;
-      hostName.textContent = currentHost;
-      switchWrap.classList.toggle('is-off', !enabled);
+      power.hidden = false;
+      power.setAttribute('aria-pressed', enabled ? 'true' : 'false');
       paintTip(enabled);
     }
 
@@ -462,9 +459,9 @@
       await paint();
     }
 
-    checkbox.addEventListener('change', () => {
+    power.addEventListener('click', () => {
       if (!currentHost) return;
-      void setHost(currentHost, !checkbox.checked);
+      void setHost(currentHost, power.getAttribute('aria-pressed') === 'true');
     });
     await paint();
   }
