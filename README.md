@@ -2,6 +2,9 @@
 
 Расширение Chrome (Manifest V3). Оно показывает сырой JSON-документ деревом и форматирует JSON, который вы вставляете: украсить, сжать, проверить. Сеть, аналитика и удалённый код не используются. Единственное разрешение — `storage`, и только для выбранной темы.
 
+Сайт: https://json.web-dev.su  
+Chrome Web Store: https://chromewebstore.google.com/detail/cggagmpalefelhjohlninhdgglmmldie
+
 ## Сборка
 
 ```bash
